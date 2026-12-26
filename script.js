@@ -26,7 +26,7 @@ const I18N = {
     correct:"صحيح. ",wrong:"ليست الإجابة الأقوى. ",model:"إجابة نموذجية: ",
     done:"أنهيت الدرس ✓ — التالي",markDone:"أنهيت الدرس — التالي",prev:"الدرس السابق",next:"الدرس التالي",
     home:"الرئيسية",progress:"تقدمك الكلي",cert:"أكملت هذا المسار",certReady:"أنهيت كل دروس هذا المسار. انتقل إلى المسار التالي أو راجع ما تريد.",
-    writePh:"اكتب إجابتك بجملة أو جملتين…",noResults:"لا نتائج مطابقة."},
+    writePh:"اكتب إجابتك بجملة أو جملتين…",noResults:"لا نتائج مطابقة.",stage:"المرحلة",of:"من",stagePrev:"المرحلة السابقة",stageNext:"المرحلة التالية",stages:["المفهوم","أكمل المفهوم","مثال تراه بعينك","كيف تطبّقه","مهمة صغيرة","اختبر فهمك"]},
   en:{brand:"Data Visualization",search:"Search a lesson…",heroT:"From raw data to a dashboard read in seconds",
     heroP:"Four tracks in order: what data is and where it comes from, then Excel and pivot tables, then Power BI from zero, then data visualization and building a dashboard. Every lesson has a drawn example or an interactive lab, one small task, and a short quiz.",
     lessons:"lessons",mins:"min",goal:"After this lesson you can",concept:"The concept",why:"Why it matters",
@@ -35,7 +35,7 @@ const I18N = {
     correct:"Correct. ",wrong:"Not the strongest answer. ",model:"Model answer: ",
     done:"Done ✓ — next lesson",markDone:"Done — next lesson",prev:"Previous lesson",next:"Next lesson",
     home:"Home",progress:"Your overall progress",cert:"Track complete",certReady:"You finished every lesson in this track. Move to the next track or review anything.",
-    writePh:"Write your answer in a sentence or two…",noResults:"No matching results."}
+    writePh:"Write your answer in a sentence or two…",noResults:"No matching results.",stage:"Stage",of:"of",stagePrev:"Previous stage",stageNext:"Next stage",stages:["The concept","More of the concept","See it","How to apply it","Small task","Check your understanding"]}
 };
 let prefs={lang:"ar",theme:"dark"};
 try{Object.assign(prefs,JSON.parse(localStorage.getItem(PREF_KEY))||{});}catch(e){}
@@ -49,6 +49,9 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const allLessons=()=>DATA.courses.flatMap(c=>c.lessons.map(l=>({...l,course:c})));
 const findLesson=id=>allLessons().find(l=>l.id===id);
 let view={kind:"home",id:null};
+/* مراحل الدرس: مرحلة واحدة ظاهرة، والتنقل بالتالي/السابق. يُحفظ موضعك داخل الدرس عند إعادة العرض (مختبر/اختيار/لغة) ويبدأ من الأولى في درس جديد. */
+let stageState={id:null,index:0};
+const STAGE_COUNT=6;
 
 function applyPrefs(){
   document.documentElement.lang=prefs.lang;
@@ -98,7 +101,7 @@ function openCourse(id){
 /* ================= المرئيات المرسومة =================
    كل مرئية مخطط تعليمي مرسوم بالكود يشبه الشيء الحقيقي في شكله
    وترتيبه، وليس لقطة شاشة. الجداول جداول HTML حقيقية محاذاة. */
-const PALETTE=["#5ec8b4","#f2b879","#8ab4f8","#f28b82","#c3a6e8","#9ccc8f"];
+const PALETTE=["#2fa3b5","#f2b33d","#2f6690","#b4443c","#2e7d5b","#ffc24d"]; /* ألوان الموقع القديم */
 function svgWrap(inner,h){return `<svg class="vizSvg" viewBox="0 0 520 ${h||240}" role="img" dir="ltr">${inner}</svg>`;}
 function axisText(x,y,s,anchor){return `<text x="${x}" y="${y}" text-anchor="${anchor||"middle"}" class="svgLab">${esc(s)}</text>`;}
 
@@ -161,35 +164,35 @@ function chartSVG(v){
     const all=rows.flatMap(r=>r.values),mx=Math.max(...all,1);
     return svgWrap(title+cols.map((c,i)=>axisText(L+70+i*cw+cw/2,T-6,c)).join("")+
       rows.map((r,ri)=>axisText(L+62,T+ri*ch+ch/2+4,r.label,"end")+
-        r.values.map((val,ci)=>`<rect x="${L+70+ci*cw+2}" y="${T+ri*ch+2}" width="${cw-4}" height="${ch-4}" rx="5" fill="#5ec8b4" opacity="${.12+.88*val/mx}"/><text x="${L+70+ci*cw+cw/2}" y="${T+ri*ch+ch/2+4}" text-anchor="middle" class="svgHeatLab">${val}</text>`).join("")).join(""),
+        r.values.map((val,ci)=>`<rect x="${L+70+ci*cw+2}" y="${T+ri*ch+2}" width="${cw-4}" height="${ch-4}" rx="5" fill="#2fa3b5" opacity="${.12+.88*val/mx}"/><text x="${L+70+ci*cw+cw/2}" y="${T+ri*ch+ch/2+4}" text-anchor="middle" class="svgHeatLab">${val}</text>`).join("")).join(""),
       T+rows.length*ch+18);
   }
   if(v.kind==="dots"){ /* إدراك قبل الانتباه: نقطة واحدة مختلفة */
     let cells="";for(let r=0;r<5;r++)for(let c=0;c<12;c++){
       const hot=(r===2&&c===8);
-      cells+=`<circle cx="${70+c*34}" cy="${45+r*38}" r="${v.variant==="size"&&hot?15:10}" fill="${hot?"#f28b82":"#8ab4f8"}" opacity="${hot?1:.75}"/>`;}
+      cells+=`<circle cx="${70+c*34}" cy="${45+r*38}" r="${v.variant==="size"&&hot?15:10}" fill="${hot?"#b4443c":"#2f6690"}" opacity="${hot?1:.75}"/>`;}
     return svgWrap(title+cells,245);
   }
   if(v.kind==="gestalt"){
     let g="";
     for(let i=0;i<6;i++)g+=`<circle cx="${80+i*26}" cy="70" r="10" class="svgScatter"/>`;
     for(let i=0;i<6;i++)g+=`<circle cx="${330+i*26}" cy="70" r="10" class="svgScatter"/>`;
-    for(let i=0;i<8;i++)g+=`<circle cx="${80+i*46}" cy="165" r="10" fill="${i%2?"#f2b879":"#5ec8b4"}"/>`;
+    for(let i=0;i<8;i++)g+=`<circle cx="${80+i*46}" cy="165" r="10" fill="${i%2?"#f2b33d":"#2fa3b5"}"/>`;
     return svgWrap(title+g+axisText(145,108,"قرب")+axisText(395,108,"قرب")+axisText(260,205,"تشابه اللون"),225);
   }
   if(v.kind==="palettes"){
     const row=(y,label,colors)=>axisText(150,y+16,label,"end")+colors.map((c,i)=>`<rect x="${162+i*56}" y="${y}" width="50" height="26" rx="6" fill="${c}"/>`).join("");
     return svgWrap(title+
       row(36,"فئوية Categorical",PALETTE)+
-      row(92,"متدرجة Sequential",["#d9f2ec","#a8e0d2","#6fc7b2","#3a9a83","#1d6b57","#0d4236"])+
-      row(148,"متباعدة Diverging",["#b3402e","#e07a5f","#f2c9a0","#cfe0d8","#7fb8a4","#1d6b57"]),205);
+      row(92,"متدرجة Sequential",["#ddecec","#a9c4cb","#5fc3d4","#2fa3b5","#0b5563","#083f4a"])+
+      row(148,"متباعدة Diverging",["#b4443c","#e07a5f","#fbeed3","#ddecec","#5fc3d4","#0b5563"]),205);
   }
   if(v.kind==="marks"){
     return svgWrap(title+
       `<circle cx="90" cy="80" r="16" class="svgScatter"/>`+axisText(90,125,"نقطة Point")+
       `<polyline points="180,105 235,55 290,85" class="svgLine"/>`+axisText(235,125,"خط Line")+
       `<rect x="345" y="45" width="52" height="70" rx="4" class="svgBar"/>`+axisText(371,135,"مساحة Area")+
-      `<circle cx="465" cy="80" r="26" fill="#f2b879" opacity=".85"/>`+axisText(465,125,"حجم Size")+
+      `<circle cx="465" cy="80" r="26" fill="#f2b33d" opacity=".85"/>`+axisText(465,125,"حجم Size")+
       axisText(260,180,"العلامة هي الشكل، والقناة هي ما يتغير فيه: موضع، طول، لون، حجم، زاوية"),205);
   }
   return svgWrap(title,H);
@@ -413,22 +416,25 @@ function openLesson(id,keepScroll){
   const l=findLesson(id);if(!l)return renderHome();
   const y=keepScroll?window.scrollY:0;
   view={kind:"lesson",id};
+  if(stageState.id!==id)stageState={id,index:0};
+  const stage=Math.min(Math.max(stageState.index,0),STAGE_COUNT-1);
+  stageState.index=stage;
   const ar=prefs.lang==="ar", en=l.en||{};
   const concept=ar?l.concept:(en.concept||l.concept), how=ar?l.how:(en.how||l.how);
   const all=allLessons(),idx=all.findIndex(x=>x.id===id);
   const prev=all[idx-1],next=all[idx+1];
   const p=courseProgress(l.course);
-  document.getElementById("main").innerHTML=`
-   <div class="lessonHead"><span class="meta">${esc(ar?l.course.title:l.course.en)} · ${esc(l.unit||"")} · ${l.mins} ${t().mins}</span>
-   <h1>${esc(ar?l.title:l.enTitle)}</h1>
-   <div class="goal"><b>${t().goal}:</b> ${esc(ar?String(l.goal).replace(/^أن\s+/,""):(en.goal||l.goal))}</div></div>
-   <section class="block"><h2>${t().concept}</h2>${concept.map(x=>`<p>${esc(x)}</p>`).join("")}
-     <h3>${t().why}</h3><p>${esc(ar?l.why:(en.why||l.why))}</p></section>
-   <section class="block"><h2>${t().example}</h2>${visualHTML(l.visual,l.id)}
-     ${!ar&&en.visualCaption?`<p class="meta">${esc(en.visualCaption)}</p>`:""}</section>
-   <section class="block"><h2>${t().how}</h2><ol class="how">${how.map(x=>`<li>${esc(x)}</li>`).join("")}</ol></section>
-   <section class="block limits"><h2>${t().limits}</h2><p>${esc(ar?l.limits:(en.limits||l.limits))}</p></section>
-   <section class="block"><h2>${t().task}</h2>
+  /* كل مرحلة قسم واحد من الدرس كما هو، بلا حذف: 1 هدف+مفهوم١، 2 مفهوم٢+لماذا،
+     3 مثال/مختبر، 4 تطبيق+انتبه، 5 مهمة، 6 اختبار+إنهاء */
+  const stageHTML=[
+   `<section class="block"><h2>${t().concept}</h2><p>${esc(concept[0]||"")}</p></section>`,
+   `<section class="block"><h2>${t().concept}</h2>${concept.slice(1).map(x=>`<p>${esc(x)}</p>`).join("")}
+     <h3>${t().why}</h3><p>${esc(ar?l.why:(en.why||l.why))}</p></section>`,
+   `<section class="block"><h2>${t().example}</h2>${visualHTML(l.visual,l.id)}
+     ${!ar&&en.visualCaption?`<p class="meta">${esc(en.visualCaption)}</p>`:""}</section>`,
+   `<section class="block"><h2>${t().how}</h2><ol class="how">${how.map(x=>`<li>${esc(x)}</li>`).join("")}</ol></section>
+    <section class="block limits"><h2>${t().limits}</h2><p>${esc(ar?l.limits:(en.limits||l.limits))}</p></section>`,
+   `<section class="block"><h2>${t().task}</h2>
      ${l.task.kind==="choice"
        ?choiceHTML(l.id+"-task",ar?l.task.prompt:(en.task||l.task.prompt),l.task.options,l.task.answer,l.task.feedback)
        :`<p><b>${esc(ar?l.task.prompt:(en.task||l.task.prompt))}</b></p>
@@ -436,16 +442,39 @@ function openLesson(id,keepScroll){
          <p><button class="primaryBtn" id="checkWrite">${t().check}</button>
          <button class="ghostBtn" data-show="${l.id}-task">${t().show}</button></p>
          <div id="writeFb"></div><div id="show-${l.id}-task"></div>`}
-   </section>
-   <section class="block"><h2>${t().quiz}</h2>
+   </section>`,
+   `<section class="block"><h2>${t().quiz}</h2>
      ${choiceHTML(l.id+"-quiz",ar?l.quiz.q:(en.quizQ||l.quiz.q),ar?l.quiz.options:(en.quizOptions||l.quiz.options),l.quiz.answer,ar?l.quiz.why:(en.quizWhy||l.quiz.why))}
    </section>
-   ${p.done===p.total?`<div class="cert"><h2>${t().cert}</h2><p>${esc(ar?l.course.title:l.course.en)}</p><p class="meta">${t().certReady}</p></div>`:""}
-   <div class="navRow">
+   ${p.done===p.total?`<div class="cert"><h2>${t().cert}</h2><p>${esc(ar?l.course.title:l.course.en)}</p><p class="meta">${t().certReady}</p></div>`:""}`
+  ][stage];
+  document.getElementById("main").innerHTML=`
+   <div class="lessonHead"><span class="meta">${esc(ar?l.course.title:l.course.en)} · ${esc(l.unit||"")} · ${l.mins} ${t().mins}</span>
+   <h1>${esc(ar?l.title:l.enTitle)}</h1>
+   <div class="goal"><b>${t().goal}:</b> ${esc(ar?String(l.goal).replace(/^أن\s+/,""):(en.goal||l.goal))}</div></div>
+   <div class="stageBar">
+     <div class="stageMeta"><span>${t().stage} ${stage+1} ${t().of} ${STAGE_COUNT} — ${esc(t().stages[stage])}</span>
+     <span class="meta">${Math.round((stage+1)/STAGE_COUNT*100)}%</span></div>
+     <div class="stageTrack"><i style="width:${(stage+1)/STAGE_COUNT*100}%"></i></div>
+     <div class="stageDots">${Array.from({length:STAGE_COUNT},(_,i)=>
+       `<button type="button" class="stageDot ${i===stage?"on":i<stage?"doneStage":""}" data-stage="${i}" aria-label="${t().stage} ${i+1}: ${esc(t().stages[i])}" ${i===stage?'aria-current="step"':""}>${i+1}</button>`).join("")}</div>
+   </div>
+   ${stageHTML}
+   <div class="stageNav">
+     ${stage>0?`<button class="ghostBtn" id="stagePrevBtn">${ar?"›":"‹"} ${t().stagePrev}</button>`:"<span></span>"}
+     ${stage<STAGE_COUNT-1
+       ?`<button class="primaryBtn" id="stageNextBtn">${t().stageNext} ${ar?"‹":"›"}</button>`
+       :`<button class="primaryBtn" id="doneBtn">${state.done[l.id]?t().done:t().markDone}</button>`}
+   </div>
+   <div class="lessonNav">
      ${prev?`<button class="ghostBtn" id="prevBtn">‹ ${t().prev}</button>`:"<span></span>"}
-     <button class="primaryBtn" id="doneBtn">${state.done[l.id]?t().done:t().markDone}</button>
      ${next?`<button class="ghostBtn" id="nextBtn">${t().next} ›</button>`:"<span></span>"}
    </div>`;
+  document.querySelectorAll("[data-stage]").forEach(b=>b.onclick=()=>{
+    stageState.index=+b.dataset.stage;openLesson(id);});
+  const sp=document.getElementById("stagePrevBtn"),sn=document.getElementById("stageNextBtn");
+  if(sp)sp.onclick=()=>{stageState.index=stage-1;openLesson(id);};
+  if(sn)sn.onclick=()=>{stageState.index=stage+1;openLesson(id);};
   document.querySelectorAll("[data-choice]").forEach(b=>b.onclick=()=>{
     state.answers[b.dataset.choice]=+b.dataset.i;saveState();openLesson(id,true);});
   document.querySelectorAll("[data-show]").forEach(b=>b.onclick=()=>{
@@ -458,7 +487,8 @@ function openLesson(id,keepScroll){
   if(cw)cw.onclick=()=>{const v=document.getElementById("write-"+l.id).value.trim();
     state.answers[l.id+"-write"]=v;saveState();
     document.getElementById("writeFb").innerHTML=`<div class="feedback">${v.length>=15?esc(l.task.feedback||""):esc(ar?"اكتب جملة كاملة على الأقل ثم قارنها بالإجابة النموذجية.":"Write at least one full sentence, then compare with the model answer.")}</div>`;};
-  document.getElementById("doneBtn").onclick=()=>{
+  const db=document.getElementById("doneBtn");
+  if(db)db.onclick=()=>{
     state.done[l.id]=true;saveState();
     if(next)openLesson(next.id);else renderHome();};
   const pb=document.getElementById("prevBtn"),nb=document.getElementById("nextBtn");

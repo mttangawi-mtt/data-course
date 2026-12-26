@@ -1,13 +1,17 @@
-/* تصوير البيانات — style.css (نظام تصميم المنصات: كحلي/تركوازي، غامق افتراضيًا)
+/* تصوير البيانات — style.css (ألوان «البيانات» القديمة المستعادة: أخضر مزرقّ عميق
+   #0b5563/#083f4a/#06222b + كحلي #102a43 + كهرماني #ffc24d/#f2b33d،
+   أسطح فاتحة #f4f7f7. مصدرها ~/workspace/data-course/style.css)
    خصائص منطقية ليعمل RTL/LTR. الألوان في :root فقط. */
-:root{color-scheme:dark;--bg:#0b1226;--bg2:#0e1730;--surface:#141e38;--surface2:#1b2748;
---text:#edf1fa;--muted:#9aa7c7;--border:#27355e;--accent:#5ec8b4;--accentText:#06231d;
---bad:#f28b82;--badBg:#3a1f24;--good:#3ecf8e;--goodBg:#123528;--warnBg:#38301c;
---phone:#101a33;--phoneBar:#1b2748;--shadow:0 8px 28px rgba(0,0,0,.35);--radius:16px}
-html[data-theme="light"]{color-scheme:light;--bg:#edf3f0;--bg2:#e3ede8;--surface:#fbfdfc;--surface2:#eef5f1;
---text:#1d2b27;--muted:#3f544c;--border:#c3d6cc;--accent:#0d6b59;--accentText:#fff;
---bad:#b3261e;--badBg:#fbeae6;--good:#126e3c;--goodBg:#e6f3ea;--warnBg:#fdf3e0;
---phone:#fff;--phoneBar:#eef5f1;--shadow:0 8px 28px rgba(29,43,39,.10)}
+:root{color-scheme:dark;--bg:#0a1b22;--bg2:#0e242e;--surface:#122e3a;--surface2:#173947;
+--text:#e6f1f2;--muted:#a9c4cb;--border:#1e4250;--accent:#2fa3b5;--accentText:#06222b;
+--teal:#0b5563;--teal-d:#083f4a;--deep:#06222b;--navy:#102a43;--amber:#f2b33d;--amberHi:#ffc24d;
+--bad:#e89a94;--badBg:#402422;--good:#6fc79b;--goodBg:#17382b;--warnBg:#3d2f10;
+--phone:#0e242e;--phoneBar:#173947;--shadow:0 1px 2px rgba(0,0,0,.35),0 12px 32px -14px rgba(0,0,0,.6);--radius:16px}
+html[data-theme="light"]{color-scheme:light;--bg:#f4f7f7;--bg2:#e9f0f0;--surface:#fff;--surface2:#eef4f4;
+--text:#0e2a33;--muted:#3d5a63;--border:#d8e4e6;--accent:#0b5563;--accentText:#fff;
+--teal:#0b5563;--teal-d:#083f4a;--deep:#06222b;--navy:#102a43;--amber:#d98e04;--amberHi:#ffc24d;
+--bad:#b4443c;--badBg:#f7e3e1;--good:#2e7d5b;--goodBg:#e0f0e7;--warnBg:#fbeed3;
+--phone:#fff;--phoneBar:#eef4f4;--shadow:0 1px 2px rgba(8,63,74,.06),0 10px 30px -14px rgba(8,63,74,.22)}
 *{box-sizing:border-box}
 body{margin:0;font-family:"IBM Plex Sans Arabic",system-ui,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.75}
 button{font:inherit;cursor:pointer}
@@ -15,7 +19,7 @@ button{font:inherit;cursor:pointer}
 .topbar{position:sticky;top:0;z-index:20;display:flex;gap:12px;align-items:center;justify-content:space-between;
 padding:10px 18px;background:var(--bg2);border-bottom:1px solid var(--border)}
 .brand{background:none;border:0;font-size:1.2rem;font-weight:700;color:var(--text);display:flex;gap:9px;align-items:center}
-.brandMark{width:36px;height:36px;border-radius:11px;background:var(--accent);color:var(--accentText);
+.brandMark{width:36px;height:36px;border-radius:11px;background:linear-gradient(140deg,#0b5563,#102a43);color:#ffc24d;
 display:flex;align-items:center;justify-content:center;font-size:17px}
 .topActions{display:flex;gap:8px;align-items:center}
 #search{padding:8px 12px;border:1px solid var(--border);border-radius:12px;background:var(--surface);color:var(--text);min-width:170px;font:inherit}
@@ -31,14 +35,18 @@ padding:6px 10px;border-radius:10px;font-size:.92rem;align-items:baseline}
 .sideLesson.active{background:var(--surface2);color:var(--text);font-weight:700}
 .sideLesson .done{color:var(--good);font-weight:800}
 .main{padding:26px clamp(16px,4vw,44px) 70px;min-width:0}
+.hero{background:linear-gradient(150deg,#083f4a,#102a43 72%);color:#eaf4f5;border-radius:22px;padding:30px 30px 24px}
 .hero h1{font-size:clamp(1.8rem,4vw,2.5rem);margin:.2em 0}
-.hero p{color:var(--muted);max-width:65ch}
+.hero p{color:#bfd9dd;max-width:65ch}
+.hero .meta{color:#9fc3ca}
+.hero .bar{background:rgba(255,255,255,.16)}
+.hero .bar>i{background:linear-gradient(90deg,#ffc24d,#2fa3b5)}
 .courseGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:22px}
 .courseCard{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px;text-align:start;color:var(--text);box-shadow:var(--shadow)}
 .courseCard:hover{border-color:var(--accent)}
 .courseCard h3{margin:.1em 0}.courseCard p{color:var(--muted);font-size:.94rem}
 .bar{height:8px;background:var(--surface2);border-radius:99px;overflow:hidden;margin:10px 0 4px}
-.bar>i{display:block;height:100%;background:var(--accent)}
+.bar>i{display:block;height:100%;background:linear-gradient(90deg,var(--amberHi),var(--accent))}
 .meta{color:var(--muted);font-size:.86rem}
 .lessonHead h1{margin:.15em 0 .3em;font-size:clamp(1.5rem,3.4vw,2.05rem)}
 .goal{background:var(--goodBg);border:1px solid var(--border);border-radius:var(--radius);padding:12px 16px}
@@ -267,12 +275,12 @@ background:linear-gradient(180deg,rgba(90,58,34,.15),rgba(36,26,16,.88)),linear-
 .svgTitle{fill:var(--text);font-size:15px;font-weight:700;font-family:inherit}
 .svgGrid{stroke:var(--border);stroke-width:1;stroke-dasharray:3 4}
 .svgBar{fill:var(--accent)}
-.svgBarHi{fill:#f2b879}
+.svgBarHi{fill:#f2b33d}
 .svgLine{fill:none;stroke:var(--accent);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
-.svgLine2{fill:none;stroke:#f2b879;stroke-width:3;stroke-linejoin:round}
+.svgLine2{fill:none;stroke:#f2b33d;stroke-width:3;stroke-linejoin:round}
 .svgArea{fill:var(--accent);opacity:.18}
 .svgDot{fill:var(--accent);stroke:var(--bg);stroke-width:2}
-.svgScatter{fill:#8ab4f8;opacity:.85}
+.svgScatter{fill:#2f6690;opacity:.85}
 .svgSlice{stroke:var(--bg);stroke-width:2}
 .svgHeatLab{fill:#06231d;font-size:13px;font-weight:700;font-family:inherit}
 .compareCol .chartBox{margin-top:6px}
@@ -303,14 +311,14 @@ html[data-theme="light"] table.sheet .sheetHead{background:#1d6b45}
 table.sheet td.sheetHi{background:var(--warnBg);outline:2px solid #f2b879;outline-offset:-2px;font-weight:700}
 /* خريطة مرسومة */
 .mapWindow{position:relative;border:1.5px solid var(--border);border-radius:16px;overflow:hidden;margin:12px 0;box-shadow:var(--shadow)}
-.mapLand{fill:#e8e3d5}html[data-theme="dark"] .mapLand{fill:#1c2745}
+.mapLand{fill:#e8e3d5}html[data-theme="dark"] .mapLand{fill:#0e242e}
 .mapPark{fill:#cfe3c0}html[data-theme="dark"] .mapPark{fill:#1e3a2e}
 .mapRoad{fill:none;stroke:#fff;stroke-width:13;stroke-linecap:round}
-html[data-theme="dark"] .mapRoad{stroke:#33436e}
+html[data-theme="dark"] .mapRoad{stroke:#2a5566}
 .mapRoadMain{fill:none;stroke:#f7c873;stroke-width:17;stroke-linecap:round}
 .mapTraffic{fill:none;stroke:#d64541;stroke-width:6;stroke-linecap:round}
 .mapTrafficOk{fill:none;stroke:#3ecf8e;stroke-width:6;stroke-linecap:round}
-.mapPin path{fill:#d64541}.mapPin.small path{fill:#8ab4f8}
+.mapPin path{fill:#d64541}.mapPin.small path{fill:#2f6690}
 .mapPinDot{fill:#fff}
 .mapMe{fill:#2b6cb0;stroke:#fff;stroke-width:3}
 .mapMeRing{fill:#2b6cb0;opacity:.18}
@@ -396,8 +404,24 @@ html[data-theme="light"] .pivotTable th{background:#1d6b45}
 .labBarTrack i{display:block;height:100%;background:var(--accent);border-radius:7px;transition:width .35s}
 .axisChart{display:flex;gap:56px;justify-content:center;align-items:flex-end;height:215px;border-bottom:2px solid var(--border);padding-top:12px}
 .axisCol{display:flex;flex-direction:column;align-items:center;gap:6px;justify-content:flex-end;height:100%}
-.axisBar{display:block;width:86px;background:#8ab4f8;border-radius:7px 7px 0 0;transition:height .35s}
+.axisBar{display:block;width:86px;background:#2f6690;border-radius:7px 7px 0 0;transition:height .35s}
 .axisBar2{background:var(--accent)}
 @media(max-width:860px){.pivotWrap,.pbiReport,.pbiQuery,.dashGrid{grid-template-columns:1fr}
 .pbiPanes{border-inline-start:0;border-top:1px solid var(--border)}
 .mapCard{position:static;max-width:none;border-radius:0;border:0;border-top:1px solid var(--border)}}
+
+/* ===== مراحل الدرس: مرحلة واحدة في كل مرة ===== */
+.stageBar{margin:16px 0 4px}
+.stageMeta{display:flex;justify-content:space-between;gap:10px;align-items:baseline;font-weight:700}
+.stageMeta .meta{font-weight:500}
+.stageTrack{height:8px;background:var(--surface2);border-radius:99px;overflow:hidden;margin:8px 0}
+.stageTrack>i{display:block;height:100%;background:linear-gradient(90deg,#ffc24d,#2fa3b5);transition:width .3s}
+.stageDots{display:flex;gap:7px;flex-wrap:wrap}
+.stageDot{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--border);background:var(--surface);
+color:var(--muted);font:inherit;font-weight:700;font-size:.88rem;cursor:pointer;padding:0}
+.stageDot:hover{border-color:var(--accent);color:var(--text)}
+.stageDot.on{background:var(--teal);border-color:var(--teal);color:#ffc24d}
+.stageDot.doneStage{border-color:var(--accent);color:var(--accent)}
+.stageNav{display:flex;justify-content:space-between;gap:12px;margin-top:22px;flex-wrap:wrap}
+.stageNav .primaryBtn{min-width:190px}
+.lessonNav{display:flex;justify-content:space-between;gap:12px;margin-top:14px;flex-wrap:wrap}

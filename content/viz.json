@@ -1,0 +1,1338 @@
+[
+ {
+  "concept": [
+   "تصوير البيانات تمثيل بصري لبيانات صُمم ليساعد الإنسان على أداء مهمة بفاعلية أكبر: مقارنة، أو اكتشاف اتجاه، أو رصد شذوذ، أو اتخاذ قرار. ليس زخرفة للأرقام ولا استعراضًا للألوان؛ فكل عنصر في الرسم يجب أن يخدم المهمة أو يُحذف. هذه قاعدة «الوظيفة أولًا، ثم الشكل»: رسم بسيط يجيب بوضوح خير من رسم مبهر يربك.",
+   "مقياسان يحكمان جودة الرسم: الحمل المعرفي، أي الجهد الذهني لفك شفرته، ونسبة الإشارة إلى الضجيج، أي نصيب ما يفيد المهمة مما يشتت عنها. شبكة كثيفة وألوان صارخة وثلاثة أبعاد لا معنى لها ضجيج يرفع الحمل ويخفي الإشارة. اسأل عن كل عنصر: ماذا يضيف للإجابة؟ فإن لم تجد جوابًا فاحذفه."
+  ],
+  "en": {
+   "concept": [
+    "Data visualization is a visual representation of data designed to help people perform a task more effectively: compare, spot a trend, detect an anomaly, decide. It is not decoration; every element must serve the task or be removed. Function first, form next.",
+    "Two measures judge quality: cognitive load, the mental effort to decode, and signal-to-noise ratio, the share of useful versus distracting elements. Dense grids and meaningless 3D are noise hiding the signal."
+   ],
+   "goal": "Define data visualization as a thinking tool and apply function before form",
+   "how": [
+    "State the chart task in one sentence first",
+    "Remove elements not serving it",
+    "Highlight the key finding",
+    "Test whether the answer reads in five seconds"
+   ],
+   "limits": "Simplicity is not deleting needed information; title, axes, units, and source are functional.",
+   "quizOptions": [
+    "Useful elements versus distracting ones",
+    "Screen resolution",
+    "Number of colors",
+    "Chart size"
+   ],
+   "quizQ": "What is signal-to-noise ratio in a chart?",
+   "quizWhy": "Raise signal, cut noise, read faster and truer.",
+   "task": "A chart with 3D shadows, seven colors, dense grid, for three cities. Verdict?",
+   "visualCaption": "Same city data: cluttered chart versus clean functional chart.",
+   "why": "Visualization is thinking with the eye; less noise, clearer pattern."
+  },
+  "enTitle": "What is data visualization? Function before form",
+  "goal": "أن تعرّف تصوير البيانات بوصفه أداة تفكير، وتطبق قاعدة الوظيفة قبل الشكل",
+  "how": [
+   "حدّد مهمة الرسم في جملة قبل رسمه",
+   "احذف كل عنصر لا يخدم المهمة: شبكات وألوان وظلال زائدة",
+   "أبرز النتيجة الأهم بلون أو تسمية مباشرة",
+   "اختبر: هل تُقرأ الإجابة في خمس ثوانٍ؟"
+  ],
+  "id": "viz-1",
+  "limits": "البساطة ليست حذف المعلومات اللازمة؛ عنوان ومحاور ووحدات ومصدر عناصر وظيفية لا ضجيج.",
+  "mins": 7,
+  "quiz": {
+   "answer": 0,
+   "options": [
+    "نصيب العناصر المفيدة للمهمة مقابل المشتتة عنها",
+    "دقة الشاشة",
+    "عدد الألوان",
+    "حجم الرسم"
+   ],
+   "q": "ما نسبة الإشارة إلى الضجيج في رسم؟",
+   "why": "ارفع الإشارة واحذف الضجيج فيُقرأ الرسم أسرع وأصدق."
+  },
+  "task": {
+   "answer": 0,
+   "feedback": "كل زخرفة لا تخدم المهمة تسرق انتباهًا من الإجابة.",
+   "kind": "choice",
+   "model": "بسّطه: وظيفة قبل شكل.",
+   "options": [
+    "ضجيج يرفع الحمل المعرفي ويخفي الإشارة؛ بسّطه إلى أعمدة نظيفة",
+    "احترافي لأنه غني بصريًا",
+    "يحتاج لونًا ثامنًا"
+   ],
+   "prompt": "رسم فيه ظلال ثلاثية الأبعاد وسبعة ألوان وشبكة كثيفة، والبيانات ثلاث مدن فقط. ما الحكم؟"
+  },
+  "title": "ما تصوير البيانات؟ وظيفة قبل شكل",
+  "unit": "المبادئ",
+  "visual": {
+   "a": {
+    "chartTitle": "المبيعات!!!",
+    "kind": "pie",
+    "label": "ضجيج كثير",
+    "labels": [
+     "مكة",
+     "جدة",
+     "الرياض"
+    ],
+    "values": [
+     235,
+     169,
+     143
+    ]
+   },
+   "b": {
+    "chartTitle": "مكة تتصدر المبيعات",
+    "kind": "bar",
+    "label": "إشارة واضحة",
+    "labels": [
+     "مكة",
+     "جدة",
+     "الرياض"
+    ],
+    "values": [
+     235,
+     169,
+     143
+    ]
+   },
+   "caption": "بيانات المدن نفسها: رسم مثقل بالزخرفة مقابل رسم وظيفي نظيف.",
+   "type": "compare",
+   "verdict": "الدائري يخفي الفروق في زوايا متقاربة وعنوانه لا يقول شيئًا. الأعمدة المرتبة بعنوان نتيجة تجيب في نظرة؛ الوظيفة انتصرت على الشكل."
+  },
+  "why": "التصوير تفكير بالعين؛ حين يقل الضجيج يظهر النمط وحده، وحين يكثر يضيع القرار بين الزخارف."
+ },
+ {
+  "concept": [
+   "كل رسم، مهما بدا معقدًا، مبني من مكوّنين. العلامات Marks أشكال هندسية تمثل عناصر البيانات: نقطة لكل طالب في رسم الانتشار، وخط يصل الأشهر، وعمود لكل مدينة. والقنوات Channels خصائص العلامة التي تتغير لتعبر عن قيمة: موضع النقطة على المحور، وطول العمود، ولون القطعة، وحجم الفقاعة، وزاوية الشريحة.",
+   "بهذا التفكيك تقرأ أي رسم جديد وتسأل سؤالين: ما العلامة هنا؟ وبأي قناة رُمّزت القيمة؟ ففي الخريطة العلامة دبوس والقناة موضعه الجغرافي ولون الطريق، وفي لوحة المؤشرات العلامة رقم كبير وقناته حجمه ولونه. من يملك هذين السؤالين لا يخيفه رسم غريب."
+  ],
+  "en": {
+   "concept": [
+    "Every chart is built from two components. Marks are geometric shapes representing data items: a point per student, a line across months, a bar per city. Channels are mark properties that vary to express value: position, length, color, size, angle.",
+    "With this decomposition you can read any new chart: what is the mark, and which channel encodes the value? On a map the mark is a pin, channels its position and road color."
+   ],
+   "goal": "Decompose any chart into marks representing data and channels encoding values",
+   "how": [
+    "Pick a known chart and name its marks",
+    "Name the channel carrying the key value",
+    "Ask whether it reads precisely or approximately",
+    "Repeat on a map and KPI board"
+   ],
+   "limits": "Encoding many values in many channels confuses; one or two clear channels beat five competing.",
+   "quizOptions": [
+    "Chart title",
+    "Bar color",
+    "Bar length and top position on a common scale",
+    "Bar width"
+   ],
+   "quizQ": "In a bar chart, which channel represents each city's value?",
+   "quizWhy": "Length and position on a common scale are the bar channel.",
+   "task": "In a bubble chart each country is a bubble, axes income and lifespan, size population. Marks and channels?",
+   "visualCaption": "Basic marks: point, line, area; channels like position, length, color, size.",
+   "why": "Marks and channels are the design language of charts."
+  },
+  "enTitle": "Marks and channels: components of any chart",
+  "goal": "أن تفكك أي رسم إلى علامات تمثل البيانات وقنوات ترمّز قيمها",
+  "how": [
+   "اختر رسمًا تعرفه وسمِّ علاماته",
+   "سمِّ القناة التي تحمل القيمة الأهم",
+   "اسأل: هل القناة دقيقة القراءة أم تقريبية؟",
+   "كرر على خريطة ولوحة مؤشرات"
+  ],
+  "id": "viz-2",
+  "limits": "ترميز قيم كثيرة بقنوات كثيرة في رسم واحد يربك؛ قناة أو قناتان واضحتان خير من خمس متنافسة.",
+  "mins": 7,
+  "quiz": {
+   "answer": 2,
+   "options": [
+    "عنوان الرسم",
+    "لون العمود",
+    "طول العمود وموضع قمته على مقياس مشترك",
+    "عرض العمود"
+   ],
+   "q": "في رسم الأعمدة، بأي قناة تُمثَّل قيمة كل مدينة؟",
+   "why": "الطول والموضع على مقياس مشترك قناة الأعمدة الأساسية."
+  },
+  "task": {
+   "answer": 1,
+   "feedback": "فقاعة لكل دولة علامة، وموضعها يرمّز قيمتين وحجمها قيمة ثالثة.",
+   "kind": "choice",
+   "model": "علامة فقاعة وقنوات موضع وحجم.",
+   "options": [
+    "العلامة لون، والقناة عنوان",
+    "العلامة فقاعة، والقنوات الموضع على المحورين والحجم",
+    "لا علامات فيه"
+   ],
+   "prompt": "في رسم فقاعات: كل دولة فقاعة، ومحوراها دخل وعمر، وحجم الفقاعة سكانها. ما العلامة والقنوات؟"
+  },
+  "title": "العلامات والقنوات: مكوّنات أي رسم",
+  "unit": "المبادئ",
+  "visual": {
+   "caption": "علامات أساسية: نقطة وخط ومساحة، وقنوات مثل الموضع والطول واللون والحجم.",
+   "chartTitle": "علامات وقنوات",
+   "kind": "marks",
+   "type": "chart",
+   "verdict": "العلامة هي الشكل الحامل للبيانات، والقناة هي ما يتغير فيه ليعبر عن القيمة. فكّك أي رسم بهذين السؤالين."
+  },
+  "why": "العلامات والقنوات لغة تصميم الرسوم؛ بها تختار ترميزًا دقيقًا وتكتشف ترميزًا مضللًا."
+ },
+ {
+  "concept": [
+   "ليست القنوات متساوية في عين الإنسان. أدقها الموضع على مقياس مشترك، كقمم الأعمدة على محور واحد، ثم الطول، ثم الزاوية والمساحة، ثم اللون والشكل في ذيل الدقة. لذلك تقارن بين عمودين متقاربين بثقة، وتتردد بين شريحتي دائري متقاربتين؛ فالزاوية والمساحة تُقرآن تقريبًا لا بدقة.",
+   "القاعدة التصميمية: أعطِ القيمة الأهم أقوى قناة. مقارنة دقيقة بين مدن؟ أعمدة بموضع وطول. إظهار أن جزءًا يقارب النصف؟ دائري قد يكفي. وتمييز فئات؟ لون. وحين ترى رسمًا يرمّز قيمًا دقيقة بالمساحة أو الزاوية فاعلم أن قارئه سيخطئ التقدير مهما حسنت نيته."
+  ],
+  "en": {
+   "concept": [
+    "Channels are not equal to the human eye. Most accurate is position on a common scale, then length, then angle and area, then color and shape. You compare two close bars confidently and hesitate between close pie slices.",
+    "Design rule: give the most important value the strongest channel. Precise city comparison means bars. Showing a part near half, pie may suffice. Color distinguishes categories."
+   ],
+   "goal": "Rank visual channels by human reading accuracy and give the strongest to your key value",
+   "how": [
+    "Rank position, length, angle, area, color",
+    "Give your key value position or length",
+    "Use color to distinguish, not for precise values",
+    "Replace pie with bars when shares are close"
+   ],
+   "limits": "Weak channels are not banned; area suits rough relative size.",
+   "quizOptions": [
+    "Angle",
+    "Shape",
+    "Color",
+    "Position on a common scale"
+   ],
+   "quizQ": "Most accurate channel for quantitative values?",
+   "quizWhy": "Position on a common scale is perceptually strongest.",
+   "task": "Precise comparison of five close branches. Which encoding?",
+   "visualCaption": "Close city shares by angle versus position and length.",
+   "why": "A weak channel for an important value makes readers err while thinking they read correctly."
+  },
+  "enTitle": "Channel accuracy: position beats angle",
+  "goal": "أن ترتّب القنوات البصرية بحسب دقة قراءة الإنسان لها، وتختار الأقوى لقيمك الأهم",
+  "how": [
+   "رتّب: موضع، طول، زاوية، مساحة، لون",
+   "حدّد القيمة الأهم في رسمك وأعطها الموضع أو الطول",
+   "استخدم اللون للتمييز والتنبيه لا للقيم الدقيقة",
+   "استبدل الدائري بأعمدة حين تتقارب الحصص"
+  ],
+  "id": "viz-3",
+  "limits": "القنوات الضعيفة ليست ممنوعة؛ المساحة للانطباع العام والحجم النسبي التقريبي مقبولة حين لا تهم الدقة.",
+  "mins": 7,
+  "quiz": {
+   "answer": 3,
+   "options": [
+    "الزاوية",
+    "الشكل",
+    "اللون",
+    "الموضع على مقياس مشترك"
+   ],
+   "q": "أي قناة أدق لقراءة القيم الكمية؟",
+   "why": "الموضع على مقياس مشترك أقوى القنوات إدراكًا."
+  },
+  "task": {
+   "answer": 2,
+   "feedback": "الموضع والطول أدق قناتين؛ المقارنة الدقيقة مكانهما.",
+   "kind": "choice",
+   "model": "أعمدة على مقياس مشترك.",
+   "options": [
+    "شرائح دائرية",
+    "دوائر بأحجام مختلفة",
+    "أعمدة مرتبة على مقياس مشترك"
+   ],
+   "prompt": "تريد مقارنة دقيقة بين مبيعات خمسة فروع متقاربة. أي ترميز تختار؟"
+  },
+  "title": "دقة القنوات: الموضع أقوى من الزاوية",
+  "unit": "المبادئ",
+  "visual": {
+   "a": {
+    "chartTitle": "حصص المبيعات",
+    "kind": "pie",
+    "label": "زاوية ومساحة: تقريبي",
+    "labels": [
+     "مكة",
+     "جدة",
+     "الرياض"
+    ],
+    "values": [
+     235,
+     169,
+     143
+    ]
+   },
+   "b": {
+    "chartTitle": "حصص المبيعات",
+    "kind": "bar",
+    "label": "موضع وطول: دقيق",
+    "labels": [
+     "مكة",
+     "جدة",
+     "الرياض"
+    ],
+    "values": [
+     235,
+     169,
+     143
+    ]
+   },
+   "caption": "حصص مدن متقاربة بالزاوية مقابل الموضع والطول: أيهما تقرأ بثقة؟",
+   "type": "compare",
+   "verdict": "في الدائري تخمّن أي شريحة أكبر، وفي الأعمدة ترى. القيمة نفسها، والقناة هي الفرق بين التخمين والقراءة."
+  },
+  "why": "اختيار قناة ضعيفة لقيمة مهمة يجعل القارئ يخطئ وهو يظن أنه قرأ؛ الدقة مسؤولية المصمم لا القارئ."
+ },
+ {
+  "concept": [
+   "بعض الخصائص البصرية تلتقطها العين قبل الانتباه الواعي: لون مختلف وسط رمادي، أو عنصر أكبر من جيرانه، أو خط مائل بين عمودية، أو حركة وسط سكون. نقطة حمراء واحدة بين عشرات الزرقاء تُرى فورًا دون بحث. هذا «الإدراك قبل الانتباه»، وهو أداة المصمم لتوجيه العين إلى النتيجة الأهم أو القيمة الشاذة.",
+   "استخدمه باقتصاد: أبرز عمود المدينة المتصدرة بلون مختلف وبقية الأعمدة بلون هادئ، أو لوّن نقطة التراجع في الخط. فإن أبرزت كل شيء لم يبرز شيء؛ فالتمييز يعمل بالندرة. وانتبه ألا يكون اللون وحده حامل المعنى، فبعض القراء لا يميزون ألوانًا بعينها."
+  ],
+  "en": {
+   "concept": [
+    "Some visual properties are caught before conscious attention: a different color among gray, a larger element, a tilted line, motion among stillness. One red dot among blue is seen instantly. This pre-attentive processing directs the eye to the key finding or outlier.",
+    "Use it sparingly: highlight the leading bar, keep others quiet. Highlight everything and nothing stands out; distinction works by rarity. Never let color alone carry meaning."
+   ],
+   "goal": "Use color and size to draw the eye to what matters before reading begins",
+   "how": [
+    "Pick the single most important element",
+    "Distinguish it by color or size, others quiet",
+    "Keep distinction rare",
+    "Add a text label so meaning is not color-only"
+   ],
+   "limits": "Highlighting everything cancels highlighting.",
+   "quizOptions": [
+    "A small footnote",
+    "A different color among uniform colors",
+    "A long title",
+    "Data source"
+   ],
+   "quizQ": "Which property is caught pre-attentively?",
+   "quizWhy": "Color, size, orientation, and motion are pre-attentive.",
+   "task": "A dashboard with 12 indicators all in loud different colors. Perceptual problem?",
+   "visualCaption": "One red dot among blue: you saw it before searching.",
+   "why": "Readers give your chart seconds; what the eye jumps to first is your actual message."
+  },
+  "enTitle": "Pre-attentive processing: what the eye jumps to",
+  "goal": "أن تستخدم اللون والحجم لجذب العين إلى الأهم قبل أن يبدأ القارئ القراءة",
+  "how": [
+   "حدّد العنصر الأهم الواحد في رسمك",
+   "ميّزه بلون أو حجم وبقية العناصر هادئة",
+   "تأكد أن التمييز نادر: عنصر أو عنصران لا أكثر",
+   "أضف تسمية نصية حتى لا يعتمد المعنى على اللون وحده"
+  ],
+  "id": "viz-4",
+  "limits": "إبراز كل قيمة بلون صارخ يلغي الإبراز؛ العين لا تستطيع أن تقفز إلى كل شيء.",
+  "mins": 6,
+  "quiz": {
+   "answer": 1,
+   "options": [
+    "حاشية صغيرة أسفل الرسم",
+    "لون مختلف وسط ألوان موحدة",
+    "عنوان طويل",
+    "مصدر البيانات"
+   ],
+   "q": "أي خاصية تُلتقط قبل الانتباه الواعي؟",
+   "why": "اللون والحجم والاتجاه والحركة خصائص قبل انتباهية."
+  },
+  "task": {
+   "answer": 2,
+   "feedback": "الإدراك قبل الانتباه يعمل بالاختلاف النادر؛ تعميمه يلغيه.",
+   "kind": "choice",
+   "model": "لا عنصر يبرز لأن الكل مبرز.",
+   "options": [
+    "الألوان قليلة",
+    "لا مشكلة",
+    "كل شيء يصرخ فلا يقفز شيء؛ فقد الإبراز معناه بالندرة"
+   ],
+   "prompt": "لوحة فيها 12 مؤشرًا كلها بألوان صارخة مختلفة. ما مشكلتها الإدراكية؟"
+  },
+  "title": "الإدراك قبل الانتباه: ما تقفز إليه العين",
+  "unit": "الإدراك",
+  "visual": {
+   "caption": "نقطة حمراء واحدة بين نقاط زرقاء: رأيتها قبل أن تبحث عنها.",
+   "chartTitle": "أين النقطة المختلفة؟",
+   "kind": "dots",
+   "type": "chart",
+   "verdict": "لم تعدّ النقاط ولم تمسح الصفوف؛ اللون المختلف قفز إلى عينك. هكذا توجّه قارئ رسمك إلى الأهم."
+  },
+  "why": "القارئ يمنح رسمك ثواني؛ ما تقفز إليه عينه أولًا هو رسالتك الفعلية، فاختره قصدًا لا صدفة."
+ },
+ {
+  "concept": [
+   "العين لا ترى عناصر منفصلة بل تجمّعها في كليات وفق مبادئ Gestalt. القرب: ما تقارب في المكان يُفهم مجموعة واحدة، فبطاقات المؤشرات المتقاربة قسم، والرسم البعيد عنها قسم آخر. والتشابه: ما تشابه لونه أو شكله يُجمَع معًا، فأعمدة المدينة نفسها بلون واحد تُقرأ فريقًا واحدًا عبر الرسوم. والاستمرارية: العين تتبع الخط المتصل وتكمله.",
+   "بهذه المبادئ تنظّم لوحتك دون رسم صناديق حول كل شيء: قرّب ما يتصل، وباعد ما ينفصل، ووحّد ألوان الفئة الواحدة في كل الرسوم، فيفهم القارئ البنية قبل قراءة أي رقم. وإن خالفت المبادئ، كأن تباعد مؤشرًا عن رسمه، بحثت العين وتشتت المعنى."
+  ],
+  "en": {
+   "concept": [
+    "The eye groups elements into wholes by Gestalt principles. Proximity: near things read as one group. Similarity: same color or shape groups together across charts. Continuity: the eye follows connected lines.",
+    "Organize dashboards without boxes everywhere: bring related items close, separate sections with space, keep each category's color constant across charts. Structure is understood before any number is read."
+   ],
+   "goal": "Organize charts and dashboards by proximity and similarity instead of extra borders",
+   "how": [
+    "Place KPIs near their charts, separate sections",
+    "Keep category colors constant across the board",
+    "Use whitespace instead of many borders",
+    "Check visual grouping matches meaning grouping"
+   ],
+   "limits": "Similar colors for different categories imply a false relation.",
+   "quizOptions": [
+    "None",
+    "Continuity",
+    "Similarity of color grouping the category",
+    "Proximity"
+   ],
+   "quizQ": "Makkah bars are blue in every chart. Which principle?",
+   "quizWhy": "Shared color groups a category wherever it appears.",
+   "task": "A sales KPI sits far from its sales chart, beside inventory. Effect?",
+   "visualCaption": "Proximity groups dots; color similarity groups alternating dots.",
+   "why": "Silent visual organization replaces much explanation."
+  },
+  "enTitle": "Gestalt principles: how the eye groups elements",
+  "goal": "أن تنظّم رسومك ولوحاتك بالقرب والتشابه بدل الحدود والخطوط الزائدة",
+  "how": [
+   "قرّب المؤشر من رسمه وباعد بين الأقسام المختلفة",
+   "وحّد لون كل فئة في جميع رسوم اللوحة",
+   "استخدم الفراغ فاصلًا بدل خطوط وحدود كثيرة",
+   "اسأل: هل التجميع المرئي يطابق تجميع المعنى؟"
+  ],
+  "id": "viz-5",
+  "limits": "تشابه لونين لفئتين مختلفتين في رسمين متجاورين يوهم بعلاقة غير موجودة؛ ثبات معنى اللون شرط.",
+  "mins": 7,
+  "quiz": {
+   "answer": 2,
+   "options": [
+    "لا مبدأ",
+    "الاستمرارية",
+    "التشابه: اللون الموحد يجمع الفئة عبر الرسوم",
+    "القرب"
+   ],
+   "q": "أعمدة «مكة» زرقاء في كل رسوم اللوحة. أي مبدأ يعمل؟",
+   "why": "تشابه اللون يجعل العين تجمع عناصر الفئة أينما ظهرت."
+  },
+  "task": {
+   "answer": 2,
+   "feedback": "القرب تجميع بصري؛ وضع العنصر بجانب غير قسمه يضلل القراءة.",
+   "kind": "choice",
+   "model": "يُربط بالمخزون خطأ بسبب القرب.",
+   "options": [
+    "يبدو أجمل",
+    "لا أثر",
+    "العين تربطه بالمخزون لقربه منه فيُفهم خطأ"
+   ],
+   "prompt": "لوحة فيها مؤشر مبيعات بعيد عن رسم مبيعاته وبجانب رسم المخزون. ما أثره؟"
+  },
+  "title": "مبادئ Gestalt: كيف تجمّع العين العناصر",
+  "unit": "الإدراك",
+  "visual": {
+   "caption": "قرب يجمع النقاط مجموعتين، وتشابه لون يجمع المتناوبة فريقين.",
+   "chartTitle": "القرب والتشابه",
+   "kind": "gestalt",
+   "type": "chart",
+   "verdict": "لم ترسم حدودًا حول المجموعات؛ المسافة واللون قاما بالتجميع. هكذا تنظّم لوحتك بصمت."
+  },
+  "why": "التنظيم البصري الصامت يختصر شرحًا كثيرًا؛ القارئ يفهم تجميعك من المسافات والألوان قبل العناوين."
+ },
+ {
+  "concept": [
+   "للون في الرسوم ثلاث وظائف وثلاث لوحات. الفئوية ألوان متميزة لفئات لا ترتيب بينها: مدينة لكل لون. والمتدرجة درجات لون واحد من الفاتح إلى الغامق لقيم مرتبة: كثافة طلبات الأحياء في خريطة حرارية، فالغامق أكثر. والمتباعدة لونان متقابلان حول وسط محايد لقيم لها اتجاهان: ربح وخسارة، أو فوق المتوسط وتحته.",
+   "اختيار اللوحة الخاطئة يضلل: ألوان فئوية صارخة لقيم متدرجة توحي بانقطاعات غير موجودة، وتدرج واحد لفئات يوحي بترتيب غير موجود. وقلّل عدد الألوان، وثبّت معناها عبر التقرير، وتأكد أن الرسم يُفهم لو طُبع رماديًا، فبعض القراء لا يميزون الأحمر من الأخضر."
+  ],
+  "en": {
+   "concept": [
+    "Color has three chart jobs and palettes. Categorical: distinct hues for unordered categories. Sequential: shades of one hue for ordered values, darker means more. Diverging: two opposing hues around a neutral middle for profit and loss.",
+    "The wrong palette misleads: loud categorical colors for graded values imply false breaks. Limit colors, keep meanings constant, and check the chart works in grayscale."
+   ],
+   "goal": "Choose a palette by data type and respect color-vision differences",
+   "how": [
+    "Ask categories, ordered values, or two directions",
+    "Pick the matching palette, few colors",
+    "Keep category colors constant",
+    "Test in grayscale and color-blind simulation"
+   ],
+   "limits": "Do not encode precise values in color shade alone; add numbers where precision matters.",
+   "quizOptions": [
+    "Diverging with neutral zero",
+    "Random categorical",
+    "Gray only",
+    "Sequential blue"
+   ],
+   "quizQ": "Profitable and losing branches around zero. Which palette?",
+   "quizWhy": "Two directions around a neutral middle need diverging.",
+   "task": "A heatmap of order density by district and day. Which palette?",
+   "visualCaption": "Three palettes for three jobs.",
+   "why": "Color is the strongest signal and fastest deceiver."
+  },
+  "enTitle": "Color in charts: categorical, sequential, diverging",
+  "goal": "أن تختار لوحة ألوان بحسب نوع بياناتك، وتراعي من لا يميز بعض الألوان",
+  "how": [
+   "اسأل: فئات أم قيم مرتبة أم اتجاهان حول وسط؟",
+   "اختر اللوحة المطابقة وقلّل ألوانها",
+   "ثبّت لون كل فئة في كل الرسوم",
+   "اختبر الرسم رماديًا وبمحاكاة عمى ألوان"
+  ],
+  "id": "viz-6",
+  "limits": "لا ترمّز قيمة دقيقة بدرجة لون؛ العين تقارن الدرجات تقريبًا، فأضف أرقامًا حيث تهم الدقة.",
+  "mins": 8,
+  "quiz": {
+   "answer": 0,
+   "options": [
+    "متباعدة: لون للربح وآخر للخسارة ووسط محايد عند الصفر",
+    "فئوية عشوائية",
+    "رمادية فقط",
+    "متدرجة زرقاء"
+   ],
+   "q": "أرباح فروع وفروع خاسرة حول الصفر. أي لوحة؟",
+   "why": "قيم باتجاهين حول وسط محايد تحتاج لوحة متباعدة."
+  },
+  "task": {
+   "answer": 1,
+   "feedback": "الكثافة مقدار مرتب؛ التدرج الواحد يجعل الغامق يعني أكثر ببداهة.",
+   "kind": "choice",
+   "model": "متدرجة بلون واحد.",
+   "options": [
+    "فئوية بألوان صارخة لكل خلية",
+    "متدرجة بلون واحد من الفاتح إلى الغامق",
+    "متباعدة أحمر وأخضر"
+   ],
+   "prompt": "خريطة حرارية لكثافة الطلبات عبر الأحياء والأيام. أي لوحة ألوان؟"
+  },
+  "title": "اللون في الرسوم: فئوي ومتدرج ومتباعد",
+  "unit": "الإدراك",
+  "visual": {
+   "caption": "ثلاث لوحات لثلاث وظائف: فئات متميزة، وقيم متدرجة، واتجاهان حول وسط.",
+   "chartTitle": "لوحات الألوان",
+   "kind": "palettes",
+   "type": "chart",
+   "verdict": "شكل اللوحة يعلن نوع البيانات قبل قراءتها: تمييز، أو تدرج مقدار، أو انحراف عن وسط. اختر بحسب السؤال."
+  },
+  "why": "اللون أقوى منبّه وأسرع مضلّل؛ لوحة صحيحة تشرح، ولوحة خاطئة تكذب بصمت."
+ },
+ {
+  "concept": [
+   "اختيار الرسم يبدأ من نوع السؤال لا من قائمة الأداة. مقارنة بين فئات: أعمدة. اتجاه عبر الزمن: خط. علاقة بين رقمين: انتشار. توزيع قيم: مدرج تكراري. أجزاء من كل: أعمدة مكدسة أو دائري بحذر. خمسة أسئلة تغطي أكثر تقارير العمل، ولكل منها رسم صُمم إدراكيًا لخدمته.",
+   "ثم تحقق من نوع البيانات وعدد المتغيرات: متغير واحد توزيعه، ومتغيران علاقتهما، وثلاثة فأكثر تحتاج ترميزًا إضافيًا كحجم فقاعة أو تقسيم لوحات. إن لم تجد سؤالك في الخمسة فغالبًا سؤالك مركّب يحتاج رسمين لا رسمًا خارقًا واحدًا."
+  ],
+  "en": {
+   "concept": [
+    "Chart choice starts from question type. Comparison: bars. Trend over time: line. Relationship between two numbers: scatter. Distribution: histogram. Parts of a whole: stacked bars or careful pie. Five questions cover most work reports.",
+    "Then check data types and variable count: one variable distribution, two relationship, three or more need extra encoding like bubble size. A question outside the five is probably compound and needs two charts."
+   ],
+   "goal": "Match five question types to their charts before opening a tool",
+   "how": [
+    "Phrase your question type",
+    "Pick the matching chart from the table",
+    "Check variable types and count",
+    "Split compound questions across two charts"
+   ],
+   "limits": "No single chart fits every question.",
+   "quizOptions": [
+    "Timeline",
+    "Histogram",
+    "Stacked bars or careful pie",
+    "Scatter"
+   ],
+   "quizQ": "Each product's share of monthly sales. Start with which chart?",
+   "quizWhy": "Parts of a whole is composition.",
+   "task": "Do coffee sales rise on colder days? Question and chart?",
+   "visualCaption": "Five questions, five charts: your first selection map.",
+   "why": "Matching question to chart prevents the commonest display errors."
+  },
+  "enTitle": "Choosing the chart by the question",
+  "goal": "أن تطابق خمسة أنواع أسئلة مع رسومها قبل فتح أي أداة",
+  "how": [
+   "صغ سؤالك: مقارنة؟ اتجاه؟ علاقة؟ توزيع؟ أجزاء؟",
+   "اختر الرسم المقابل من الجدول في المثال",
+   "تحقق من أنواع متغيراتك وعددها",
+   "إن تركب السؤال فقسّمه على رسمين"
+  ],
+  "id": "viz-7",
+  "limits": "لا رسم واحد يصلح لكل سؤال؛ إصرارك على رسم مفضل واحد يشوّه أسئلة لا تناسبه.",
+  "mins": 7,
+  "quiz": {
+   "answer": 2,
+   "options": [
+    "خط زمني",
+    "مدرج تكراري",
+    "أعمدة مكدسة أو دائري بحذر للأجزاء من الكل",
+    "انتشار"
+   ],
+   "q": "سؤالك: ما حصة كل منتج من مبيعات الشهر؟ أي رسم يبدأ به؟",
+   "why": "الأجزاء من الكل مهمة التركيب، وأدواتها المكدس والدائري."
+  },
+  "task": {
+   "answer": 2,
+   "feedback": "متغيران رقميان وسؤال ارتباط؛ الانتشار يكشف النمط ونقاطه الشاذة.",
+   "kind": "choice",
+   "model": "علاقة برسم انتشار.",
+   "options": [
+    "توزيع بمدرج",
+    "مقارنة بأعمدة",
+    "علاقة بين رقمين برسم انتشار: الحرارة مقابل المبيعات"
+   ],
+   "prompt": "تريد معرفة هل تزيد مبيعات القهوة في الأيام الأبرد. ما السؤال والرسم؟"
+  },
+  "title": "اختيار الرسم حسب السؤال",
+  "unit": "اختيار الرسم",
+  "visual": {
+   "caption": "خمسة أسئلة وخمسة رسوم: خريطة اختيارك الأولى.",
+   "head": [
+    "السؤال",
+    "المهمة",
+    "الرسم المناسب"
+   ],
+   "rows": [
+    [
+     "أي مدينة أكبر؟",
+     "مقارنة",
+     "أعمدة"
+    ],
+    [
+     "كيف تغيرت عبر الأشهر؟",
+     "اتجاه",
+     "خط"
+    ],
+    [
+     "هل ترتبط الساعات بالدرجة؟",
+     "علاقة",
+     "انتشار"
+    ],
+    [
+     "أين تتجمع الدرجات؟",
+     "توزيع",
+     "مدرج تكراري"
+    ],
+    [
+     "ما حصة كل منتج؟",
+     "أجزاء من كل",
+     "أعمدة مكدسة / دائري"
+    ]
+   ],
+   "type": "table",
+   "verdict": "احفظ هذا الجدول وستختار صوابًا في أكثر مواقفك. السؤال أولًا، والرسم نتيجة."
+  },
+  "why": "مطابقة السؤال والرسم تمنع أكثر أخطاء العرض شيوعًا: دائري لاتجاه زمني، وخط لفئات، وأعمدة لتوزيع."
+ },
+ {
+  "concept": [
+   "الأعمدة للمقارنة: رتّبها تنازليًا حين لا ترتيب طبيعي للفئات، وسمِّ القيم على قممها، وابدأ المحور من الصفر. والخط للاتجاه: نقاط زمنية متصلة تكشف الصعود والهبوط والانعطاف والموسمية، ويمكن جمع خطين أو ثلاثة للمقارنة بين مدن عبر الزمن بشرط تمييزها بلون وتسمية مباشرة لا بمفتاح بعيد.",
+   "والمساحة خط مظلل تحته يبرز حجم التراكم، والمكدسة منها تقسم الكل عبر الزمن: مبيعات منتجات متراكبة كل شهر فيرى القارئ نمو الكل وحصة كل منتج معًا، مع صعوبة قراءة الطبقات الوسطى بدقة. اختر بحسب ما يهم: الشكل العام للكل أم قيمة كل طبقة."
+  ],
+  "en": {
+   "concept": [
+    "Bars compare: sort descending, label values, start at zero. Lines show trend: connected time points reveal rises, turns, seasonality; two or three lines compare cities over time with direct labels. Area shades under the line to stress accumulation; stacked area splits the whole over time.",
+    "Choose by what matters: overall whole or each layer's precise value."
+   ],
+   "goal": "Master comparison and trend charts and distinguish stacked area",
+   "how": [
+    "Sorted bars, labeled values, zero axis",
+    "Line for time, direct end labels",
+    "Stacked area when whole and shares matter",
+    "Rarely more than three lines"
+   ],
+   "limits": "Many crossing lines become spaghetti; use small panels per city.",
+   "quizOptions": [
+    "Little data",
+    "Always",
+    "Whole growth and shares over time together",
+    "Precise layer values"
+   ],
+   "quizQ": "When prefer stacked area over separate lines?",
+   "quizWhy": "Stacked shows whole and parts; lines are precise per series.",
+   "task": "Nine crossing city lines unreadable. Strongest fix?",
+   "visualCaption": "Stacked bars: coffee and dessert sales across three months.",
+   "why": "These three are the backbone of work reports."
+  },
+  "enTitle": "Bars, lines, area: comparison, trend, accumulation",
+  "goal": "أن تتقن قراءة وبناء رسوم المقارنة والاتجاه، وتميّز المساحة المكدسة",
+  "how": [
+   "أعمدة مرتبة تنازليًا وقيم مسماة ومحور من الصفر",
+   "خط للزمن وتسمية مباشرة عند نهاية كل خط",
+   "مساحة مكدسة حين يهم الكل وحصصه عبر الزمن",
+   "لا تتجاوز ثلاثة خطوط في رسم واحد غالبًا"
+  ],
+  "id": "viz-8",
+  "limits": "خطوط كثيرة متقاطعة تصبح كرة خيوط؛ قسّمها لوحات صغيرة لكل مدينة بدل حشرها.",
+  "mins": 7,
+  "quiz": {
+   "answer": 2,
+   "options": [
+    "حين البيانات قليلة",
+    "دائمًا",
+    "حين يهم نمو الكل وحصص أجزائه عبر الزمن معًا",
+    "حين تهم قيمة كل طبقة بدقة"
+   ],
+   "q": "متى تفضّل المساحة المكدسة على خطين منفصلين؟",
+   "why": "المكدس يري الكل وأجزاءه؛ الخطوط أدق لقيم كل سلسلة."
+  },
+  "task": {
+   "answer": 0,
+   "feedback": "اللوحات الصغيرة بمقياس موحد تقارن دون تشابك.",
+   "kind": "choice",
+   "model": "لوحات صغيرة لكل مدينة.",
+   "options": [
+    "لوحات صغيرة منفصلة لكل مدينة بالمقياس نفسه",
+    "حذف المحاور",
+    "ألوان أكثر"
+   ],
+   "prompt": "خطوط مبيعات 9 مدن متقاطعة في رسم واحد لا يُقرأ. ما الحل الأقوى؟"
+  },
+  "title": "أعمدة وخطوط ومساحة: مقارنة واتجاه وتراكم",
+  "unit": "اختيار الرسم",
+  "visual": {
+   "caption": "مساحة/أعمدة مكدسة: مبيعات قهوة وحلى عبر ثلاثة أشهر والكل فوقهما.",
+   "chartTitle": "المبيعات حسب الشهر والمنتج",
+   "kind": "stacked",
+   "labels": [
+    "يناير",
+    "فبراير",
+    "مارس"
+   ],
+   "series1": "قهوة",
+   "series2": "حلى",
+   "type": "chart",
+   "values": [
+    85,
+    98,
+    94
+   ],
+   "values2": [
+    60,
+    55,
+    65
+   ],
+   "verdict": "ارتفاع العمود الكلي مجموع المنتجين كل شهر، وتقسيمه حصة كل منهما. سؤالان في رسم واحد، بثمن صعوبة قراءة الطبقة العليا بدقة."
+  },
+  "why": "هذه الثلاثة عماد تقارير العمل؛ إتقان قواعدها الصغيرة يرفع أي لوحة من مقبولة إلى واضحة."
+ },
+ {
+  "concept": [
+   "المدرج التكراري Histogram يري توزيع متغير رقمي واحد: يقسم مداه إلى فئات متجاورة كدرجات 50–59 و60–69، وارتفاع كل عمود عدد من وقعوا فيها. به ترى أين تتجمع القيم، ومدى انتشارها، وهل التوزيع متماثل أم مائل، وهل توجد قيم شاذة بعيدة. يختلف عن أعمدة الفئات بأن فئاته مديات رقمية متصلة لا أسماء منفصلة.",
+   "ورسم الانتشار Scatter يري علاقة متغيرين رقميين: نقطة لكل طالب، ساعات مذاكرته أفقيًا ودرجته عموديًا، فإذا صعدت النقاط معًا فثمة ارتباط موجب. لكن الارتباط ليس سببية؛ قد يفسر متغير ثالث العلاقة. والفقاعات تضيف متغيرًا ثالثًا بالحجم حين تحتاجه فعلًا."
+  ],
+  "en": {
+   "concept": [
+    "A histogram shows one numeric variable's distribution: adjacent ranges like 50–59, bar height counting how many fall in each. You see clustering, spread, skew, and outliers. Unlike category bars, its bins are connected numeric ranges.",
+    "A scatter plot shows two numeric variables: one point per student, study hours horizontal, score vertical; rising points mean positive association. Association is not causation; a third variable may explain it."
+   ],
+   "goal": "Read distributions with histograms and relationships with scatter, without claiming causation",
+   "how": [
+    "Histogram: adjacent ranges, height as count",
+    "Read cluster, spread, skew, outliers",
+    "Scatter: point per record, variable per axis",
+    "Describe association, do not claim cause"
+   ],
+   "limits": "Bin width changes histogram shape; try two widths.",
+   "quizOptions": [
+    "Bars are time only",
+    "No difference",
+    "Histogram is round",
+    "Histogram bins are adjacent numeric ranges of one variable"
+   ],
+   "quizQ": "Histogram versus category bars?",
+   "quizWhy": "Histograms show distribution shape across connected ranges.",
+   "task": "Scatter shows ice-cream sales rising with temperature. Sound conclusion?",
+   "visualCaption": "Score distribution histogram and study-hours scatter.",
+   "why": "Averages hide distribution and tables hide relationships."
+  },
+  "enTitle": "Distribution and relationship: histogram and scatter",
+  "goal": "أن تقرأ توزيع قيم بمدرج تكراري، وعلاقة متغيرين برسم انتشار دون ادعاء سببية",
+  "how": [
+   "مدرج: مديات متجاورة وارتفاع بعدد الواقعين فيها",
+   "اقرأ التجمع والانتشار والميل والشذوذ",
+   "انتشار: نقطة لكل سجل ومتغير على كل محور",
+   "صف الارتباط ولا تدّعِ سببًا دون دليل"
+  ],
+  "id": "viz-9",
+  "limits": "عرض فئات المدرج يغيّر شكله؛ فئات ضيقة جدًا تشتت وواسعة جدًا تخفي. جرّب عرضين وقارن.",
+  "mins": 8,
+  "quiz": {
+   "answer": 3,
+   "options": [
+    "الأعمدة للزمن فقط",
+    "لا فرق",
+    "المدرج دائري",
+    "فئات المدرج مديات رقمية متجاورة لمتغير واحد، والأعمدة فئات اسمية منفصلة"
+   ],
+   "q": "ما فرق المدرج التكراري عن أعمدة الفئات؟",
+   "why": "المدرج يري شكل توزيع متغير رقمي عبر مديات متصلة."
+  },
+  "task": {
+   "answer": 2,
+   "feedback": "الارتباط وصف للنمط؛ السببية تحتاج دليلًا يتجاوز الرسم.",
+   "kind": "choice",
+   "model": "ارتباط لا سببية مؤكدة.",
+   "options": [
+    "لا علاقة إطلاقًا",
+    "الحرارة تسبب المبيعات يقينًا",
+    "ارتباط موجب يستحق تفسيرًا وحذرًا قبل ادعاء السببية"
+   ],
+   "prompt": "انتشار أظهر صعود مبيعات الآيسكريم مع حرارة الجو. ما الاستنتاج السليم؟"
+  },
+  "title": "توزيع وعلاقة: مدرج تكراري وانتشار",
+  "unit": "اختيار الرسم",
+  "visual": {
+   "a": {
+    "chartTitle": "توزيع درجات 30 طالبًا",
+    "highlight": 3,
+    "kind": "hist",
+    "label": "توزيع: مدرج تكراري",
+    "labels": [
+     "50s",
+     "60s",
+     "70s",
+     "80s",
+     "90s"
+    ],
+    "values": [
+     2,
+     4,
+     7,
+     10,
+     7
+    ]
+   },
+   "b": {
+    "chartTitle": "ساعات المذاكرة والدرجة",
+    "kind": "scatter",
+    "label": "علاقة: انتشار",
+    "points": [
+     [
+      1,
+      55
+     ],
+     [
+      2,
+      60
+     ],
+     [
+      2,
+      68
+     ],
+     [
+      3,
+      65
+     ],
+     [
+      4,
+      72
+     ],
+     [
+      5,
+      78
+     ],
+     [
+      5,
+      70
+     ],
+     [
+      6,
+      82
+     ],
+     [
+      7,
+      85
+     ],
+     [
+      8,
+      90
+     ],
+     [
+      3,
+      58
+     ],
+     [
+      6,
+      76
+     ]
+    ],
+    "xLabel": "ساعات المذاكرة",
+    "yLabel": "الدرجة"
+   },
+   "caption": "توزيع درجات بمدرج تكراري، وعلاقة ساعات المذاكرة بالدرجة بانتشار.",
+   "type": "compare",
+   "verdict": "المدرج يقول أغلب الطلاب في الثمانينات، والانتشار يقول الدرجة تصعد مع الساعات غالبًا. شكل وعلاقة لا يمنحهما متوسط واحد."
+  },
+  "why": "المتوسط وحده يخفي التوزيع، والجدول يخفي العلاقة؛ المدرج والانتشار يكشفان شكل البيانات الحقيقي."
+ },
+ {
+  "concept": [
+   "سؤال الأجزاء من الكل: ما حصة كل منتج من مبيعات الشهر؟ الدائري Pie يعرض الحصص زوايا ومساحات، يعمل حين تكون الفئات قليلة والحصص متفاوتة بوضوح وتريد انطباعًا عامًا، ويفشل حين تتقارب الحصص أو تكثر الفئات فتتحول الشرائح إلى تخمين. والدائري المجوف Donut مثله مع مركز يستغل لرقم إجمالي.",
+   "بدائل أدق: أعمدة مكدسة واحدة بطول الكل مقسمة حصصًا تقارن أطوالها، أو أعمدة عادية مرتبة للحصص نفسها، أو خريطة حرارية Heatmap حين تتقاطع فئتان كأيام الأسبوع وساعات اليوم فتتلون الخلايا بكثافة الطلبات. اختر بحسب الدقة المطلوبة وعدد الفئات."
+  ],
+  "en": {
+   "concept": [
+    "Pie shows shares as angles and areas; it works with few categories and clearly different shares for a general impression, and fails when shares are close or categories many. Donut is similar with a center for the total.",
+    "More accurate alternatives: one stacked bar split into shares, sorted bars of the shares, or a heatmap when two categories cross like weekday and daypart colored by order density."
+   ],
+   "goal": "Show parts of a whole honestly and know when to avoid pie",
+   "how": [
+    "Few categories, clear shares: pie with labeled percents",
+    "Close shares or many categories: sorted bars",
+    "One whole across time: stacked",
+    "Two crossing categories with density: heatmap"
+   ],
+   "limits": "Never 3D pie; perspective distorts areas.",
+   "quizOptions": [
+    "Time trend",
+    "Few categories, clearly different shares, general impression",
+    "Two-variable relationship",
+    "Many close categories"
+   ],
+   "quizQ": "When does pie work well?",
+   "quizWhy": "Pie is for general impression with clear share differences.",
+   "task": "Shares of 8 products close between 10% and 15%. Most accurate display?",
+   "visualCaption": "Product shares in a donut and order density heatmap.",
+   "why": "Pie is the most misused chart; knowing its limits protects your reports."
+  },
+  "enTitle": "Parts of a whole: pie, stacked, heatmap",
+  "goal": "أن تعرض حصصًا من كل بصدق، وتعرف متى تتجنب الدائري",
+  "how": [
+   "فئات قليلة وحصص متفاوتة: دائري مقبول مع نسب مسماة",
+   "حصص متقاربة أو فئات كثيرة: أعمدة مرتبة",
+   "كل واحد مقسم عبر زمن: مكدس",
+   "تقاطع فئتين وكثافة: خريطة حرارية"
+  ],
+  "id": "viz-10",
+  "limits": "لا دائري ثلاثي الأبعاد أبدًا؛ المنظور يشوه المساحات فيكذب على الحصص.",
+  "mins": 7,
+  "quiz": {
+   "answer": 1,
+   "options": [
+    "اتجاه زمني",
+    "فئات قليلة وحصص متفاوتة بوضوح وانطباع عام مطلوب",
+    "علاقة متغيرين",
+    "فئات كثيرة متقاربة"
+   ],
+   "q": "متى يعمل الدائري جيدًا؟",
+   "why": "الدائري للانطباع العام بحصص واضحة التفاوت فقط."
+  },
+  "task": {
+   "answer": 2,
+   "feedback": "تقارب الحصص وكثرة الفئات يقتلان الدائري؛ الأعمدة تقارن بدقة.",
+   "kind": "choice",
+   "model": "أعمدة مرتبة.",
+   "options": [
+    "دائري ثلاثي الأبعاد",
+    "دائري بثماني شرائح متقاربة",
+    "أعمدة مرتبة تنازليًا بنسب مسماة"
+   ],
+   "prompt": "حصص 8 منتجات متقاربة بين 10٪ و15٪. أي عرض أدق؟"
+  },
+  "title": "أجزاء الكل: دائري ومكدس وخريطة حرارية",
+  "unit": "اختيار الرسم",
+  "visual": {
+   "a": {
+    "chartTitle": "حصص المنتجات",
+    "kind": "donut",
+    "label": "حصص: دائري مجوف",
+    "labels": [
+     "قهوة",
+     "حلى",
+     "شاي"
+    ],
+    "values": [
+     277,
+     180,
+     90
+    ]
+   },
+   "b": {
+    "chartTitle": "طلبات حسب اليوم والفترة",
+    "cols": [
+     "صباح",
+     "ظهر",
+     "مساء",
+     "ليل"
+    ],
+    "kind": "heatmap",
+    "label": "كثافة: خريطة حرارية",
+    "rows": [
+     {
+      "label": "السبت",
+      "values": [
+       12,
+       20,
+       34,
+       28
+      ]
+     },
+     {
+      "label": "الأحد",
+      "values": [
+       18,
+       15,
+       22,
+       10
+      ]
+     },
+     {
+      "label": "الخميس",
+      "values": [
+       14,
+       18,
+       38,
+       35
+      ]
+     }
+    ]
+   },
+   "caption": "حصص منتجات بدائري مجوف، وكثافة طلبات بخريطة حرارية أيام × فترات.",
+   "type": "compare",
+   "verdict": "الدائري يري هيمنة القهوة بانطباع سريع، والحرارية تري ذروة مساء الخميس والسبت بلون غامق. كل رسم لسؤاله."
+  },
+  "why": "الدائري أكثر رسم يُساء استخدامه؛ معرفة حدوده وبدائله تحمي تقاريرك من حصص لا تُقرأ."
+ },
+ {
+  "concept": [
+   "التفاعل أن يغيّر المستخدم العرض ليستكشف: يفلتر مدينة، أو يقرّب فترة، أو ينقر نقطة لتفاصيلها. والحركة Animation تغيّر العرض عبر الزمن كأعمدة تنمو مع الأشهر. مبدأ شنايدرمان يرتب الاستكشاف: نظرة عامة أولًا على الكل، ثم تقريب وفلترة للتركيز، ثم تفاصيل عند الطلب لمن يريدها. هكذا تعمل الخريطة والمقسمات ولوحتك كلها.",
+   "أدوات التفاعل الأساسية: فلترة تخفي ما لا يطابق شرطًا، واختيار يبرز ما يهم دون إخفاء الكل، وتقريب وتمرير للتنقل في الكبير، وربط بين الرسوم بحيث يبرز اختيار في رسم نظيره في آخر، واستعلامات ديناميكية تستجيب فورًا لحركة منزلق. صممها لتقليل الحمل: اعرض الكل ببساطة، واجعل العمق اختياريًا."
+  ],
+  "en": {
+   "concept": [
+    "Interaction lets users change the view to explore: filter a city, zoom a period, click a point for details. Animation changes the view over time. Shneiderman's principle orders exploration: overview first, zoom and filter, then details on demand. Maps, slicers, and your dashboard all work this way.",
+    "Core techniques: filtering hides non-matching, selection highlights within context, zoom and pan navigate large views, brushing and linking highlight selections across charts, dynamic queries respond instantly to sliders."
+   ],
+   "goal": "Design interactive exploration by Shneiderman's mantra: overview, zoom and filter, details on demand",
+   "how": [
+    "Start with a simple overview of everything",
+    "Add filter and zoom to focus",
+    "Details on click, not always crowded",
+    "Link charts so selection highlights elsewhere"
+   ],
+   "limits": "Interaction without a clear default state loses readers.",
+   "quizOptions": [
+    "No difference",
+    "Highlighting deletes data",
+    "Filtering hides non-matching; highlighting keeps context",
+    "Filtering is for images"
+   ],
+   "quizQ": "Filtering versus selection/highlighting?",
+   "quizWhy": "Hiding versus highlighting within context.",
+   "task": "A dashboard opens on a 10,000-row table with no summary. Which principle is violated?",
+   "visualCaption": "Shneiderman's principle in four steps.",
+   "why": "Large data cannot show at once; organized interaction lets readers narrow from whole to detail."
+  },
+  "enTitle": "Interaction: overview, zoom and filter, details on demand",
+  "goal": "أن تصمم استكشافًا تفاعليًا بمبدأ شنايدرمان: نظرة عامة، ثم تقريب وفلترة، ثم تفاصيل عند الطلب",
+  "how": [
+   "ابدأ بنظرة عامة: الكل في رسم بسيط",
+   "أضف فلترة وتقريبًا للتركيز على جزء",
+   "اجعل التفاصيل عند النقر لا مزدحمة دائمًا",
+   "اربط الرسوم: اختيار هنا يبرز هناك"
+  ],
+  "id": "viz-11",
+  "limits": "تفاعل بلا حالة افتراضية واضحة يضيّع القارئ؛ يجب أن يفهم أين هو وكيف يعود إلى النظرة العامة.",
+  "mins": 8,
+  "quiz": {
+   "answer": 2,
+   "options": [
+    "لا فرق",
+    "الإبراز يحذف البيانات",
+    "الفلترة تخفي غير المطابق، والإبراز يبقي الكل ظاهرًا مع تمييز المختار",
+    "الفلترة للصور"
+   ],
+   "q": "ما فرق الفلترة عن الاختيار/الإبراز؟",
+   "why": "إخفاء مقابل إبراز داخل السياق؛ لكل منهما موضعه."
+  },
+  "task": {
+   "answer": 2,
+   "feedback": "الاستكشاف يبدأ بالكل ملخصًا ثم يضيّق؛ الغرق في الصفوف عكس ذلك.",
+   "kind": "choice",
+   "model": "خالفت النظرة العامة أولًا.",
+   "options": [
+    "الألوان",
+    "لا مخالفة",
+    "النظرة العامة أولًا؛ بدأت بالتفاصيل قبل الصورة الكاملة"
+   ],
+   "prompt": "لوحة تفتح على جدول 10 آلاف صف بلا ملخص. أي مبدأ خالفت؟"
+  },
+  "title": "التفاعل: نظرة عامة ثم تركيز وتفاصيل عند الطلب",
+  "unit": "التفاعل والسرد",
+  "visual": {
+   "caption": "مبدأ شنايدرمان لاستكشاف البيانات التفاعلي في أربع خطوات.",
+   "steps": [
+    {
+     "d": "كل الطلبات على خريطة أو لوحة",
+     "t": "نظرة عامة"
+    },
+    {
+     "d": "تكبير حي أو فترة زمنية",
+     "t": "تقريب"
+    },
+    {
+     "d": "طلبات تجاوزت 30 دقيقة فقط",
+     "t": "فلترة"
+    },
+    {
+     "d": "نقر طلب لقراءة بياناته",
+     "t": "تفاصيل عند الطلب"
+    }
+   ],
+   "type": "flow",
+   "verdict": "من الكل إلى الجزء إلى التفصيل، بترتيب يحترم انتباه القارئ. هذا هيكل كل لوحة تفاعلية ناجحة."
+  },
+  "why": "بيانات كبيرة لا تُعرض دفعة واحدة؛ التفاعل المنظم يجعل القارئ يضيّق بنفسه من الصورة الكاملة إلى التفصيل الذي يهمه."
+ },
+ {
+  "concept": [
+   "قصة البيانات تجمع ثلاثة عناصر: بيانات موثوقة، وسرد يربط النتائج بترتيب منطقي، ومرئيات تجعل الدليل يُرى. الرقم وحده «150 من 600 أكملوا الدفع» خبر؛ قصته: أغلب المستخدمين يتسربون عند خطوة الدفع، وربما بسبب رسوم توصيل مفاجئة، فيجب فحص تلك الخطوة أولًا. السياق والاكتشاف والإجراء هم ما يحول الرقم إلى قرار.",
+   "ابدأ بجمهورك وهدفه: مصمم يحتاج موضع المشكلة، ومدير يحتاج أهمية إصلاحها. ثم عنوان رسمك يقول النتيجة لا يصف المحاور: «ثلاثة أرباع المستخدمين يغادرون عند الدفع» لا «عدد المستخدمين حسب الخطوة». واعرض دليلًا متوازنًا يذكر ما يخالف رسالتك أيضًا، واذكر المصدر والفترة وحجم العينة."
+  ],
+  "en": {
+   "concept": [
+    "Data storytelling combines reliable data, a narrative connecting findings logically, and visuals making evidence seen. 150 of 600 completing payment is a fact; its story is most users leak at payment, possibly due to surprise delivery fees, so inspect that step first.",
+    "Start with audience and decision: designers need the problem location, managers its importance. Chart titles state the finding, not describe axes. Show balanced evidence and state source, period, and sample."
+   ],
+   "goal": "Turn a numeric finding into a story: context, insight, recommended action, finding title",
+   "how": [
+    "Define audience and decision",
+    "Order context, insight, possible cause, action",
+    "Title charts with the finding",
+    "State source, period, sample, limits"
+   ],
+   "limits": "A story without balanced evidence is advertising.",
+   "quizOptions": [
+    "Title, axes, legend",
+    "Intro and conclusion",
+    "Data, narrative, visuals",
+    "Colors, fonts, images"
+   ],
+   "quizQ": "Three components of a data story?",
+   "quizWhy": "Reliable data, connecting narrative, evidence visuals.",
+   "task": "Write one storytelling title for a March sales chart that states the finding and its context.",
+   "visualCaption": "User leakage across checkout steps with a finding title.",
+   "why": "People act when they understand what happened, why it matters, and what is next."
+  },
+  "enTitle": "Data storytelling",
+  "goal": "أن تحوّل نتيجة رقمية إلى قصة: سياق واكتشاف وإجراء مقترح بعنوان يقول النتيجة",
+  "how": [
+   "حدّد الجمهور والقرار الذي تخدمه القصة",
+   "رتّب: سياق، اكتشاف، تفسير محتمل، إجراء",
+   "عنوان الرسم يقول النتيجة بجملة واضحة",
+   "اذكر المصدر والفترة والعينة وحدود النتيجة"
+  ],
+  "id": "viz-12",
+  "limits": "قصة بلا دليل متوازن دعاية؛ إخفاء ما يخالف رسالتك يهدم الثقة حين يُكتشف.",
+  "mins": 8,
+  "quiz": {
+   "answer": 2,
+   "options": [
+    "عنوان ومحاور ومفتاح",
+    "مقدمة وخاتمة فقط",
+    "بيانات وسرد ومرئيات",
+    "ألوان وخطوط وصور"
+   ],
+   "q": "ما عناصر قصة البيانات الثلاثة؟",
+   "why": "بيانات موثوقة وسرد يربطها ومرئيات تري الدليل."
+  },
+  "task": {
+   "answer": 0,
+   "feedback": "العنوان القصصي يقول النتيجة وسببها المحتمل، لا يصف المحاور فقط.",
+   "kind": "write",
+   "model": "عنوان يقول النتيجة وسياقها.",
+   "options": [
+    "مبيعات مارس الأعلى هذا الربع بعد إطلاق التوصيل المجاني",
+    "رسم بياني رقم 4",
+    "المبيعات حسب الشهر"
+   ],
+   "prompt": "اكتب عنوانًا قصصيًا واحدًا لرسم مبيعات مارس، يقول النتيجة وسياقها لا يصف المحاور."
+  },
+  "title": "سرد القصة بالبيانات",
+  "unit": "التفاعل والسرد",
+  "visual": {
+   "caption": "تسرب المستخدمين عبر خطوات الشراء: العنوان يقول النتيجة والرسم يثبتها.",
+   "chartTitle": "ثلاثة أرباع المستخدمين يغادرون عند الدفع",
+   "highlight": 3,
+   "kind": "bar",
+   "labels": [
+    "تصفح",
+    "سلة",
+    "بيانات",
+    "دفع",
+    "إتمام"
+   ],
+   "type": "chart",
+   "values": [
+    600,
+    480,
+    390,
+    210,
+    150
+   ],
+   "verdict": "العنوان ادعاء واضح والأعمدة دليله، والعمود المبرز موضع المشكلة. القارئ يعرف أين يتصرف قبل قراءة أي رقم."
+  },
+  "why": "الناس لا يتصرفون بناء على جداول؛ يتصرفون حين يفهمون ماذا حدث ولماذا يهم وما الخطوة التالية."
+ },
+ {
+  "concept": [
+   "أشهر تضليل بصري محور أعمدة لا يبدأ من الصفر: رضا صعد من 92٪ إلى 96٪ فيبدو بمحور يبدأ 88 وكأنه تضاعف، وهو تحسن أربع نقاط فقط. جرّب بنفسك في المختبر. وتضليل آخر في البيانات نفسها: عينة منحازة كاستبيان مكتبة يعمم على كل الطلاب، أو انتقاء فترة زمنية تخدم النتيجة، أو إخفاء حجم عينة صغير يجعل 60٪ تعني 6 من 10.",
+   "العرض الأخلاقي دقة وعدل ومسؤولية: مقاييس صادقة، ومقارنات بمعدلات لا أعداد خام حين تختلف الأحجام، وذكر المصدر والعينة وعدم اليقين، وحماية خصوصية المجموعات الصغيرة التي قد تُعرّف أفرادها. الرسم الصادق قد يكون أقل إثارة، لكنه وحده يبني قرارًا وثقة."
+  ],
+  "en": {
+   "concept": [
+    "The commonest deception is a bar axis not starting at zero: satisfaction 92% to 96% looks doubled on an axis starting at 88, though it is four points. Try the lab. Other deception lives in data: biased samples, cherry-picked periods, hidden small samples where 60% means 6 of 10.",
+    "Ethical display is accuracy, fairness, responsibility: honest scales, rates not raw counts when sizes differ, stated source and sample, privacy for small groups."
+   ],
+   "goal": "Detect and avoid visual deception: truncated axes, biased samples, correlation as cause",
+   "how": [
+    "Start bar axes at zero always",
+    "State source, period, sample beside the chart",
+    "Compare rates when group sizes differ",
+    "Check who is missing from your sample"
+   ],
+   "limits": "Truncating a line axis for precise trend can be legitimate with clear warning; in bars it deceives.",
+   "quizOptions": [
+    "It should be a count",
+    "It may mean 6 of 10 or 600 of 1000; evidence strength differs",
+    "Nothing",
+    "Short title"
+   ],
+   "quizQ": "60% satisfaction with no sample size stated. What is missing?",
+   "quizWhy": "Sample size is part of a result's honesty.",
+   "task": "In the lab, what is the real difference whatever the chart suggests?",
+   "visualCaption": "Axis lab: satisfaction 92% and 96%. Switch the axis start.",
+   "why": "One misleading chart can misdirect budgets; visual honesty is professional duty."
+  },
+  "enTitle": "Misleading charts and display ethics",
+  "goal": "أن تكتشف التضليل البصري وتتجنبه: محور مقطوع، وعينة منحازة، وارتباط يُدّعى سببًا",
+  "how": [
+   "ابدأ محور الأعمدة من الصفر دائمًا",
+   "اذكر المصدر والفترة وحجم العينة بجانب الرسم",
+   "قارن بالمعدلات حين تختلف أحجام المجموعات",
+   "افحص عينتك: من غاب عنها؟ وهل تمثل مجتمعها؟"
+  ],
+  "id": "viz-13",
+  "limits": "قطع المحور في رسم خطي لاتجاه دقيق قد يكون مشروعًا مع تنبيه واضح؛ في الأعمدة هو تضليل لأن الطول يمثل القيمة.",
+  "mins": 8,
+  "quiz": {
+   "answer": 1,
+   "options": [
+    "النسبة يجب أن تكون عددًا",
+    "قد تعني 6 من 10 أو 600 من 1000، وقوة الدليل تختلف جذريًا",
+    "لا نقص",
+    "العنوان قصير"
+   ],
+   "q": "نسبة رضا 60٪ في تقرير بلا ذكر حجم العينة. ما النقص؟",
+   "why": "حجم العينة جزء من صدق النتيجة وعدم يقينها."
+  },
+  "task": {
+   "answer": 1,
+   "feedback": "المحور المقطوع ضخّم أربع نقاط إلى قفزة بصرية؛ الرقم الصادق أربع نقاط.",
+   "kind": "choice",
+   "model": "4 نقاط مئوية.",
+   "options": [
+    "40 نقطة",
+    "4 نقاط مئوية فقط: من 92 إلى 96",
+    "تضاعف الرضا"
+   ],
+   "prompt": "في المختبر، ما الفرق الحقيقي بين القيمتين مهما بدا الرسم؟"
+  },
+  "title": "أخطاء مضللة وأخلاقيات العرض",
+  "unit": "الصدق والوصول",
+  "visual": {
+   "caption": "مختبر محور: رضا 92٪ و96٪. بدّل بداية المحور وراقب الانطباع.",
+   "kind": "axis",
+   "type": "lab",
+   "verdict": "القيم لم تتغير والانطباع تغير جذريًا. من يقطع محور الأعمدة يضخّم الفرق بعين القارئ."
+  },
+  "why": "رسم مضلل واحد قد يوجّه ميزانية أو سياسة خطأ؛ الصدق البصري مسؤولية مهنية لا ذوق شخصي."
+ },
+ {
+  "concept": [
+   "لوحة لا يقرؤها جزء من جمهورك لوحة ناقصة. إمكانية الوصول تعني ألا يعتمد المعنى على اللون وحده: سمِّ السلاسل مباشرة وميّزها بشكل أو نمط، واجعل النص كبيرًا متباينًا، وأضف وصفًا نصيًا للاكتشاف الرئيس وجدول بيانات بديلًا يقرؤه قارئ الشاشة، واجعل المقسمات قابلة للتشغيل بلوحة المفاتيح لا بالماوس فقط. هذه ليست إضافة خيرية؛ إنها جودة قراءة للجميع في شمس أو على جوال صغير أيضًا.",
+   "ثم قيّم لوحتك قبل اعتمادها: تقييم تكويني أثناء البناء يصلح المشاكل مبكرًا، وتقييم ختامي بعد الاكتمال يقيس النجاح. أعطِ قارئًا حقيقيًا مهام محددة: «أي مدينة الأعلى؟» و«في أي شهر هبطت المبيعات؟» وراقب صحة إجاباته وسرعتها ورضاه؛ فالفعالية والكفاءة والرضا هي معايير الحكم. مشروعك الأخير: ابنِ لوحة مقهاك كاملة في Excel أو Power BI، واختبرها على شخص واحد بثلاث مهام، وأصلح ما تعثر فيه."
+  ],
+  "en": {
+   "concept": [
+    "A dashboard part of your audience cannot read is incomplete. Accessibility means meaning never rests on color alone: direct labels, large contrasting text, a text description of the main finding, an alternative data table for screen readers, keyboard-operable slicers. This is reading quality for everyone, including small phones in sunlight.",
+    "Then evaluate: formative evaluation during building fixes problems early; summative after completion measures success. Give a real reader specific tasks and watch accuracy, speed, and satisfaction. Final project: build your café dashboard in Excel or Power BI, test three tasks on one person, fix what stumbles."
+   ],
+   "goal": "Make your dashboard readable for everyone and evaluate it with real tasks",
+   "how": [
+    "Label series directly, not color alone",
+    "Add text description and alternative table",
+    "Test three tasks on a real reader",
+    "Fix stumbles and retest before approval"
+   ],
+   "limits": "One tester reveals major problems, not all; repeat with varied readers.",
+   "quizOptions": [
+    "No difference",
+    "Formative during building for early fixes; summative after completion to measure success",
+    "Formative for managers",
+    "Summative always cheaper"
+   ],
+   "quizQ": "Formative versus summative dashboard evaluation?",
+   "quizWhy": "Timing defines purpose: early repair or final judgment.",
+   "task": "Final project: write three specific tasks you will test your dashboard with on a real reader.",
+   "visualCaption": "Final dashboard checklist: access, honesty, reading.",
+   "why": "A successful dashboard is what readers answer accurately and quickly, including those reading without eyes."
+  },
+  "enTitle": "Accessibility and evaluating your dashboard: final project",
+  "goal": "أن تجعل لوحتك مقروءة للجميع، وتقيّمها بمهام حقيقية قبل اعتمادها",
+  "how": [
+   "سمِّ السلاسل مباشرة ولا تعتمد على اللون وحده",
+   "أضف وصفًا نصيًا للاكتشاف وجدولًا بديلًا",
+   "اختبر لوحتك بثلاث مهام على قارئ حقيقي",
+   "أصلح التعثر ثم أعد الاختبار قبل الاعتماد"
+  ],
+  "id": "viz-14",
+  "limits": "اختبار شخص واحد يكشف مشاكل كبرى لا كل المشاكل؛ كرر مع قراء مختلفين كلما اتسع جمهور اللوحة.",
+  "mins": 9,
+  "quiz": {
+   "answer": 1,
+   "options": [
+    "لا فرق",
+    "التكويني أثناء البناء للإصلاح المبكر، والختامي بعد الاكتمال لقياس النجاح",
+    "التكويني للمدير والختامي للفريق",
+    "الختامي أرخص دائمًا"
+   ],
+   "q": "ما فرق التقييم التكويني عن الختامي للوحة؟",
+   "why": "توقيت التقييم يحدد غرضه: إصلاح مبكر أو حكم نهائي."
+  },
+  "task": {
+   "answer": 2,
+   "feedback": "اختبار مهام حقيقي يكشف ما لا تراه عين الصانع؛ أصلح التعثر ثم أرسل.",
+   "kind": "write",
+   "model": "اختبار مهام على قارئ حقيقي.",
+   "options": [
+    "إضافة رسوم أكثر",
+    "إرسالها فورًا فهي جميلة",
+    "إعطاء زميل ثلاث مهام محددة ومراقبة إجاباته وسرعته دون مساعدة"
+   ],
+   "prompt": "مشروعك الأخير: اكتب ثلاث مهام محددة ستختبر بها لوحتك على قارئ حقيقي قبل إرسالها لمديرك."
+  },
+  "title": "إمكانية الوصول وتقييم لوحتك: مشروعك الأخير",
+  "unit": "الصدق والوصول",
+  "visual": {
+   "caption": "قائمة فحص أخيرة للوحتك: وصول وصدق وقراءة.",
+   "head": [
+    "الفحص",
+    "السؤال",
+    "علامة النجاح"
+   ],
+   "rows": [
+    [
+     "الوصول",
+     "هل يُفهم دون تمييز ألوان؟",
+     "تسميات مباشرة ووصف نصي وجدول بديل"
+    ],
+    [
+     "الصدق",
+     "هل المحاور والمصدر والعينة مذكورة؟",
+     "أعمدة من الصفر ومصدر وفترة واضحان"
+    ],
+    [
+     "القراءة",
+     "هل تُجاب الأسئلة في ثوانٍ؟",
+     "مؤشرات أعلى وعناوين تقول النتيجة"
+    ],
+    [
+     "الاختبار",
+     "هل نجح قارئ حقيقي في مهامه؟",
+     "إجابات صحيحة سريعة دون مساعدة"
+    ]
+   ],
+   "type": "table",
+   "verdict": "اجتز هذه الفحوص الأربعة ولوحتك جاهزة للقرار. هذا مخرج المسار كله: من بيانات خام إلى لوحة صادقة مقروءة."
+  },
+  "why": "اللوحة الناجحة ليست ما يعجب صانعها بل ما يجيب عنه قراؤها بدقة وسرعة، بمن فيهم من يقرأ بغير عينيه."
+ }
+]

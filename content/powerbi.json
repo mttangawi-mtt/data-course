@@ -1,0 +1,1065 @@
+[
+ {
+  "concept": [
+   "Power BI منصة من مايكروسوفت لتحليل البيانات وعرضها: تتصل بمصادر بياناتك أينما كانت، ملف Excel أو نظام مبيعات أو موقع ويب، ثم تنظّفها وتربط جداولها ببعضها، ثم تبني منها تقارير تفاعلية فيها رسوم ومؤشرات ومقسمات، ثم تنشرها لفريقك فيتصفحها كل شخص من متصفحه أو جواله محدّثة تلقائيًا. هو باختصار: خط كامل من البيانات الخام إلى لوحة قرار، في منتج واحد.",
+   "ينتمي Power BI إلى عائلة أدوات «ذكاء الأعمال» Business Intelligence، أي أدوات تحوّل بيانات العمل اليومية إلى تقارير تساعد الإدارة على القرار. لست بحاجة إلى برمجة لبناء تقريرك الأول؛ تسحب الحقول إلى الصفحة كما سحبتها في الجدول المحوري، لكن على بيانات أكبر ومصادر متعددة ونشر تلقائي."
+  ],
+  "en": {
+   "concept": [
+    "Power BI is Microsoft's platform for analyzing and presenting data: it connects to your sources wherever they are, cleans and relates their tables, builds interactive reports with charts, KPIs, and slicers, then publishes them so your team browses them refreshed automatically. In short: a full pipeline from raw data to a decision dashboard in one product.",
+    "It belongs to Business Intelligence tools that turn daily business data into decision reports. No programming is needed for your first report; you drag fields onto the page as in a pivot table, but on bigger data, multiple sources, and automatic publishing."
+   ],
+   "goal": "Explain Power BI in one correct sentence to someone who never heard of it",
+   "how": [
+    "Remember: connect, clean, model, report, publish",
+    "Compare with a stronger pivot on bigger data",
+    "Notice the screen parts: canvas, visualizations, fields",
+    "Ask who reads the report and how often it refreshes"
+   ],
+   "limits": "Power BI does not fix corrupt source data or replace understanding the business question.",
+   "quizOptions": [
+    "Building robots",
+    "Designing logos",
+    "Managing email",
+    "Turning daily business data into decision reports"
+   ],
+   "quizQ": "Which description belongs to Business Intelligence?",
+   "quizWhy": "BI turns operational data into decisions.",
+   "task": "Write in a sentence or two a correction for a colleague who says Power BI is just charting like Excel.",
+   "visualCaption": "A drawn Power BI Desktop screen: report canvas with KPIs and charts, visualizations and fields panes.",
+   "why": "Many hear the name without knowing its place: not a spreadsheet replacement nor just charting, but connect, clean, model, report, publish."
+  },
+  "enTitle": "What is Power BI, actually?",
+  "goal": "أن تشرح Power BI بجملة واحدة صحيحة لمن لم يسمع به قط",
+  "how": [
+   "تذكّر الجملة: اتصال، تنظيف، نمذجة، تقرير، نشر",
+   "قارنه بما تعرفه: جدول محوري أقوى على بيانات أكبر",
+   "لاحظ في المثال أجزاء شاشته: قماش تقرير ولوحتا مرئيات وحقول",
+   "اسأل: من سيقرأ التقرير؟ وكم مرة يتجدد؟"
+  ],
+  "id": "pbi-1",
+  "limits": "Power BI لا يصلح بيانات فاسدة من مصدرها ولا يغني عن فهم سؤال العمل؛ أداة قوية بيد من لا يعرف سؤاله تنتج تقارير جميلة عديمة الفائدة.",
+  "mins": 7,
+  "quiz": {
+   "answer": 3,
+   "options": [
+    "صناعة الروبوتات",
+    "تصميم الشعارات",
+    "إدارة البريد",
+    "تحويل بيانات العمل اليومية إلى تقارير تساعد على القرار"
+   ],
+   "q": "أي وصف ينتمي إلى ذكاء الأعمال Business Intelligence؟",
+   "why": "ذكاء الأعمال هو تحويل البيانات التشغيلية إلى قرارات."
+  },
+  "task": {
+   "answer": 1,
+   "feedback": "اختزاله في الرسم يخفي قوته: خط كامل من المصدر إلى لوحة منشورة.",
+   "kind": "write",
+   "model": "منصة اتصال وتنظيف ونمذجة وتقارير تفاعلية منشورة.",
+   "options": [
+    "Power BI لغة برمجة",
+    "الرسم جزء واحد؛ Power BI يتصل بالمصادر وينظّف وينمذج وينشر تقارير تفاعلية محدّثة تلقائيًا",
+    "صحيح تمامًا"
+   ],
+   "prompt": "اكتب بجملة أو جملتين تصحيحًا لزميل يقول: «Power BI برنامج رسم بياني مثل Excel»."
+  },
+  "title": "ما Power BI أصلًا؟",
+  "unit": "من الصفر",
+  "visual": {
+   "caption": "شاشة Power BI Desktop مرسومة: قماش تقرير فيه مؤشرات ورسمان، ولوحتا المرئيات والحقول.",
+   "mode": "report",
+   "type": "powerbi",
+   "verdict": "هذا هو المنتج: تسحب حقلًا من اليمين فيولد رسم على القماش، وكل الرسوم تتفاعل معًا. مخطط توضيحي لا لقطة شاشة."
+  },
+  "why": "كثيرون يسمعون الاسم ولا يعرفون موضعه: ليس بديل جدول، ولا برنامج رسم فقط، بل منظومة اتصال وتنظيف ونمذجة وعرض ونشر."
+ },
+ {
+  "concept": [
+   "Excel ورقة عمل مرنة: تدخل البيانات وتعدّلها وتحسب في خلايا حرة، ممتاز للتحليل الفردي السريع والنماذج المالية والجداول المتوسطة. وPower BI منصة تقارير: لا تدخل فيه البيانات يدويًا، بل يتصل بها في مصادرها، ويتحمل ملايين الصفوف، ويربط جداول متعددة بعلاقات، وينشر التقرير لفريق كامل بصلاحيات وتحديث مجدول.",
+   "ليسا خصمين؛ كثير من العمل يبدأ في Excel وينضج إلى Power BI، وملف Excel نفسه مصدر بيانات شائع له. القاعدة العملية: إن كنت تحلّل بنفسك مرة واحدة فExcel، وإن كان التقرير سيتكرر ويتحدث ويقرؤه غيرك فPower BI."
+  ],
+  "en": {
+   "concept": [
+    "Excel is a flexible worksheet: enter and edit data and compute in free cells, great for quick individual analysis and medium tables. Power BI is a reporting platform: it connects to data at its sources, handles millions of rows, relates multiple tables, and publishes to a whole team with permissions and scheduled refresh.",
+    "They are not rivals; work often starts in Excel and matures into Power BI, and Excel files are a common source for it. One-off personal analysis: Excel. Recurring published report: Power BI."
+   ],
+   "goal": "Choose the right tool for your task without loyalty to either",
+   "how": [
+    "Ask how many rows and from where",
+    "Ask who reads the result",
+    "Ask how often it refreshes",
+    "Choose: personal one-off Excel, recurring published Power BI"
+   ],
+   "limits": "Power BI does not edit cells like Excel; fixes happen at the source or in documented cleaning steps.",
+   "quizOptions": [
+    "Manual slides",
+    "No report needed",
+    "Excel file emailed daily",
+    "Power BI with scheduled refresh and permissions"
+   ],
+   "quizQ": "A sales report read by 30 managers, refreshed every morning from the sales system. Which tool?",
+   "quizWhy": "Recurring, published, auto-refreshed is Power BI's core job.",
+   "task": "Analyzing your personal expenses this month from one bank statement. Which tool?",
+   "visualCaption": "Practical comparison of Excel and Power BI in five aspects.",
+   "why": "The wrong tool costs: team reports emailed as conflicting Excel copies, or a heavy Power BI project for a passing question."
+  },
+  "enTitle": "Excel vs Power BI",
+  "goal": "أن تختار الأداة المناسبة لمهمتك دون تعصب لأي منهما",
+  "how": [
+   "اسأل: كم صفًا؟ ومن أين تأتي البيانات؟",
+   "اسأل: من يقرأ النتيجة؟ أنا وحدي أم فريق؟",
+   "اسأل: كم مرة يتجدد التقرير؟ مرة أم كل يوم؟",
+   "اختر: فردي عابر Excel، ومتكرر منشور Power BI"
+  ],
+  "id": "pbi-2",
+  "limits": "Power BI لا يحرّر البيانات في خلايا كExcel؛ التصحيح يكون في المصدر أو بخطوات تنظيف موثقة، وهذا مقصود لحماية الأصل.",
+  "mins": 7,
+  "quiz": {
+   "answer": 3,
+   "options": [
+    "عرض تقديمي يدوي",
+    "لا حاجة لتقرير",
+    "ملف Excel يرسل بالبريد يوميًا",
+    "Power BI: اتصال بالمصدر وتحديث مجدول ونشر بصلاحيات"
+   ],
+   "q": "تقرير مبيعات يقرؤه 30 مديرًا ويتحدث كل صباح من نظام المبيعات. أي أداة؟",
+   "why": "تكرار ونشر وتحديث تلقائي: هذه وظيفة Power BI الأساسية."
+  },
+  "task": {
+   "answer": 0,
+   "feedback": "سؤال فردي مرة واحدة؛ Excel أسرع وأخف. Power BI حين يتكرر التقرير ويقرؤه غيرك.",
+   "kind": "choice",
+   "model": "Excel.",
+   "options": [
+    "Excel: تحليل فردي عابر على بيانات متوسطة",
+    "لا أداة تناسب",
+    "Power BI بلا تردد"
+   ],
+   "prompt": "تريد تحليل مصروفاتك الشخصية هذا الشهر من كشف بنكي واحد. أي أداة؟"
+  },
+  "title": "الفرق بين Excel وPower BI",
+  "unit": "من الصفر",
+  "visual": {
+   "caption": "مقارنة عملية بين Excel وPower BI في خمسة أوجه.",
+   "head": [
+    "الوجه",
+    "Excel",
+    "Power BI"
+   ],
+   "rows": [
+    [
+     "العمل الأساسي",
+     "إدخال وحساب في خلايا حرة",
+     "اتصال بالمصادر وبناء تقارير"
+    ],
+    [
+     "حجم البيانات",
+     "آلاف إلى مئات آلاف الصفوف",
+     "ملايين الصفوف"
+    ],
+    [
+     "مصادر متعددة وعلاقات",
+     "محدود ويدوي غالبًا",
+     "أساسي ومدمج"
+    ],
+    [
+     "النشر والمشاركة",
+     "ملف يتنقل بين الأشخاص",
+     "رابط منشور بصلاحيات"
+    ],
+    [
+     "التحديث",
+     "يدوي بفتح الملف",
+     "مجدول تلقائيًا"
+    ]
+   ],
+   "type": "table",
+   "verdict": "Excel مكتبك الشخصي، وPower BI غرفة عمليات الفريق. كلاهما في حقيبتك، والسؤال أيهما لهذه المهمة."
+  },
+  "why": "اختيار الأداة الخاطئة يكلف: تقرير فريق في ملف Excel يتنقل بالبريد بنسخ متضاربة، أو مشروع Power BI ثقيل لسؤال عابر كان يكفيه فلتر."
+ },
+ {
+  "concept": [
+   "Power BI ثلاثة أجزاء تعمل معًا. Power BI Desktop تطبيق مجاني على ويندوز تبني فيه كل شيء: الاتصال بالمصادر، والتنظيف، والعلاقات، وصفحات التقرير. وPower BI Service موقع سحابي على المتصفح تنشر إليه تقريرك، فيقرؤه فريقك ويُجدوَل تحديثه وتُدار صلاحياته. وتطبيق الجوال للقراءة والمتابعة في الطريق، بتنبيهات عند تغير مؤشر مهم.",
+   "الترتيب إذن: تبني على جهازك في Desktop، وتنشر إلى Service، ويقرأ الناس من المتصفح أو الجوال. من يخلط بينها يبحث عن زر بناء في موقع النشر أو يتوقع تحديثًا تلقائيًا من ملف على جهازه لم يُنشر."
+  ],
+  "en": {
+   "concept": [
+    "Power BI has three parts. Desktop is a free Windows app where you build everything: connections, cleaning, relationships, report pages. Service is the cloud site where you publish, share, schedule refresh, and manage permissions. The mobile app is for reading and alerts on the go.",
+    "So: build on your machine in Desktop, publish to Service, people read from browser or phone. Mixing them up causes beginner confusion."
+   ],
+   "goal": "Tell apart where reports are built, published, and read",
+   "how": [
+    "Install Desktop on Windows and build",
+    "Publish to Service",
+    "Share the link and set permissions",
+    "Schedule refresh in Service, monitor on mobile"
+   ],
+   "limits": "Desktop is Windows-based; reading works from any browser.",
+   "quizOptions": [
+    "Email",
+    "Power BI Desktop",
+    "Service only",
+    "Mobile app"
+   ],
+   "quizQ": "Where are table relationships and report pages built?",
+   "quizWhy": "Desktop is the workshop; Service publishes and manages.",
+   "task": "You built a report in Desktop and want your manager to see it refreshed every morning. Missing step?",
+   "visualCaption": "The report journey across Power BI's three parts.",
+   "why": "Knowing the parts answers where to build, share, and view."
+  },
+  "enTitle": "Parts of Power BI: Desktop, Service, mobile",
+  "goal": "أن تفرّق بين مكان بناء التقرير ومكان نشره ومكان قراءته",
+  "how": [
+   "ثبّت Power BI Desktop على ويندوز وابنِ تقريرك",
+   "انشره بزر Publish إلى Power BI Service",
+   "شارك الرابط وحدّد من يرى ماذا",
+   "جدول التحديث في Service وراقب من الجوال"
+  ],
+  "id": "pbi-3",
+  "limits": "Desktop يعمل على ويندوز أساسًا؛ من يستخدم نظامًا آخر يبني عبر بدائل محدودة أو جهاز ويندوز، بينما القراءة متاحة من أي متصفح.",
+  "mins": 6,
+  "quiz": {
+   "answer": 1,
+   "options": [
+    "في البريد",
+    "في Power BI Desktop",
+    "في Service فقط",
+    "في تطبيق الجوال"
+   ],
+   "q": "أين تُبنى العلاقات بين الجداول وصفحات التقرير؟",
+   "why": "Desktop ورشة البناء؛ Service للنشر والإدارة والقراءة."
+  },
+  "task": {
+   "answer": 2,
+   "feedback": "الملف على جهازك لا يصل أحدًا ولا يتحدث وحده؛ النشر إلى Service هو الجسر.",
+   "kind": "choice",
+   "model": "النشر إلى Service مع جدولة التحديث.",
+   "options": [
+    "إرسال لقطة شاشة كل صباح",
+    "حفظه على سطح المكتب",
+    "نشره إلى Service وجدولة التحديث ومشاركة الرابط"
+   ],
+   "prompt": "بنيت تقريرًا في Desktop وتريد مديرك أن يراه محدّثًا كل صباح. ما الخطوة الناقصة؟"
+  },
+  "title": "أجزاء Power BI: Desktop وService والجوال",
+  "unit": "من الصفر",
+  "visual": {
+   "caption": "رحلة التقرير بين أجزاء Power BI الثلاثة.",
+   "steps": [
+    {
+     "d": "تبني: اتصال وتنظيف ونمذجة وتقرير",
+     "t": "Desktop"
+    },
+    {
+     "d": "رفع التقرير إلى السحابة",
+     "t": "النشر Publish"
+    },
+    {
+     "d": "مشاركة وصلاحيات وتحديث مجدول",
+     "t": "Service"
+    },
+    {
+     "d": "قراءة وتفاعل وتنبيهات",
+     "t": "متصفح وجوال"
+    }
+   ],
+   "type": "flow",
+   "verdict": "ابنِ في Desktop، وانشر إلى Service، واقرأ من أي مكان. ثلاثة أدوار لا تتداخل."
+  },
+  "why": "معرفة الأجزاء توفر حيرة البداية: أين أبني؟ أين أشارك؟ أين يرى المدير الرقم؟ لكل سؤال جزء مسؤول."
+ },
+ {
+  "concept": [
+   "أول خطوة في أي تقرير: «الحصول على البيانات» Get Data. تختار نوع المصدر: ملف Excel، أو CSV، أو صفحة ويب، أو قاعدة بيانات، أو ملفات فريقك على OneDrive، ثم تحدد مكانه، فيعرض Power BI معاينة للجداول والأعمدة قبل الاستيراد. تختار الجداول التي تحتاجها فقط، فيدخل نموذجك نظيفًا من جداول زائدة.",
+   "الأهم أن الاتصال علاقة لا نسخة منقطعة: حين يتجدد ملف المصدر وتضغط «تحديث» Refresh، تدخل البيانات الجديدة إلى تقريرك بالخطوات نفسها. لهذا لا تعدّل البيانات داخل Power BI يدويًا؛ صحّح المصدر أو خطوات التنظيف، فيبقى خط الإنتاج قابلًا للتكرار."
+  ],
+  "en": {
+   "concept": [
+    "The first step is Get Data: choose the source type, Excel, CSV, web, database, or OneDrive, locate it, preview tables and columns, and pick only what you need.",
+    "The connection is a relationship, not a detached copy: when the source renews and you press Refresh, new data flows through the same steps. That is why you never hand-edit data inside Power BI."
+   ],
+   "goal": "Connect Power BI to an Excel or CSV file as a live relationship",
+   "how": [
+    "Home → Get Data",
+    "Choose source type",
+    "Preview and select needed tables",
+    "Load, then test Refresh after editing the source"
+   ],
+   "limits": "A source on your personal machine will not auto-refresh in Service without a gateway; use shared cloud storage.",
+   "quizOptions": [
+    "New data flows through the same cleaning steps",
+    "Report deleted",
+    "Nothing",
+    "Colors change"
+   ],
+   "quizQ": "What happens on Refresh after the source renews?",
+   "quizWhy": "The connection is live; refresh reruns the pipeline.",
+   "task": "Sales data lives in an Excel file on OneDrive renewed weekly. Best start?",
+   "visualCaption": "The Get Data window drawn: choose source type, then locate it.",
+   "why": "A correct connection means a self-renewing report; manual copy-paste means repeated work and waiting errors."
+  },
+  "enTitle": "Connecting to a data source: Get Data",
+  "goal": "أن تصل Power BI بملف Excel أو CSV وتفهم أن الاتصال علاقة حية بالمصدر",
+  "how": [
+   "اختر «الصفحة الرئيسية ← الحصول على البيانات»",
+   "اختر نوع المصدر: Excel أو CSV أو ويب",
+   "عاين الجداول واختر ما تحتاجه فقط",
+   "حمّل، ثم جرّب «تحديث» بعد تعديل المصدر"
+  ],
+  "id": "pbi-4",
+  "limits": "مصدر على جهازك الشخصي لن يتحدث في Service تلقائيًا دون بوابة اتصال؛ ضع المصدر في مكان سحابي مشترك إن أردت تحديثًا مجدولًا.",
+  "mins": 7,
+  "quiz": {
+   "answer": 0,
+   "options": [
+    "تدخل البيانات الجديدة بخطوات التنظيف نفسها",
+    "يُحذف التقرير",
+    "لا شيء",
+    "تتغير ألوان الرسوم"
+   ],
+   "q": "ماذا يحدث عند ضغط Refresh بعد تجدد المصدر؟",
+   "why": "الاتصال علاقة حية؛ التحديث يعيد تشغيل الخط كاملًا على بيانات جديدة."
+  },
+  "task": {
+   "answer": 1,
+   "feedback": "الاتصال بالمصدر السحابي يجعل التحديث خطوة واحدة قابلة للجدولة.",
+   "kind": "choice",
+   "model": "الاتصال بالملف عبر Get Data.",
+   "options": [
+    "طباعة الملف وإدخاله يدويًا",
+    "Get Data ثم Excel واختيار الملف، فيتحدث التقرير مع المصدر",
+    "نسخ الجدول ولصقه في تقرير جديد كل أسبوع"
+   ],
+   "prompt": "بيانات مبيعاتك في ملف Excel على OneDrive ويتجدد أسبوعيًا. ما أفضل بداية؟"
+  },
+  "title": "الاتصال بمصدر البيانات Get Data",
+  "unit": "البناء",
+  "visual": {
+   "caption": "نافذة الحصول على البيانات مرسومة: اختر نوع المصدر ثم حدّد مكانه.",
+   "mode": "getdata",
+   "type": "powerbi",
+   "verdict": "مئات المصادر جاهزة للاتصال. ابدأ بملف Excel تعرفه، فالفكرة واحدة مهما كبر المصدر."
+  },
+  "why": "الاتصال الصحيح من أول مرة يعني تقريرًا يتجدد وحده؛ والنسخ واللصق اليدوي يعني عملًا يتكرر وخطأ ينتظر."
+ },
+ {
+  "concept": [
+   "قبل بناء التقرير تمر البيانات على Power Query، محرر التنظيف والتحويل. فيه تصلح ما تعلمته عن جودة البيانات: ترقّي الصف الأول عناوين، وتغيّر نوع العمود إلى رقم أو تاريخ، وتزيل الصفوف المكررة والفارغة، وتوحّد كتابة «مكه» إلى «مكة»، وتقسم عمودًا مدمجًا إلى عمودين. كل إجراء خطوة مسجلة في قائمة «الخطوات المطبقة» تستطيع مراجعتها وحذفها.",
+   "قوة Power Query أن الخطوات تُعاد تلقائيًا على البيانات الجديدة عند كل تحديث؛ تنظّف مرة واحدة فينظّف الخط نفسه كل دفعة قادمة. هذا فرق جوهري عن إصلاح Excel اليدوي الذي تعيده كل مرة تصل بيانات جديدة."
+  ],
+  "en": {
+   "concept": [
+    "Before reporting, data passes through Power Query, the cleaning editor: promote headers, fix column types, remove duplicates and blanks, unify spellings, split merged columns. Each action is a recorded step you can review or delete.",
+    "The power is repetition: steps rerun automatically on new data at each refresh. Clean once and the pipeline cleans every future batch, unlike manual Excel fixes."
+   ],
+   "goal": "Clean data with recorded steps that repeat on every refresh",
+   "how": [
+    "Open Transform Data after choosing the source",
+    "Promote headers and fix types",
+    "Remove duplicates and blanks, unify categories",
+    "Review steps, then Close and Apply"
+   ],
+   "limits": "Do not delete early steps blindly; build from general to specific.",
+   "quizOptions": [
+    "Documenting each transform for review and rerun",
+    "Decoration",
+    "Storing passwords",
+    "Faster internet"
+   ],
+   "quizQ": "What is the value of the Applied Steps list?",
+   "quizWhy": "Documented steps make cleaning reviewable and repeatable.",
+   "task": "Weekly sales data always contains two spellings of Makkah. Where do you fix it once?",
+   "visualCaption": "Power Query drawn: recorded cleaning steps and the cleaned table.",
+   "why": "Documented repeatable cleaning keeps the report trustworthy months later."
+  },
+  "enTitle": "Cleaning data in Power Query",
+  "goal": "أن تنظّف بياناتك بخطوات مسجلة تتكرر تلقائيًا مع كل تحديث",
+  "how": [
+   "افتح «تحويل البيانات» بعد اختيار المصدر",
+   "رقِّ العناوين وصحّح أنواع الأعمدة",
+   "أزل التكرار والفراغات ووحّد كتابة الفئات",
+   "راجع قائمة الخطوات ثم «إغلاق وتطبيق»"
+  ],
+  "id": "pbi-5",
+  "limits": "لا تحذف خطوة مبكرة دون فهم أثرها في الخطوات بعدها؛ وابنِ التنظيف من الأعم إلى الأخص حتى لا تنكسر الخطوات عند تغير المصدر.",
+  "mins": 8,
+  "quiz": {
+   "answer": 0,
+   "options": [
+    "توثيق كل تحويل وإمكان مراجعته وحذفه وإعادة تشغيله",
+    "زينة في الواجهة",
+    "حفظ كلمات المرور",
+    "تسريع الإنترنت"
+   ],
+   "q": "ما ميزة قائمة «الخطوات المطبقة»؟",
+   "why": "الخطوات الموثقة تجعل التنظيف قابلًا للمراجعة والتكرار."
+  },
+  "task": {
+   "answer": 2,
+   "feedback": "خطوة مسجلة واحدة تصلح كل الدفعات القادمة تلقائيًا.",
+   "kind": "choice",
+   "model": "استبدال قيم في Power Query.",
+   "options": [
+    "يدويًا في كل دفعة داخل Excel",
+    "تجاهلها وترك مدينتين في التقرير",
+    "خطوة استبدال قيم في Power Query تتكرر مع كل تحديث"
+   ],
+   "prompt": "تصلك بيانات مبيعات جديدة كل أسبوع وبها دائمًا «مكه» و«مكة». أين تصلحها مرة واحدة؟"
+  },
+  "title": "تنظيف البيانات في Power Query",
+  "unit": "البناء",
+  "visual": {
+   "caption": "Power Query مرسومًا: خطوات تنظيف مسجلة وجدول بعد التنظيف.",
+   "mode": "query",
+   "type": "powerbi",
+   "verdict": "كل خطوة على اليسار قرار موثق يعاد تطبيقه مع كل تحديث. نظّف مرة، وينظّف الخط دائمًا."
+  },
+  "why": "التنظيف الموثق القابل للتكرار هو ما يجعل التقرير موثوقًا بعد شهر كما كان أول يوم، دون ذاكرة بشرية."
+ },
+ {
+  "concept": [
+   "بيانات العمل الحقيقية موزعة على جداول: الطلبات فيها رمز المنتج والكمية والمبلغ، والمنتجات فيها رمز المنتج واسمه وفئته وسعره، والعملاء في جدول ثالث. نموذج البيانات يربط هذه الجداول بعلاقات عبر عمود مشترك: رمز المنتج في الطلبات يشير إلى رمز المنتج في المنتجات، فيستطيع التقرير أن يجمع مبيعات كل فئة رغم أن الفئة ليست في جدول الطلبات أصلًا.",
+   "العلاقة غالبًا «واحد إلى كثير»: منتج واحد يظهر في طلبات كثيرة. وبهذا لا تكرر اسم المنتج وفئته في كل صف طلب، فإذا تغيرت فئة منتج عدّلتها في مكان واحد. النموذج الجيد جداول صغيرة نظيفة مربوطة، لا جدول واحد عملاق مكرر."
+  ],
+  "en": {
+   "concept": [
+    "Real business data lives in several tables: orders hold product code, quantity, amount; products hold code, name, category, price. The data model relates them through a shared column, so a report can total sales per category even though category is not in orders.",
+    "The relationship is usually one-to-many: one product appears in many orders. Product name and category are stored once, edited in one place. A good model is small clean tables, related."
+   ],
+   "goal": "Relate orders to products and understand why not one giant table",
+   "how": [
+    "Load orders and products tables",
+    "In Model view drag product code between tables",
+    "Verify one-to-many direction",
+    "Chart category from products against amount from orders"
+   ],
+   "limits": "A non-unique key on the one side or mismatched types breaks or misleads.",
+   "quizOptions": [
+    "Beauty",
+    "No reason",
+    "Merging is banned",
+    "Repetition: product name and category repeat per order"
+   ],
+   "quizQ": "Why not merge everything into one giant table?",
+   "quizWhy": "Small related tables prevent repetition.",
+   "task": "You want sales per product category; category is in products, amount in orders. What is needed?",
+   "visualCaption": "A drawn data model: orders and products related one-to-many via product code.",
+   "why": "Relationships are Power BI's heart, answering cross-table questions without copy-paste."
+  },
+  "enTitle": "Data model and relationships between tables",
+  "goal": "أن تربط جدول الطلبات بجدول المنتجات بعلاقة، وتفهم لماذا لا ندمجهما في جدول واحد عملاق",
+  "how": [
+   "حمّل جدولي الطلبات والمنتجات من مصدريهما",
+   "افتح عرض «النموذج» واسحب رمز المنتج بين الجدولين",
+   "تحقق أن العلاقة واحد إلى كثير واتجاهها صحيح",
+   "ابنِ رسمًا: الفئة من المنتجات والمبلغ من الطلبات"
+  ],
+  "id": "pbi-6",
+  "limits": "علاقة بعمود غير فريد في جدول «الواحد» أو بأنواع مختلفة بين الطرفين تفشل أو تضلل؛ وحّد الرموز وأنواعها أولًا.",
+  "mins": 8,
+  "quiz": {
+   "answer": 3,
+   "options": [
+    "لأن الجدول يصبح جميلًا",
+    "لا سبب",
+    "لأن الدمج ممنوع",
+    "التكرار: اسم المنتج وفئته يتكرران في كل طلب، وأي تعديل يطارد آلاف الصفوف"
+   ],
+   "q": "لماذا لا ندمج كل شيء في جدول واحد عملاق؟",
+   "why": "جداول صغيرة مربوطة تمنع التكرار وتسهل التعديل."
+  },
+  "task": {
+   "answer": 1,
+   "feedback": "العلاقة تجعل الحقول من جدولين تعمل معًا في رسم واحد.",
+   "kind": "choice",
+   "model": "علاقة عبر رمز المنتج.",
+   "options": [
+    "حذف أحد الجدولين",
+    "علاقة بين الجدولين عبر رمز المنتج، ثم رسم الفئة مقابل المبلغ",
+    "نسخ الفئة يدويًا إلى كل صف طلب"
+   ],
+   "prompt": "تريد مبيعات كل فئة منتجات، والفئة في جدول المنتجات والمبلغ في الطلبات. ما المطلوب؟"
+  },
+  "title": "نموذج البيانات والعلاقات بين الجداول",
+  "unit": "البناء",
+  "visual": {
+   "caption": "نموذج بيانات مرسوم: طلبات ومنتجات تربطهما علاقة واحد إلى كثير عبر رمز المنتج.",
+   "mode": "model",
+   "type": "powerbi",
+   "verdict": "الفئة تعيش في جدول المنتجات والمبلغ في الطلبات، والعلاقة تجمعهما في رسم واحد دون تكرار."
+  },
+  "why": "العلاقات هي قلب Power BI؛ بها تجيب عن أسئلة تعبر الجداول: مبيعات كل فئة، وطلبات كل منطقة، دون نسخ ولصق."
+ },
+ {
+  "concept": [
+   "المقياس Measure حساب تعرّفه مرة واحدة فيحسبه Power BI لحظة العرض بحسب سياق الفلاتر. تكتب بلغة DAX صيغة مثل Total Sales = SUM(Orders[Amount]) فيظهر مجموع المبيعات، وحين يختار القارئ «مكة» في المقسّم يعيد المقياس حسابه لمكة وحدها، وحين يختار «مارس» يحسب مارس. المقياس نفسه، والسياق يتغير، فتتغير النتيجة بذكاء.",
+   "ابدأ بثلاثة مقاييس تغطي أكثر التقارير: مجموع المبيعات SUM، وعدد الطلبات COUNTROWS، ومتوسط الطلب بقسمة المجموع على العدد. لا تخف من DAX؛ أول مقاييسك سطر واحد، وتتعلم المزيد حين تحتاج سؤالًا أعقد مثل مبيعات الشهر الماضي للمقارنة."
+  ],
+  "en": {
+   "concept": [
+    "A measure is a calculation defined once and computed at display time in filter context. In DAX, Total Sales = SUM(Orders[Amount]) shows total sales; pick Makkah in a slicer and it recomputes for Makkah alone. Same measure, changing context, smart result.",
+    "Start with three measures: total sales, order count, average order. Early DAX is one line; you learn more when questions grow, like last-month comparisons."
+   ],
+   "goal": "Write a simple measure that understands report filters",
+   "how": [
+    "Right-click orders, New measure",
+    "Write Total Sales = SUM(Orders[Amount])",
+    "Drag it onto a KPI card",
+    "Change the slicer and watch it recompute"
+   ],
+   "limits": "Measures compute in context at display; calculated columns compute per row and store.",
+   "quizOptions": [
+    "No difference",
+    "Column always faster",
+    "Measure computes in filter context; column computes per row",
+    "Measure is text"
+   ],
+   "quizQ": "Measure versus calculated column?",
+   "quizWhy": "Filter context is the essence of measures.",
+   "task": "Total Sales shows 547 and you pick Makkah in the slicer. What shows now?",
+   "visualCaption": "A simple DAX measure and KPI cards responding to filters.",
+   "why": "Measures are the report's brain: one definition of sales used everywhere, so numbers never contradict."
+  },
+  "enTitle": "Measures and the idea of DAX",
+  "goal": "أن تكتب مقياسًا بسيطًا يفهم فلاتر التقرير ويتغير معها",
+  "how": [
+   "انقر يمين جدول الطلبات واختر «مقياس جديد»",
+   "اكتب Total Sales = SUM(Orders[Amount])",
+   "اسحب المقياس إلى بطاقة مؤشر في التقرير",
+   "غيّر المقسّم وراقب المقياس يعيد حسابه"
+  ],
+  "id": "pbi-7",
+  "limits": "لا تخلط المقياس بالعمود المحسوب؛ العمود يُحسب لكل صف ويُخزّن، والمقياس يُحسب عند العرض حسب السياق، وهو ما تريده للمؤشرات.",
+  "mins": 8,
+  "quiz": {
+   "answer": 2,
+   "options": [
+    "لا فرق",
+    "العمود أسرع دائمًا",
+    "المقياس يحسب عند العرض حسب الفلاتر، والعمود يحسب لكل صف ويخزن",
+    "المقياس نصي"
+   ],
+   "q": "ما فرق المقياس عن عمود محسوب؟",
+   "why": "سياق الفلاتر هو جوهر المقياس ومؤشرات التقارير."
+  },
+  "task": {
+   "answer": 2,
+   "feedback": "المقياس يحسب في سياق الفلاتر الحالية؛ مكة وحدها 235 ريالًا.",
+   "kind": "choice",
+   "model": "235 ريالًا.",
+   "options": [
+    "547 كما هو",
+    "صفر",
+    "235: مجموع مكة وحدها لأن السياق تغير"
+   ],
+   "prompt": "مقياس Total Sales يعرض 547، واخترت «مكة» في المقسّم. ماذا يعرض الآن؟"
+  },
+  "title": "المقاييس Measures وفكرة DAX",
+  "unit": "البناء",
+  "visual": {
+   "caption": "مقياس DAX بسيط وبطاقات مؤشرات تتغير مع فلاتر التقرير.",
+   "mode": "measure",
+   "type": "powerbi",
+   "verdict": "سطر واحد عرّف «المبيعات» لكل التقرير. بدّل المدينة أو الشهر وسيعيد المقياس حسابه في سياقه الجديد."
+  },
+  "why": "المقياس هو عقل التقرير: تعريف واحد للمبيعات يستخدمه كل رسم وكل صفحة، فلا تتناقض الأرقام بين الرسوم."
+ },
+ {
+  "concept": [
+   "صفحة التقرير قماش تضع عليه «مرئيات» Visuals: بطاقة مؤشر، ورسم أعمدة، وخط، وخريطة، وجدول. تختار نوع المرئية من لوحة المرئيات ثم تسحب إليها الحقول: المدينة إلى المحور والمقياس إلى القيم فيولد رسم المقارنة. كل مرئية تجيب عن سؤال واحد، وترتيبها على الصفحة يروي القصة: المؤشرات الكبيرة أعلى، ثم الاتجاه، ثم التفصيل.",
+   "ابدأ صفحة واحدة بسؤال واحد: «كيف أداء مبيعاتنا؟» ضع ثلاثة مؤشرات أعلى الصفحة، وخط الأشهر تحتها، وأعمدة المدن بجانبه. لا تملأ الصفحة بكل رسم تعرفه؛ الفراغ المنظم جزء من القراءة، وصفحة ثانية للتفاصيل خير من صفحة واحدة مزدحمة."
+  ],
+  "en": {
+   "concept": [
+    "A report page is a canvas of visuals: KPI cards, bar charts, lines, maps, tables. Pick a visual type and drag fields in: city to axis, measure to values, and a comparison chart is born. Each visual answers one question, and layout tells the story: big KPIs on top, then trend, then detail.",
+    "Start with one page and one question: how are sales performing? Three KPIs on top, month line below, city bars beside it. Organized whitespace is part of reading."
+   ],
+   "goal": "Build a first report page: KPIs, trend chart, comparison chart, carefully ordered",
+   "how": [
+    "Add a card visual with the sales measure",
+    "Add a line: month axis, measure values",
+    "Add bars: city axis, measure values",
+    "Order KPIs top, two charts, finding titles"
+   ],
+   "limits": "Every extra visual costs attention; delete any that answers no new question.",
+   "quizOptions": [
+    "Bottom",
+    "Always separate page",
+    "Top, where the eye lands first",
+    "Nowhere"
+   ],
+   "quizQ": "Where do big KPIs usually sit on a report page?",
+   "quizWhy": "Visual hierarchy: most important first.",
+   "task": "Your page has 14 small charts and readers do not know where to start. Strongest fix?",
+   "visualCaption": "A first report page drawn: KPIs top, trend line, comparison bars.",
+   "why": "A good report reads in seconds: KPI, then trend, then cause."
+  },
+  "enTitle": "Building a report: page and visuals",
+  "goal": "أن تبني صفحة تقرير أولى: مؤشرات ورسم اتجاه ورسم مقارنة مرتبة بعناية",
+  "how": [
+   "اختر مرئية بطاقة واسحب مقياس المبيعات إليها",
+   "أضف خطًا: الشهر محورًا والمقياس قيمًا",
+   "أضف أعمدة: المدينة محورًا والمقياس قيمًا",
+   "رتّب: مؤشرات أعلى، ثم رسمان، وعناوين تقول النتيجة"
+  ],
+  "id": "pbi-8",
+  "limits": "كل مرئية إضافية تكلف انتباهًا؛ إن لم تجب عن سؤال جديد فاحذفها ولو كانت جميلة.",
+  "mins": 8,
+  "quiz": {
+   "answer": 2,
+   "options": [
+    "أسفل الصفحة",
+    "في صفحة منفصلة دائمًا",
+    "أعلى الصفحة حيث تهبط العين أولًا",
+    "لا توضع"
+   ],
+   "q": "أين توضع المؤشرات الكبيرة في صفحة التقرير عادة؟",
+   "why": "التسلسل البصري: الأهم والأكبر أولًا."
+  },
+  "task": {
+   "answer": 1,
+   "feedback": "الازدحام عدو القراءة؛ تقليل المرئيات وترتيبها بحسب الأهمية هو الإصلاح.",
+   "kind": "choice",
+   "model": "تقليل المرئيات وترتيبها حول سؤال واحد.",
+   "options": [
+    "تصغير الخطوط أكثر",
+    "سؤال واحد للصفحة: مؤشرات أعلى ورسمان رئيسيان، والتفاصيل في صفحة ثانية",
+    "إضافة ألوان أكثر"
+   ],
+   "prompt": "صفحتك فيها 14 رسمًا صغيرًا ولا يعرف القارئ من أين يبدأ. ما الإصلاح الأقوى؟"
+  },
+  "title": "بناء تقرير: صفحة ومرئيات Visuals",
+  "unit": "التقرير",
+  "visual": {
+   "caption": "صفحة تقرير أولى مرسومة: مؤشرات أعلى، وخط اتجاه، وأعمدة مقارنة.",
+   "file": "تقرير-المبيعات",
+   "mode": "report",
+   "type": "powerbi",
+   "verdict": "ثلاث طبقات قراءة: كم بعنا؟ كيف يتغير؟ أين الأقوى؟ صفحة واحدة تجيب عن سؤال واحد بترتيب العين الطبيعي."
+  },
+  "why": "التقرير الجيد يُقرأ في ثوانٍ: عين القارئ تهبط على المؤشر ثم الاتجاه ثم السبب، دون أن تبحث."
+ },
+ {
+  "concept": [
+   "المقسّم في Power BI كما عرفته في Excel لكن أقوى: أزرار مدينة وشهر على صفحة التقرير، ينقر القارئ «مكة» فتتحدث المؤشرات والرسوم كلها معًا لأن المقاييس تحسب في السياق الجديد. وإلى جانب المقسمات المرئية توجد فلاتر خلفية: على مرئية واحدة، أو صفحة كاملة، أو التقرير كله، تضعها أنت ولا يراها القارئ، مثل استبعاد سنة قديمة من كل شيء.",
+   "اختر للمقسمات الحقول التي يستكشف بها القارئ فعلًا: المدينة والشهر والفئة غالبًا. وضعها أعلى الصفحة أو جانبها بثبات في كل الصفحات، وسمِّها بوضوح، واجعل «الكل» حالة افتراضية مفهومة. جرّب الأثر في المختبر أسفل الدرس."
+  ],
+  "en": {
+   "concept": [
+    "Power BI slicers work as in Excel but stronger: city and month buttons on the page; click Makkah and every KPI and chart updates because measures compute in the new context. Background filters also exist per visual, page, or whole report, set by you and unseen by readers.",
+    "Slicer the fields readers truly explore: city, month, category. Place them consistently, label clearly, and make All an understandable default."
+   ],
+   "goal": "Add city and month slicers controlling the whole page, distinct from background filters",
+   "how": [
+    "Add a slicer visual with city",
+    "Add a month slicer beside it",
+    "Click a city and watch KPIs and charts update",
+    "Set a page filter excluding test data"
+   ],
+   "limits": "Too many slicers scatter attention and narrow results to nothing.",
+   "quizOptions": [
+    "Page title",
+    "Report-level background filter",
+    "Visible slicer",
+    "Delete source data"
+   ],
+   "quizQ": "Exclude 2023 data from the whole report invisibly. Where?",
+   "quizWhy": "Background filters are the analyst's decision; slicers are the reader's.",
+   "task": "In the lab choose February. Sales and order count?",
+   "visualCaption": "Slicer lab: pick a month and KPIs and city chart update together.",
+   "why": "Slicers turn a static picture into an exploration tool."
+  },
+  "enTitle": "Slicers and filters in the report",
+  "goal": "أن تضيف مقسمات مدينة وشهر تتحكم في الصفحة كلها، وتفرّقها عن فلاتر الخلفية",
+  "how": [
+   "أضف مرئية مقسّم واسحب حقل المدينة إليها",
+   "أضف مقسّم شهر بجانبه وسمِّ كليهما",
+   "انقر مدينة وراقب المؤشرات والرسوم تتحدث معًا",
+   "ضع فلتر صفحة يستبعد البيانات التجريبية"
+  ],
+  "id": "pbi-9",
+  "limits": "مقسمات كثيرة تشتت وتضيّق النتائج حتى تختفي؛ ابدأ باثنين أو ثلاثة وراقب استخدام القراء.",
+  "mins": 7,
+  "quiz": {
+   "answer": 1,
+   "options": [
+    "عنوان الصفحة",
+    "فلتر على مستوى التقرير في الخلفية",
+    "مقسّم مرئي",
+    "حذف البيانات من المصدر"
+   ],
+   "q": "تريد استبعاد بيانات سنة 2023 من التقرير كله دون أن يراها القارئ أو يغيّرها. أين تضع الفلتر؟",
+   "why": "فلاتر الخلفية قرار المحلل، والمقسمات اختيار القارئ."
+  },
+  "task": {
+   "answer": 2,
+   "feedback": "فبراير: 50+55+48+28 = 181 ريالًا في أربعة طلبات، والمؤشرات تحدثت معًا.",
+   "kind": "choice",
+   "model": "181 ريالًا في 4 طلبات.",
+   "options": [
+    "191 ريالًا في 4 طلبات",
+    "547 ريالًا في 12 طلبًا",
+    "181 ريالًا في 4 طلبات"
+   ],
+   "prompt": "في المختبر اختر «فبراير». ما المبيعات وعدد الطلبات؟"
+  },
+  "title": "المقسمات والفلاتر في التقرير",
+  "unit": "التقرير",
+  "visual": {
+   "caption": "مختبر مقسمات: اختر شهرًا فتتحدث المؤشرات ورسم المدن معًا كما في Power BI.",
+   "kind": "slicerDash",
+   "type": "lab",
+   "verdict": "المقاييس أعادت حسابها في سياق الشهر المختار. هكذا يعمل تقريرك حين ينقر القارئ مقسّمًا."
+  },
+  "why": "المقسمات تحوّل التقرير من صورة ثابتة إلى أداة استكشاف؛ كل قارئ يجيب عن سؤاله دون طلب تقرير جديد منك."
+ },
+ {
+  "concept": [
+   "في تقرير Power BI الرسوم لا تعيش منعزلة: انقر عمود «مكة» في رسم المدن فتُظلَّل حصتها في خط الأشهر وبطاقات المؤشرات، كأنك فلترت الصفحة كلها بمدينة واحدة دون مقسّم. هذا «الفلترة المتقاطعة» Cross-filter، وبه يستكشف القارئ العلاقات: حين أركز على مكة، كيف يبدو اتجاهها ومنتجاتها؟ نقرة ثانية تلغي التركيز وتعيد الكل.",
+   "تستطيع ضبط التفاعل لكل زوج رسوم: فلترة كاملة، أو تظليل يبقي الكل ظاهرًا مع إبراز المختار، أو لا تفاعل. التظليل غالبًا ألطف لأنه يري الجزء والكل معًا. وعلّم قراءك هذه الحركة؛ كثيرون لا يكتشفونها وحدهم فيفقدون نصف قوة التقرير."
+  ],
+  "en": {
+   "concept": [
+    "Power BI visuals do not live alone: click the Makkah bar and its share highlights in the trend line and KPIs, as if filtering the page by one city. This cross-filtering lets readers explore relationships; a second click clears focus.",
+    "You can set each pair to filter, highlight, or none. Highlight is often kinder, showing part and whole together. Teach readers this move; many never discover it alone."
+   ],
+   "goal": "Use clicking one chart to filter the rest and control interaction direction",
+   "how": [
+    "Click a city bar and watch other visuals",
+    "Click again to clear focus",
+    "Format → Edit interactions to switch filter/highlight",
+    "Ctrl-click to select two cities"
+   ],
+   "limits": "Unexpected interaction can confuse new readers; make focus state and its clearing obvious.",
+   "quizOptions": [
+    "Shows part and whole together, keeping context",
+    "None",
+    "Hides data",
+    "Faster"
+   ],
+   "quizQ": "Advantage of highlight over full filtering?",
+   "quizWhy": "Part within whole is richer than part alone.",
+   "task": "You clicked Jeddah and KPIs and trend changed. How do you return to all?",
+   "visualCaption": "An interactive dashboard drawn: clicking a city focuses the rest.",
+   "why": "Interaction turns the page into a dialogue led by the reader's clicks."
+  },
+  "enTitle": "Cross-filtering between visuals",
+  "goal": "أن تستخدم النقر على رسم لفلترة بقية الرسوم، وتضبط اتجاه التفاعل",
+  "how": [
+   "انقر عمود مدينة في رسم المدن وراقب بقية الرسوم",
+   "انقر العمود نفسه ثانية لإلغاء التركيز",
+   "من «تنسيق ← تحرير التفاعلات» بدّل بين فلترة وتظليل",
+   "جرّب النقر مع Ctrl لاختيار مدينتين معًا"
+  ],
+  "id": "pbi-10",
+  "limits": "تفاعل غير متوقع قد يربك قارئًا جديدًا؛ اجعل حالة التركيز واضحة بصريًا وطريق إلغائها بديهيًا.",
+  "mins": 7,
+  "quiz": {
+   "answer": 0,
+   "options": [
+    "يري الجزء المختار والكل معًا فلا يفقد القارئ السياق",
+    "لا ميزة",
+    "يخفي البيانات",
+    "أسرع"
+   ],
+   "q": "ما ميزة التظليل على الفلترة الكاملة في التفاعل؟",
+   "why": "الجزء داخل الكل أغنى من الجزء وحده."
+  },
+  "task": {
+   "answer": 2,
+   "feedback": "النقرة الثانية على العنصر نفسه تلغي الفلترة المتقاطعة وتعيد الصفحة كاملة.",
+   "kind": "choice",
+   "model": "نقر العمود ثانية.",
+   "options": [
+    "حذف الرسم",
+    "إغلاق التقرير وفتحه",
+    "نقر العمود نفسه ثانية لإلغاء التركيز"
+   ],
+   "prompt": "نقرت عمود «جدة» فتغيرت المؤشرات وخط الأشهر. كيف تعود إلى الكل؟"
+  },
+  "title": "التفاعل بين الرسوم Cross-filter",
+  "unit": "التقرير",
+  "visual": {
+   "caption": "لوحة تفاعلية مرسومة: النقر على مدينة يركّز بقية الرسوم عليها.",
+   "chart1": {
+    "kind": "line",
+    "labels": [
+     "يناير",
+     "فبراير",
+     "مارس"
+    ],
+    "values": [
+     105,
+     78,
+     52
+    ]
+   },
+   "chart1Title": "اتجاه مكة عبر الأشهر",
+   "chart2": {
+    "kind": "bar",
+    "labels": [
+     "مكة",
+     "جدة",
+     "الرياض"
+    ],
+    "values": [
+     235,
+     169,
+     143
+    ]
+   },
+   "chart2Title": "المبيعات حسب المدينة",
+   "dashSub": "انقر عمود مدينة لتركيز الصفحة كلها عليها",
+   "dashTitle": "مبيعات المقهى — التركيز على مكة",
+   "kpis": [
+    [
+     "مبيعات مكة",
+     "235 ر.س",
+     "43٪ من الكل"
+    ],
+    [
+     "طلبات مكة",
+     "5",
+     ""
+    ],
+    [
+     "متوسط الطلب",
+     "47 ر.س",
+     ""
+    ]
+   ],
+   "slicers": [
+    "كل المدن",
+    "مكة ✓",
+    "جدة",
+    "الرياض"
+   ],
+   "type": "dashboard",
+   "verdict": "اختيار مكة أعاد تشكيل المؤشرات والاتجاه حولها وحدها، وبقي رسم المدن شاهدًا على موقعها من الكل."
+  },
+  "why": "التفاعل بين الرسوم يحوّل الصفحة إلى حوار: سؤال يولّد سؤالًا، والقارئ يقود الاستكشاف بنقراته."
+ },
+ {
+  "concept": [
+   "حين ينضج تقريرك في Desktop تضغط «نشر» Publish فيرفع إلى Power BI Service في مساحة عمل تختارها. من هناك تشارك رابطًا مع فريقك، وتحدد من يرى ومن يحرّر، وقد تقيد كل مدير ببيانات منطقته فقط بصلاحيات على مستوى الصفوف. ويقرأ الجميع النسخة نفسها المحدثة، فتنتهي فوضى النسخ المتضاربة في البريد.",
+   "وفي Service تجدول التحديث: كل صباح في السابعة مثلًا، فيتصل بالمصادر ويعيد خطوات التنظيف والمقاييس على بيانات جديدة دون أن تفتح شيئًا. إن فشل تحديث وصلك تنبيه. هكذا يتحول تقريرك من ملف صنعته مرة إلى خدمة تعمل وحدها."
+  ],
+  "en": {
+   "concept": [
+    "Publish uploads your Desktop report to a Service workspace. Share a link, set who views or edits, and optionally restrict each manager to their region with row-level security. Everyone reads the same updated version, ending emailed-copy chaos.",
+    "In Service you schedule refresh, say daily at 7am: it reconnects to sources and reruns cleaning and measures on new data. Failures notify you. Your report becomes a self-running service."
+   ],
+   "goal": "Publish to Service, share with permissions, and schedule refresh",
+   "how": [
+    "Publish and choose the workspace",
+    "Share link and set permissions",
+    "Schedule daily refresh in dataset settings",
+    "Test as a reader account, not yours"
+   ],
+   "limits": "Sensitive data never goes on a public link; permissions are part of building.",
+   "quizOptions": [
+    "Reconnects to sources and reruns cleaning and calculation",
+    "Deletes old source data",
+    "Emails all readers",
+    "Design changes"
+   ],
+   "quizQ": "What happens in scheduled refresh?",
+   "quizWhy": "Scheduling reruns the whole data pipeline without you.",
+   "task": "Jeddah's branch manager must see only Jeddah data. Which tool?",
+   "visualCaption": "From a file on your machine to an updated reporting service.",
+   "why": "A report's value is reaching decision-makers updated and on time."
+  },
+  "enTitle": "Publishing, sharing, and scheduled refresh",
+  "goal": "أن تنشر تقريرك إلى Service وتشاركه بصلاحيات وتجدول تحديثه",
+  "how": [
+   "اضغط Publish واختر مساحة العمل",
+   "شارك الرابط وحدّد صلاحيات المشاهدة والتحرير",
+   "افتح إعدادات مجموعة البيانات وجدول التحديث اليومي",
+   "اختبر التقرير بحساب قارئ لا بحسابك أنت"
+  ],
+  "id": "pbi-11",
+  "limits": "بيانات حساسة لا تُنشر برابط عام؛ الصلاحيات وقيود الصفوف جزء من بناء التقرير لا خطوة لاحقة اختيارية.",
+  "mins": 7,
+  "quiz": {
+   "answer": 0,
+   "options": [
+    "يتصل بالمصادر ويعيد التنظيف والحساب على بيانات جديدة",
+    "تُحذف البيانات القديمة من المصدر",
+    "يُرسل بريد لكل القراء",
+    "يتغير تصميم التقرير"
+   ],
+   "q": "ما الذي يحدث في التحديث المجدول؟",
+   "why": "الجدولة تعيد تشغيل خط البيانات كاملًا دون تدخلك."
+  },
+  "task": {
+   "answer": 0,
+   "feedback": "قيود الصفوف تجعل التقرير الواحد يعرض لكل قارئ ما يخصه فقط.",
+   "kind": "choice",
+   "model": "صلاحيات على مستوى الصفوف.",
+   "options": [
+    "صلاحيات على مستوى الصفوف تقيد كل مستخدم ببياناته",
+    "حذف بقية المدن من النموذج",
+    "إرسال لقطة شاشة لجدته فقط"
+   ],
+   "prompt": "مدير فرع جدة يجب ألا يرى إلا بيانات جدة في التقرير المنشور. ما الأداة؟"
+  },
+  "title": "النشر والمشاركة والتحديث المجدول",
+  "unit": "التقرير",
+  "visual": {
+   "caption": "من ملف على جهازك إلى خدمة تقارير محدّثة لفريقك.",
+   "steps": [
+    {
+     "d": "تقرير مكتمل على جهازك",
+     "t": "بناء في Desktop"
+    },
+    {
+     "d": "رفع إلى مساحة عمل سحابية",
+     "t": "نشر إلى Service"
+    },
+    {
+     "d": "من يرى ماذا بالضبط",
+     "t": "مشاركة وصلاحيات"
+    },
+    {
+     "d": "بيانات جديدة كل صباح تلقائيًا",
+     "t": "تحديث مجدول"
+    }
+   ],
+   "type": "flow",
+   "verdict": "بعد النشر والجدولة يعمل التقرير وحده؛ دورك ينتقل من التحديث اليدوي إلى تحسين الأسئلة."
+  },
+  "why": "قيمة التقرير في وصوله محدّثًا إلى صاحب القرار في وقته، لا في بقائه كاملًا على جهاز صانعه."
+ },
+ {
+  "concept": [
+   "في Power BI كلمة Dashboard لها معنى محدد: صفحة واحدة في Service تجمع أهم مرئيات مثبتة من تقارير مختلفة، مؤشر مبيعات من تقرير واتجاه من آخر وتنبيه من ثالث، لتكون شاشة متابعة سريعة للمدير. أما التقرير Report فصفحات متعددة للاستكشاف العميق بمقسمات وتفاعل. اللوحة للمراقبة في نظرة، والتقرير للتحقيق عند الحاجة، والنقر على مرئية في اللوحة يفتح تقريرها الأصلي.",
+   "وخارج مصطلح Power BI، «لوحة المعلومات» عمومًا هي ما بنيته طوال المسار: صفحة واحدة تجيب عن سؤال العمل الكبير بمؤشرات ورسوم مرتبطة ومقسمات. مخرجك من هذا المسار لوحة كهذه منشورة ومحدثة؛ وفي المسار الأخير تتعلم كيف تجعلها صادقة وواضحة وقابلة للقراءة من الجميع."
+  ],
+  "en": {
+   "concept": [
+    "In Power BI, Dashboard has a specific meaning: one Service page pinning key visuals from different reports as a manager's quick monitoring screen. A Report is multiple pages for deep exploration with slicers and interaction. Clicking a dashboard visual opens its source report.",
+    "Beyond the term, a dashboard is what you built all track: one page answering the big business question with linked KPIs, charts, and slicers, published and refreshed. The final track teaches making it honest and readable for everyone."
+   ],
+   "goal": "Distinguish report from dashboard and build a one-page decision board",
+   "how": [
+    "Pin key visuals from reports to a new dashboard",
+    "Order KPIs top, trend, then detail",
+    "Set an alert on a KPI threshold",
+    "Test whether it reads in ten seconds"
+   ],
+   "limits": "A board with everything monitors nothing; five to eight decisive visuals beat twenty crowded ones.",
+   "quizOptions": [
+    "Report is mobile only",
+    "No difference",
+    "Report is deep exploration pages; dashboard is one monitoring page of pinned visuals",
+    "Dashboard is older tech"
+   ],
+   "quizQ": "Report versus dashboard in Power BI?",
+   "quizWhy": "Glance monitoring versus deep investigation.",
+   "task": "Your manager wants one morning screen with five key indicators from different reports. Build what?",
+   "visualCaption": "A Power BI dashboard drawn: KPIs, trend, and comparison on one monitoring page.",
+   "why": "Managers do not explore ten pages each morning; one board monitors, deep reports investigate."
+  },
+  "enTitle": "The dashboard in Power BI",
+  "goal": "أن تفرّق بين التقرير ولوحة المعلومات، وتبني لوحة صفحة واحدة للقرار السريع",
+  "how": [
+   "ثبّت أهم مرئية من كل تقرير إلى لوحة جديدة في Service",
+   "رتّبها: مؤشرات أعلى ثم اتجاه ثم تفصيل",
+   "فعّل تنبيهًا على مؤشر ينحرف عن حد تختاره",
+   "اختبر: هل تُقرأ اللوحة كاملة في عشر ثوانٍ؟"
+  ],
+  "id": "pbi-12",
+  "limits": "لوحة تجمع كل شيء لا تراقب شيئًا؛ خمس إلى ثماني مرئيات حاسمة خير من عشرين مرئية مزدحمة.",
+  "mins": 8,
+  "quiz": {
+   "answer": 2,
+   "options": [
+    "التقرير للجوال فقط",
+    "لا فرق",
+    "التقرير صفحات استكشاف عميق، واللوحة صفحة مراقبة واحدة من مرئيات مثبتة",
+    "اللوحة أقدم تقنية"
+   ],
+   "q": "ما فرق التقرير عن لوحة المعلومات في Power BI؟",
+   "why": "مراقبة في نظرة مقابل تحقيق معمق."
+  },
+  "task": {
+   "answer": 0,
+   "feedback": "اللوحة للمراقبة السريعة من مصادر متعددة، والتقارير خلفها للتحقيق.",
+   "kind": "choice",
+   "model": "لوحة Dashboard مثبتة المرئيات.",
+   "options": [
+    "لوحة Dashboard في Service تثبّت أهم المرئيات في صفحة مراقبة واحدة",
+    "تقريرًا من عشرين صفحة",
+    "ملف Excel جديدًا كل يوم"
+   ],
+   "prompt": "مديرك يريد شاشة صباحية واحدة بأهم خمسة مؤشرات من تقارير مختلفة. ما الذي تبنيه؟"
+  },
+  "title": "لوحة المعلومات Dashboard في Power BI",
+  "unit": "التقرير",
+  "visual": {
+   "caption": "لوحة معلومات Power BI مرسومة: مؤشرات واتجاه ومقارنة في صفحة مراقبة واحدة.",
+   "chart1": {
+    "kind": "line",
+    "labels": [
+     "يناير",
+     "فبراير",
+     "مارس"
+    ],
+    "values": [
+     175,
+     181,
+     191
+    ]
+   },
+   "chart1Title": "الاتجاه الشهري",
+   "chart2": {
+    "kind": "bar",
+    "labels": [
+     "مكة",
+     "جدة",
+     "الرياض"
+    ],
+    "values": [
+     235,
+     169,
+     143
+    ]
+   },
+   "chart2Title": "حسب المدينة",
+   "dashSub": "تُحدَّث يوميًا 7 صباحًا · انقر أي رسم لفتح تقريره",
+   "dashTitle": "لوحة متابعة المبيعات — Power BI",
+   "kpis": [
+    [
+     "المبيعات",
+     "547 ر.س",
+     "+9٪ عن يناير"
+    ],
+    [
+     "عدد الطلبات",
+     "12",
+     ""
+    ],
+    [
+     "متوسط الطلب",
+     "46 ر.س",
+     ""
+    ],
+    [
+     "أعلى مدينة",
+     "مكة",
+     "43٪ من الكل"
+    ]
+   ],
+   "slicers": [
+    "كل المدن",
+    "مكة",
+    "جدة",
+    "الرياض"
+   ],
+   "type": "dashboard",
+   "verdict": "نظرة واحدة: كم بعنا، وكيف يتغير، وأين الأقوى. إن انحرف مؤشر نقرت رسمه ففتح التقرير العميق."
+  },
+  "why": "المدير لا يستكشف عشر صفحات كل صباح؛ لوحة واحدة تراقب، وتقرير عميق يحقق حين ينحرف مؤشر."
+ }
+]

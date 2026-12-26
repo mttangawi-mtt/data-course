@@ -1,0 +1,1257 @@
+[
+ {
+  "concept": [
+   "Excel برنامج جداول من مايكروسوفت: شبكة ضخمة من الخلايا مرتبة في أعمدة بحروف (A, B, C) وصفوف بأرقام (1, 2, 3). كل خلية لها عنوان من حرف عمودها ورقم صفها، فالخلية في العمود D والصف 2 عنوانها D2. تكتب في الخلية رقمًا أو نصًا أو تاريخًا أو صيغة تحسب، ويعرض شريط الصيغة أعلى الشاشة محتوى الخلية المحددة كما هو.",
+   "في الأعلى شريط الأدوات Ribbon مقسم إلى تبويبات: «الصفحة الرئيسية» للتنسيق، و«إدراج» للجداول والرسوم، و«بيانات» للفرز والفلتر. وفي الأسفل تبويبات أوراق العمل؛ فالملف الواحد قد يحمل ورقة للطلبات وأخرى للمنتجات. هذا كل ما تحتاجه للبداية: شبكة، وعنوان لكل خلية، وشريط أدوات."
+  ],
+  "en": {
+   "concept": [
+    "Excel is Microsoft's spreadsheet: a huge grid of cells in lettered columns and numbered rows. Each cell has an address like D2. You type numbers, text, dates, or formulas, and the formula bar shows the selected cell's true content.",
+    "The ribbon holds tabs: Home for formatting, Insert for tables and charts, Data for sort and filter. Sheet tabs at the bottom hold multiple worksheets in one file."
+   ],
+   "goal": "Open Excel and know its screen: ribbon, worksheet, cell and its address",
+   "how": [
+    "Open Excel and choose a blank workbook",
+    "Click a cell and note its address in the name box",
+    "Type a number and text in cells and press Enter",
+    "Browse ribbon tabs to learn where tools live"
+   ],
+   "limits": "Excel is not a huge database; millions of rows slow it down.",
+   "quizOptions": [
+    "Formula bar",
+    "Nowhere",
+    "File title",
+    "Sheet tab"
+   ],
+   "quizQ": "Where do you see a selected cell's actual formula?",
+   "quizWhy": "The cell shows the result; the formula bar shows the formula.",
+   "task": "In the screen above, what is the address of the cell containing “dessert” (حلى)?",
+   "visualCaption": "A drawn Excel screen: ribbon, formula bar showing D2, grid with columns and rows.",
+   "why": "Excel is where most small and mid-size organizations keep data; it is the gateway to pivot tables and charts."
+  },
+  "enTitle": "What is Excel? Worksheet and cell",
+  "goal": "أن تفتح Excel وتعرف أجزاء شاشته: الشريط، وورقة العمل، والخلية وعنوانها",
+  "how": [
+   "افتح Excel واختر «مصنف فارغ»",
+   "انقر أي خلية ولاحظ عنوانها في مربع الاسم أعلى اليسار",
+   "اكتب رقمًا في خلية ونصًا في أخرى واضغط Enter",
+   "تنقّل بين تبويبات الشريط لتعرف موضع الأدوات"
+  ],
+  "id": "excel-1",
+  "limits": "Excel ليس قاعدة بيانات ضخمة؛ ملايين الصفوف تبطئه. هو ممتاز للتحليل اليومي والجداول المتوسطة، وهذا يكفي معظم الأعمال.",
+  "mins": 6,
+  "quiz": {
+   "answer": 0,
+   "options": [
+    "في شريط الصيغة أعلى الشاشة",
+    "لا يمكن رؤيته",
+    "في عنوان الملف",
+    "في تبويب الورقة أسفل الشاشة"
+   ],
+   "q": "أين ترى المحتوى الحقيقي للخلية المحددة إذا كانت صيغة حسابية؟",
+   "why": "الخلية تعرض النتيجة، وشريط الصيغة يعرض الصيغة نفسها."
+  },
+  "task": {
+   "answer": 0,
+   "feedback": "«حلى» في عمود المنتج وهو B، وفي صف الطلب الثاني وهو الصف 3 لأن الصف الأول للعناوين.",
+   "kind": "choice",
+   "model": "B3.",
+   "options": [
+    "B3: العمود B والصف 3",
+    "A4",
+    "C2"
+   ],
+   "prompt": "في الشاشة أعلاه، ما عنوان الخلية التي فيها «حلى»؟"
+  },
+  "title": "ما Excel؟ ورقة العمل والخلية",
+  "unit": "البداية",
+  "visual": {
+   "caption": "شاشة Excel مرسومة: شريط أدوات، وشريط صيغة يعرض محتوى الخلية D2، وشبكة بأعمدة وصفوف.",
+   "cellRef": "D2",
+   "formula": "45",
+   "head": [
+    "المدينة",
+    "المنتج",
+    "الشهر",
+    "المبلغ (ر.س)"
+   ],
+   "highlight": [
+    [
+     0,
+     3
+    ]
+   ],
+   "ribbonActive": 1,
+   "rows": [
+    [
+     "مكة",
+     "قهوة",
+     "يناير",
+     45
+    ],
+    [
+     "جدة",
+     "حلى",
+     "فبراير",
+     55
+    ],
+    [
+     "الرياض",
+     "شاي",
+     "يناير",
+     30
+    ]
+   ],
+   "type": "sheet",
+   "verdict": "الخلية المظللة عنوانها D2 وقيمتها 45 كما يعرضها شريط الصيغة. كل عملك في Excel يبدأ من خلية لها عنوان."
+  },
+  "why": "Excel هو المكان الذي تعيش فيه بيانات أغلب الجهات الصغيرة والمتوسطة؛ إتقان أساسياته بوابة الجداول المحورية والرسوم، ومدخل طبيعي إلى Power BI لاحقًا."
+ },
+ {
+  "concept": [
+   "ابدأ من الخلية A1: اكتب عناوين الأعمدة في الصف الأول، ثم سجلًا في كل صف تحتها، بلا صفوف فارغة في المنتصف وبلا دمج خلايا. كل خلية قيمة واحدة: المدينة وحدها، والمبلغ وحده رقمًا لا نصًا فيه «ريال». الوحدة تُذكر في عنوان العمود «المبلغ (ر.س)» لا داخل كل خلية، لأن الرقم النقي وحده يقبل الجمع والرسم.",
+   "ثم حدّد الجدول كله واختر «إدراج ← جدول» فيتحول إلى جدول رسمي بتنسيق ملوّن وأسهم فلتر في العناوين، ويتمدّد تلقائيًا حين تضيف صفوفًا جديدة. هذه الخطوة الصغيرة تجعل الفرز والفلتر والجدول المحوري تعمل بلا أخطاء، لأن Excel صار يعرف حدود بياناتك بالضبط."
+  ],
+  "en": {
+   "concept": [
+    "Start at A1: headers in row one, one record per row, no blank rows or merged cells. One value per cell, amounts as pure numbers with the unit in the header, because only pure numbers can be summed and charted.",
+    "Then select the range and Insert → Table. It gains banded formatting, filter arrows, and auto-expansion, so sort, filter, and pivot tables work without errors."
+   ],
+   "goal": "Enter data as a sound table: clear headers, one value per cell, formatted as an official table",
+   "how": [
+    "Headers in row one from A1",
+    "One record per row, one value per cell",
+    "Amounts as pure numbers, unit in header",
+    "Select and Insert → Table with headers"
+   ],
+   "limits": "Do not encode meaning in manual cell colors; colors cannot be filtered. Add a status column instead.",
+   "quizOptions": [
+    "Prevent edits",
+    "Excel knows the data bounds, adds filters, expands with new rows",
+    "Smaller file",
+    "Decoration"
+   ],
+   "quizQ": "Why convert the range to an official Excel Table?",
+   "quizWhy": "Later tools then work on a known, expanding range.",
+   "task": "Which amount entry is correct in a clean table?",
+   "visualCaption": "A clean orders table formatted as an official table with filter arrows.",
+   "why": "Most Excel problems start with an unclean table. A clean table saves hours of repair."
+  },
+  "enTitle": "Building a clean table in Excel",
+  "goal": "أن تدخل بياناتك جدولًا سليمًا: عناوين واضحة، وقيمة واحدة في كل خلية، وتنسيق كجدول رسمي",
+  "how": [
+   "اكتب العناوين في الصف الأول من A1 دون فراغات",
+   "أدخل سجلًا في كل صف، وقيمة واحدة في كل خلية",
+   "اكتب المبالغ أرقامًا نقية والوحدة في العنوان",
+   "حدّد الجدول ثم «إدراج ← جدول» وفعّل «يحتوي على عناوين»"
+  ],
+  "id": "excel-2",
+  "limits": "لا تلوّن الخلايا يدويًا لتمييز المعنى ثم تعتمد على اللون في التحليل؛ اللون لا يُفلتر. أضف عمودًا يصف الحالة نصًا.",
+  "mins": 7,
+  "quiz": {
+   "answer": 1,
+   "options": [
+    "لمنع التعديل",
+    "ليعرف Excel حدود البيانات ويضيف فلترًا ويتمدد مع الصفوف الجديدة",
+    "ليصغر حجم الملف",
+    "للزينة فقط"
+   ],
+   "q": "لماذا نحوّل النطاق إلى «جدول» رسمي في Excel؟",
+   "why": "الجدول الرسمي يجعل كل الأدوات اللاحقة تعمل على نطاق معروف ومتمدد."
+  },
+  "task": {
+   "answer": 2,
+   "feedback": "الرقم النقي وحده يُجمع ويُرسم؛ النص داخل الخلية يحوّل الرقم إلى كلمة لا تحسب.",
+   "kind": "choice",
+   "model": "45 رقمًا والوحدة في العنوان.",
+   "options": [
+    "«خمسة وأربعون» بالحروف",
+    "«45 ريال» نصًا داخل الخلية",
+    "45 رقمًا، والوحدة في عنوان العمود «المبلغ (ر.س)»"
+   ],
+   "prompt": "أي إدخال للمبلغ صحيح في جدول نظيف؟"
+  },
+  "title": "بناء جدول نظيف في Excel",
+  "unit": "البداية",
+  "visual": {
+   "caption": "جدول طلبات نظيف منسّق كجدول رسمي: عناوين واضحة وأسهم فلتر وأرقام نقية.",
+   "cellRef": "A1",
+   "filterOn": true,
+   "formula": "المدينة",
+   "head": [
+    "المدينة",
+    "المنتج",
+    "الشهر",
+    "المبلغ (ر.س)"
+   ],
+   "rows": [
+    [
+     "مكة",
+     "قهوة",
+     "يناير",
+     45
+    ],
+    [
+     "مكة",
+     "حلى",
+     "يناير",
+     60
+    ],
+    [
+     "جدة",
+     "قهوة",
+     "يناير",
+     40
+    ],
+    [
+     "الرياض",
+     "شاي",
+     "يناير",
+     30
+    ],
+    [
+     "مكة",
+     "قهوة",
+     "فبراير",
+     50
+    ]
+   ],
+   "type": "sheet",
+   "verdict": "لاحظ: لا فراغات، لا دمج، والمبلغ رقم نقي. هذا الجدول جاهز للفلتر والفرز والجدول المحوري فورًا."
+  },
+  "why": "تسعون بالمئة من مشاكل Excel تبدأ من جدول غير نظيف: أرقام مخزنة كنص، أو عناوين مدمجة، أو فراغات. جدول نظيف من أول مرة يوفر ساعات إصلاح."
+ },
+ {
+  "concept": [
+   "الفرز يعيد ترتيب الصفوف كاملة بحسب عمود تختاره: المبلغ من الأكبر إلى الأصغر لترى أغلى الطلبات، أو المدينة أبجديًا لتجمع طلبات كل مدينة متجاورة، أو التاريخ من الأقدم لترى التسلسل. الصف يتحرك كوحدة واحدة، فلا تنفصل مدينة الطلب عن مبلغه أبدًا إن فرزت بالطريقة الصحيحة.",
+   "الطريقة الآمنة: انقر أي خلية داخل الجدول، ثم «بيانات ← فرز» واختر العمود والاتجاه. والخطأ القاتل أن تحدّد عمودًا واحدًا وتفرزه وحده، فيختلط مبلغ كل طلب بمدينة طلب آخر. إن ظهر تحذير «توسيع التحديد» فاقبله دائمًا."
+  ],
+  "en": {
+   "concept": [
+    "Sorting reorders whole rows by a chosen column: amount largest first, city alphabetically, date oldest first. The row moves as one unit, so an order's city never separates from its amount when done correctly.",
+    "The safe way: click inside the table, Data → Sort, choose column and direction. The fatal error is sorting one selected column alone, mixing amounts across cities. Always accept expand the selection."
+   ],
+   "goal": "Sort your table ascending and descending without breaking row integrity",
+   "how": [
+    "Click inside the table, not one column alone",
+    "Data → Sort, choose the amount column",
+    "Largest to smallest; priciest orders on top",
+    "Try a second level: city, then amount"
+   ],
+   "limits": "Sorting changes original order; copy the data or add a numbering column first if order matters.",
+   "quizOptions": [
+    "Never sort",
+    "Delete the city column",
+    "Sort twice",
+    "Sort the whole table so rows move as units"
+   ],
+   "quizQ": "You sorted the amount column alone and amounts mixed across cities. Lesson?",
+   "quizWhy": "Sorting one column separates values from their records.",
+   "task": "You want newest orders first. How do you sort the date column?",
+   "visualCaption": "Orders sorted by amount descending; whole rows move together.",
+   "why": "Sorting is the first analysis: priciest order, newest customer, slowest product."
+  },
+  "enTitle": "Sorting: ordering rows by value",
+  "goal": "أن تفرز جدولك تصاعديًا وتنازليًا دون أن تفسد ترابط الصفوف",
+  "how": [
+   "انقر خلية داخل الجدول دون تحديد عمود وحده",
+   "اختر «بيانات ← فرز» وحدّد عمود المبلغ",
+   "اختر «من الأكبر إلى الأصغر» ولاحظ أغلى الطلبات أعلى",
+   "جرّب فرزًا ثانيًا بالمدينة ثم المبلغ داخلها"
+  ],
+  "id": "excel-3",
+  "limits": "الفرز يغيّر ترتيب بياناتك الأصلي؛ إن كان الترتيب الأصلي مهمًا فاعمل على نسخة أو أضف عمود ترقيم قبل الفرز.",
+  "mins": 6,
+  "quiz": {
+   "answer": 3,
+   "options": [
+    "الفرز خطير فلا تستخدمه",
+    "احذف عمود المدينة",
+    "افرز مرتين",
+    "افرز الجدول كله من «بيانات ← فرز» ليتحرك الصف كوحدة واحدة"
+   ],
+   "q": "حدّدت عمود المبلغ وحده وفرزته، فاختلطت المبالغ بالمدن. ما الدرس؟",
+   "why": "فرز عمود وحده يفصل القيم عن سجلاتها؛ الفرز الصحيح للصفوف كاملة."
+  },
+  "task": {
+   "answer": 0,
+   "feedback": "التنازلي في التواريخ يضع الأحدث أعلى؛ والتصاعدي يروي القصة من البداية.",
+   "kind": "choice",
+   "model": "تنازليًا: الأحدث أولًا.",
+   "options": [
+    "من الأحدث إلى الأقدم (تنازلي)",
+    "أبجديًا",
+    "من الأقدم إلى الأحدث"
+   ],
+   "prompt": "تريد رؤية أحدث الطلبات أولًا. كيف تفرز عمود التاريخ؟"
+  },
+  "title": "الفرز: ترتيب الصفوف بقيمة",
+  "unit": "البداية",
+  "visual": {
+   "caption": "طلبات مفرزة بالمبلغ من الأكبر إلى الأصغر: الصف كامل يتحرك معًا.",
+   "cellRef": "D2",
+   "formula": "65",
+   "head": [
+    "المدينة",
+    "المنتج",
+    "الشهر",
+    "المبلغ (ر.س)"
+   ],
+   "highlight": [
+    [
+     0,
+     3
+    ]
+   ],
+   "ribbon": [
+    "ملف",
+    "الصفحة الرئيسية",
+    "إدراج",
+    "بيانات",
+    "مراجعة"
+   ],
+   "ribbonActive": 3,
+   "rows": [
+    [
+     "الرياض",
+     "حلى",
+     "مارس",
+     65
+    ],
+    [
+     "مكة",
+     "حلى",
+     "يناير",
+     60
+    ],
+    [
+     "جدة",
+     "حلى",
+     "فبراير",
+     55
+    ],
+    [
+     "مكة",
+     "قهوة",
+     "مارس",
+     52
+    ],
+    [
+     "مكة",
+     "قهوة",
+     "فبراير",
+     50
+    ]
+   ],
+   "type": "sheet",
+   "verdict": "أغلى طلب في الأعلى وصفّه كامل معه: الرياض، حلى، مارس. الفرز رتّب الأسئلة لا البيانات فقط."
+  },
+  "why": "الفرز أول تحليل: أغلى طلب، وأحدث عميل، وأقل منتج مبيعًا؛ كلها أسئلة يجيب عنها ترتيب الصفوف في ثانية."
+ },
+ {
+  "concept": [
+   "الفلتر يخفي الصفوف التي لا تطابق شرطك ويُبقي الباقي ظاهرًا، دون حذف شيء من البيانات. تضغط سهم عمود المدينة وتختار «مكة» فتختفي طلبات جدة والرياض مؤقتًا، ويبقى مجموع ما تراه هو مجموع مكة وحدها. ويمكنك تكديس الشروط: مدينة مكة ومنتج قهوة وشهر مارس، فيضيق العرض حتى يجيب عن سؤالك بالضبط.",
+   "الفلتر أداة استكشاف يومية: طلبات عميل واحد، أو مبيعات شهر، أو منتجات فوق سعر معين بشرط رقمي «أكبر من». ومتى انتهيت أزل الفلتر فتعود كل الصفوف كما كانت. جرّب بنفسك في المختبر أسفل الدرس قبل أن تطبق في Excel."
+  ],
+  "en": {
+   "concept": [
+    "A filter hides rows that do not match your condition and keeps the rest visible, deleting nothing. Choose Makkah in the city column and other cities disappear temporarily. Conditions stack: Makkah, coffee, March narrows the view to your exact question.",
+    "Filtering is a daily exploration tool: one customer's orders, one month's sales, products above a price. Clear the filter and every row returns. Try the lab below first."
+   ],
+   "goal": "Filter your table by one or more conditions without deleting data",
+   "how": [
+    "Enable Data → Filter or table arrows",
+    "Click the city arrow and pick one city",
+    "Add a second condition from product",
+    "Note visible rows, then clear the filter"
+   ],
+   "limits": "Plain SUM includes hidden rows; use the status bar or SUBTOTAL for visible-only totals.",
+   "quizOptions": [
+    "The table filtered to Jeddah, all data present",
+    "Only Jeddah, rest deleted",
+    "They cannot open it",
+    "An empty file"
+   ],
+   "quizQ": "You filtered to Jeddah and sent the file to a colleague. What do they see?",
+   "quizWhy": "Filtering hides temporarily; it never deletes.",
+   "task": "In the lab above choose Makkah. How many orders appear and what is their total?",
+   "visualCaption": "Filter lab: 12 orders from three cities. Pick a city and watch rows and total.",
+   "why": "Instead of copying parts of the table, filters answer show-me-only questions in place."
+  },
+  "enTitle": "Filter: showing only what matters",
+  "goal": "أن تفلتر جدولك بشرط واحد أو أكثر، وتقرأ النتيجة دون حذف أي بيانات",
+  "how": [
+   "حدّد الجدول وفعّل «بيانات ← تصفية» أو أسهم الجدول الرسمي",
+   "اضغط سهم عمود المدينة واختر مدينة واحدة",
+   "أضف شرطًا ثانيًا من عمود المنتج",
+   "لاحظ عدد الصفوف الظاهرة ثم أزل الفلتر لاستعادة الكل"
+  ],
+  "id": "excel-4",
+  "limits": "انتبه: المجموع العادي SUM يجمع الصفوف المخفية أيضًا؛ لرؤية مجموع الظاهر فقط استخدم شريط الحالة أو دالة SUBTOTAL.",
+  "mins": 7,
+  "quiz": {
+   "answer": 0,
+   "options": [
+    "الجدول مفلترًا على جدة، والبيانات كلها موجودة ويستطيع إزالة الفلتر",
+    "بيانات جدة فقط وقد حُذف الباقي",
+    "لا يستطيع فتحه",
+    "ملفًا فارغًا"
+   ],
+   "q": "فلترت الجدول على «جدة» ثم أرسلت الملف لزميلك. ماذا يرى؟",
+   "why": "الفلتر إخفاء مؤقت لا حذف؛ البيانات كاملة في الملف."
+  },
+  "task": {
+   "answer": 0,
+   "feedback": "طلبات مكة خمسة: 45+60+50+28+52 = 235 ريالًا. هذا هو عمل الفلتر: سؤال محدد وإجابة فورية.",
+   "kind": "choice",
+   "model": "5 طلبات بمجموع 235 ريالًا.",
+   "options": [
+    "5 طلبات مجموعها 235 ريالًا",
+    "3 طلبات مجموعها 137 ريالًا",
+    "12 طلبًا مجموعها 547 ريالًا"
+   ],
+   "prompt": "في المختبر أعلاه اختر «مكة». كم طلبًا ظهر، وما مجموع مبالغها؟"
+  },
+  "title": "الفلتر Filter: إظهار ما يهمك فقط",
+  "unit": "البداية",
+  "visual": {
+   "caption": "مختبر فلتر: 12 طلبًا من ثلاث مدن. اختر مدينة وراقب الصفوف والمجموع.",
+   "kind": "filter",
+   "type": "lab",
+   "verdict": "الفلتر لم يحذف شيئًا؛ أخفى ما لا يطابق شرطك. عد إلى «الكل» تجد بياناتك كاملة كما كانت."
+  },
+  "why": "بدل نسخ أجزاء من الجدول ولصقها، الفلتر يجيب عن أسئلة «أرني فقط…» في مكانها، وبياناتك الأصلية سليمة دائمًا."
+ },
+ {
+  "concept": [
+   "الصيغة تعليمة حسابية تبدأ بعلامة =. تكتب في خلية فارغة =SUM(D2:D13) فيجمع Excel مبالغ الطلبات الاثني عشر، و=AVERAGE(D2:D13) يعطي المتوسط، و=COUNT(D2:D13) يعدّ الخلايا الرقمية. النطاق D2:D13 يعني «من D2 إلى D13». والأهم أن النتيجة حية: غيّر أي مبلغ يتحدث المجموع فورًا، فالصيغة علاقة لا رقم جامد.",
+   "وهناك صيغ بشرط تجيب عن أسئلة أدق: =SUMIF(A2:A13,\"مكة\",D2:D13) يجمع مبالغ مكة وحدها، و=COUNTIF(B2:B13,\"قهوة\") يعدّ طلبات القهوة. هذه بداية التحليل الحقيقي: سؤال محدد يتحول إلى صيغة، وجوابه يتجدد مع كل صف تضيفه."
+  ],
+  "en": {
+   "concept": [
+    "A formula starts with =. =SUM(D2:D13) totals twelve orders, =AVERAGE gives the mean, =COUNT counts numeric cells. The result is alive: change any amount and the total updates, because a formula is a relationship, not a frozen number.",
+    "Conditional formulas answer sharper questions: SUMIF totals Makkah only, COUNTIF counts coffee orders. A specific question becomes a formula whose answer renews with every new row."
+   ],
+   "goal": "Write formulas that sum, average, and count, updating with the data",
+   "how": [
+    "Click an empty cell below the amount column",
+    "Type =SUM( and select the range, close the bracket",
+    "Press Enter, then change an amount and watch it update",
+    "Try SUMIF for one city and COUNTIF for one product"
+   ],
+   "limits": "Formulas include filter-hidden rows, and rows added outside the range are excluded.",
+   "quizOptions": [
+    "Excel guesses",
+    "Coincidence",
+    "The total is a formula linked to cells",
+    "The file saved"
+   ],
+   "quizQ": "You changed an amount from 45 to 50 and the total updated alone. Why?",
+   "quizWhy": "A formula is a live relationship with the data.",
+   "task": "You want the count of coffee orders only from product column B2:B13. Which formula?",
+   "visualCaption": "A SUM formula in the formula bar totaling the amount column.",
+   "why": "Manual calculation errs and lags; formulas are exact and self-updating."
+  },
+  "enTitle": "Simple formulas: SUM, AVERAGE, COUNT",
+  "goal": "أن تكتب صيغة تجمع وتوسّط وتعدّ، وتفهم أن النتيجة تتحدث مع البيانات",
+  "how": [
+   "انقر خلية فارغة أسفل عمود المبلغ",
+   "اكتب =SUM( ثم حدّد نطاق المبالغ بالماوس وأغلق القوس",
+   "اضغط Enter ولاحظ النتيجة، ثم غيّر مبلغًا وراقب التحديث",
+   "جرّب SUMIF لمدينة واحدة وCOUNTIF لمنتج واحد"
+  ],
+  "id": "excel-5",
+  "limits": "الصيغة تجمع ما في النطاق كله بما فيه الصفوف المخفية بالفلتر؛ وإن أضفت صفوفًا خارج النطاق فلن تدخل الحساب حتى توسّعه أو تستخدم جدولًا رسميًا.",
+  "mins": 7,
+  "quiz": {
+   "answer": 2,
+   "options": [
+    "Excel يخمّن",
+    "صدفة",
+    "لأن المجموع صيغة مرتبطة بالخلايا، لا رقم مكتوب يدويًا",
+    "لأن الملف حُفظ"
+   ],
+   "q": "غيّرت مبلغ طلب من 45 إلى 50 فتغير المجموع وحده. لماذا؟",
+   "why": "الصيغة علاقة حية بالبيانات؛ تتحدث مع كل تغيير."
+  },
+  "task": {
+   "answer": 2,
+   "feedback": "COUNTIF تعدّ الخلايا المطابقة لشرط؛ SUM وAVERAGE للأرقام لا للنصوص.",
+   "kind": "choice",
+   "model": "=COUNTIF(B2:B13,\"قهوة\")",
+   "options": [
+    "=SUM(B2:B13)",
+    "=AVERAGE(B2:B13)",
+    "=COUNTIF(B2:B13,\"قهوة\")"
+   ],
+   "prompt": "تريد عدد طلبات القهوة فقط من عمود المنتج B2:B13. أي صيغة؟"
+  },
+  "title": "صيغ بسيطة: SUM وAVERAGE وCOUNT",
+  "unit": "البداية",
+  "visual": {
+   "caption": "صيغة SUM في شريط الصيغة تجمع عمود المبلغ، والنتيجة في الخلية أسفل الجدول.",
+   "cellRef": "D6",
+   "formula": "=SUM(D2:D5)",
+   "head": [
+    "المدينة",
+    "المنتج",
+    "الشهر",
+    "المبلغ (ر.س)"
+   ],
+   "highlight": [
+    [
+     4,
+     3
+    ]
+   ],
+   "rows": [
+    [
+     "مكة",
+     "قهوة",
+     "يناير",
+     45
+    ],
+    [
+     "مكة",
+     "حلى",
+     "يناير",
+     60
+    ],
+    [
+     "جدة",
+     "قهوة",
+     "يناير",
+     40
+    ],
+    [
+     "الرياض",
+     "شاي",
+     "يناير",
+     30
+    ],
+    [
+     "المجموع",
+     "",
+     "",
+     175
+    ]
+   ],
+   "type": "sheet",
+   "verdict": "الخلية تعرض 175 وشريط الصيغة يعرض التعليمة. غيّر أي مبلغ فوقها وسيتغير المجموع وحده؛ هذه قوة الصيغة."
+  },
+  "why": "من يحسب يدويًا يخطئ ويتأخر؛ الصيغة تحسب بدقة وتتحدث وحدها، وهي الفرق بين جدول ميت وجدول يعمل لصالحك."
+ },
+ {
+  "concept": [
+   "الجدول المحوري PivotTable أداة تلخيص: تأخذ جدولك الطويل، مئات الصفوف أو آلافها، وتطويه في جدول صغير يجيب عن سؤال تجميعي. تريد مجموع المبيعات لكل مدينة؟ اسحب حقل «المدينة» إلى منطقة الصفوف وحقل «المبلغ» إلى منطقة القيم، فيحسب Excel مجموع كل مدينة فورًا. تريدها لكل منتج؟ بدّل الحقل فيتغير الملخص كله. لا صيغ تكتبها، ولا نسخ ولصق.",
+   "سمّي محوريًا لأنك تدير زاوية النظر حول البيانات نفسها: مرة حسب المدينة، ومرة حسب المنتج، ومرة حسب الشهر، والبيانات الأصلية لا تتغير. هو عمليًا إجابة فورية عن أسئلة «كم مجموع كذا لكل كذا؟» وهي أكثر أسئلة العمل تكرارًا."
+  ],
+  "en": {
+   "concept": [
+    "A PivotTable summarizes: it folds your long table into a small one answering an aggregate question. Drag City to Rows and Amount to Values and Excel totals each city instantly. Swap the field and the whole summary changes. No formulas, no copy-paste.",
+    "It is called pivot because you rotate the viewing angle around the same data: by city, by product, by month, while the source never changes."
+   ],
+   "goal": "Explain the pivot idea: folding thousands of rows into a small summary by dragging fields",
+   "how": [
+    "Click in your table, Insert → PivotTable",
+    "Drag City to Rows",
+    "Drag Amount to Values",
+    "Read the summary and grand total"
+   ],
+   "limits": "Pivots summarize, they do not clean; two spellings of a city appear as two cities.",
+   "quizOptions": [
+    "Sorts it alphabetically",
+    "Deletes extra rows",
+    "Turns it into a chart",
+    "Nothing; it builds a separate summary"
+   ],
+   "quizQ": "What does a PivotTable do to the source data?",
+   "quizWhy": "The summary is a view layer; the source stays intact.",
+   "task": "In the summary above, roughly what share of total sales 547 is Makkah?",
+   "visualCaption": "Pivot field pane and the summary from 12 orders.",
+   "why": "Instead of ten SUMIF formulas per city and product, a pivot summarizes all with two drags."
+  },
+  "enTitle": "PivotTable: what is it?",
+  "goal": "أن تشرح فكرة الجدول المحوري: تلخيص آلاف الصفوف في جدول صغير بسحب الحقول",
+  "how": [
+   "انقر داخل جدولك ثم «إدراج ← PivotTable»",
+   "اسحب «المدينة» إلى منطقة الصفوف Rows",
+   "اسحب «المبلغ» إلى منطقة القيم Values",
+   "اقرأ الملخص: مجموع كل مدينة وإجمالي عام"
+  ],
+  "id": "excel-6",
+  "limits": "الجدول المحوري يلخّص ولا يصحح؛ بيانات فيها «مكه» و«مكة» ستظهر مدينتين في الملخص. نظّف أولًا كما تعلمت.",
+  "mins": 7,
+  "quiz": {
+   "answer": 3,
+   "options": [
+    "يرتّبها أبجديًا",
+    "يحذف الصفوف الزائدة",
+    "يحوّلها إلى رسم",
+    "لا يغيّرها؛ يبني ملخصًا منفصلًا منها"
+   ],
+   "q": "ما الذي يفعله الجدول المحوري بالبيانات الأصلية؟",
+   "why": "الملخص طبقة عرض فوق البيانات؛ الأصل سليم كما هو."
+  },
+  "task": {
+   "answer": 2,
+   "feedback": "235 ÷ 547 ≈ 43٪. الجدول المحوري أعطاك الأرقام، والنسبة قراءتك أنت للمعنى.",
+   "kind": "choice",
+   "model": "نحو 43٪.",
+   "options": [
+    "نحو 90٪",
+    "نحو 10٪",
+    "نحو 43٪ (235 من 547)"
+   ],
+   "prompt": "في الملخص أعلاه، ما نصيب مكة من إجمالي المبيعات 547 تقريبًا؟"
+  },
+  "title": "الجدول المحوري PivotTable: ما هو؟",
+  "unit": "الجداول المحورية",
+  "visual": {
+   "caption": "لوحة حقول الجدول المحوري والملخص الناتج من 12 طلبًا.",
+   "fieldList": [
+    "المدينة",
+    "المنتج",
+    "الشهر",
+    "المبلغ"
+   ],
+   "fields": [
+    {
+     "area": "الصفوف Rows",
+     "name": "المدينة"
+    },
+    {
+     "area": "القيم Values",
+     "name": "مجموع المبلغ"
+    },
+    {
+     "area": "الأعمدة Columns",
+     "name": "—"
+    },
+    {
+     "area": "الفلتر Filters",
+     "name": "—"
+    }
+   ],
+   "head": [
+    "المدينة",
+    "مجموع المبلغ (ر.س)"
+   ],
+   "resultTitle": "مجموع المبيعات حسب المدينة",
+   "rows": [
+    [
+     "مكة",
+     235
+    ],
+    [
+     "جدة",
+     169
+    ],
+    [
+     "الرياض",
+     143
+    ],
+    [
+     "الإجمالي العام",
+     547
+    ]
+   ],
+   "type": "pivot",
+   "verdict": "12 صفًا انطوت في أربعة أسطر تجيب عن سؤال واحد: أين تبيع أكثر؟ مكة في الصدارة بـ235 ريالًا."
+  },
+  "why": "بدل كتابة عشر صيغ SUMIF لكل مدينة ومنتج وشهر، الجدول المحوري يلخّص الكل بسحبتين، ويعيد الحساب حين تتجدد البيانات."
+ },
+ {
+  "concept": [
+   "البناء أربع خطوات لا أكثر: انقر داخل جدولك النظيف، ثم «إدراج ← PivotTable» واختر ورقة جديدة، فتظهر لوحة الحقول يمين الشاشة ومناطقها الأربع: الفلتر والأعمدة والصفوف والقيم. اسحب «المدينة» إلى الصفوف و«المبلغ» إلى القيم، فيظهر الملخص فورًا. هذا هو الجدول المحوري كاملًا؛ كل ما بعده تنويعات على السحب نفسه.",
+   "جرّب الآن في المختبر: بدّل الصفوف بين المدينة والمنتج، والقيم بين المجموع والعدد والمتوسط، وراقب الجدول والأعمدة يتغيران معًا. هكذا ستعمل في Excel بالضبط، إلا أن السحب هناك بالماوس. ولاحظ أن كل سؤال جديد لا يحتاج جدولًا جديدًا من الصفر، بل إعادة ترتيب الحقول."
+  ],
+  "en": {
+   "concept": [
+    "Building is four steps: click in your clean table, Insert → PivotTable on a new sheet, then drag City to Rows and Amount to Values in the field pane. The summary appears instantly; everything after is variation on the same dragging.",
+    "Try the lab now: switch rows between city and product, values between sum, count, and average. That is exactly how Excel works, except dragging with the mouse there."
+   ],
+   "goal": "Build a pivot table from scratch and rotate it between city and product",
+   "how": [
+    "In the lab: rows City, values Sum",
+    "Switch rows to Product and notice the new question",
+    "Switch values to Count for order counts",
+    "In Excel repeat with mouse dragging"
+   ],
+   "limits": "Dragging a numeric field to Rows lists every value; numbers belong in Values, categories in Rows and Columns.",
+   "quizOptions": [
+    "Month in Filter only",
+    "City in Rows, Month in Columns, Amount in Values",
+    "All in Rows",
+    "Amount in Rows, City in Values"
+   ],
+   "quizQ": "You want sales totals per city per month. Where do fields go?",
+   "quizWhy": "Rows by city, columns by month, values amount: a two-dimension summary.",
+   "task": "In the lab set rows to Product and values to Count. How many coffee orders?",
+   "visualCaption": "Pivot lab: 12 orders. Change rows and values and watch summary and bars.",
+   "why": "Mastering the four areas lets you summarize any table in minutes."
+  },
+  "enTitle": "Building a pivot table yourself",
+  "goal": "أن تبني جدولًا محوريًا من الصفر وتغيّر زاويته بين المدينة والمنتج",
+  "how": [
+   "جرّب في المختبر: صفوف «المدينة» وقيم «المجموع»",
+   "بدّل الصفوف إلى «المنتج» ولاحظ تغير السؤال والإجابة",
+   "بدّل القيم إلى «العدد» لتعرف عدد الطلبات لا مبالغها",
+   "في Excel: كرر الخطوات نفسها بالسحب بالماوس"
+  ],
+  "id": "excel-7",
+  "limits": "إن سحبت حقلًا رقميًا إلى الصفوف ظهرت كل قيمة سطرًا مستقلًا؛ الحقول الرقمية مكانها القيم غالبًا، والفئوية مكانها الصفوف والأعمدة.",
+  "mins": 8,
+  "quiz": {
+   "answer": 1,
+   "options": [
+    "الشهر في الفلتر فقط",
+    "المدينة في الصفوف، والشهر في الأعمدة، والمبلغ في القيم",
+    "كلها في الصفوف",
+    "المبلغ في الصفوف والمدينة في القيم"
+   ],
+   "q": "تريد مجموع المبيعات لكل مدينة في كل شهر. أين تضع الحقول؟",
+   "why": "صفوف لمدينة، وأعمدة لشهر، وقيم للمبلغ: مصفوفة تلخيص ببعدين."
+  },
+  "task": {
+   "answer": 2,
+   "feedback": "القهوة ظهرت في 6 من 12 طلبًا؛ العدد يجيب عن «كم مرة» والمجموع عن «كم مبلغًا».",
+   "kind": "choice",
+   "model": "6 طلبات.",
+   "options": [
+    "12 طلبًا",
+    "3 طلبات",
+    "6 طلبات"
+   ],
+   "prompt": "في المختبر، اجعل الصفوف «المنتج» والقيم «العدد». كم طلب قهوة؟"
+  },
+  "title": "بناء جدول محوري بنفسك",
+  "unit": "الجداول المحورية",
+  "visual": {
+   "caption": "مختبر جدول محوري: 12 طلبًا. غيّر الصفوف والقيم وراقب الملخص والرسم.",
+   "kind": "pivot",
+   "type": "lab",
+   "verdict": "كل تغيير هنا سؤال جديد عن البيانات نفسها. الجدول المحوري آلة أسئلة تجميعية، لا تقرير ثابت."
+  },
+  "why": "من يتقن السحب بين المناطق الأربع يستطيع تلخيص أي جدول يصله في دقائق، مهما كان حجمه أو موضوعه."
+ },
+ {
+  "concept": [
+   "حين تسحب «المبلغ» إلى القيم يختار Excel «المجموع» تلقائيًا، لكن سؤالك قد يكون غير ذلك. «العدد» يجيب عن كم طلبًا لكل مدينة، و«المتوسط» عن متوسط قيمة الطلب فيها، و«الأعلى» عن أغلى طلب. المدينة الأعلى مجموعًا قد لا تكون الأعلى متوسطًا؛ فمكة تبيع كثيرًا بطلبات متوسطة، والرياض أقل عددًا بطلبات أكبر. نوع التجميع يغيّر القصة.",
+   "وتستطيع عرض القيم «كنسبة من الإجمالي العام» فتقرأ حصة كل مدينة مباشرة دون حساب ذهني. القاعدة: حدّد سؤالك أولًا بصيغة «كم…؟» ثم اختر التجميع الذي يجيب عنه حرفيًا، ولا تقبل الافتراضي لمجرد أنه ظهر أولًا."
+  ],
+  "en": {
+   "concept": [
+    "Dragging Amount to Values defaults to Sum, but your question may differ. Count answers how many orders per city, Average the typical order value, Max the priciest order. The top city by sum may not lead by average; aggregation changes the story.",
+    "You can also show values as percent of grand total to read each city's share directly. State your question as how much or how many first, then pick the matching aggregation."
+   ],
+   "goal": "Choose the aggregation matching your question and show shares of total",
+   "how": [
+    "Drag Amount to Values; note Sum default",
+    "Open Value Field Settings and switch to Count",
+    "Switch to Average and compare city ranking",
+    "Try Show Values As percent of grand total"
+   ],
+   "limits": "Averages hide spread; read count and sum alongside.",
+   "quizOptions": [
+    "Many small orders adding to a large sum",
+    "Certain table error",
+    "Sum and average cannot coexist",
+    "Missing data"
+   ],
+   "quizQ": "A city has the highest sum but lowest average order. Likely explanation?",
+   "quizWhy": "Volume and average tell different stories.",
+   "task": "A manager asks which city's orders are largest on average. Which aggregation answers?",
+   "visualCaption": "Same data, three aggregations per city.",
+   "why": "A number without its aggregation type misleads; sum, count, and average can drive different decisions."
+  },
+  "enTitle": "Aggregating values: sum, count, average",
+  "goal": "أن تختار نوع التجميع المناسب لسؤالك، وتعرض النتيجة نسبة من الإجمالي",
+  "how": [
+   "اسحب المبلغ إلى القيم ولاحظ أن الافتراضي «المجموع»",
+   "انقر القيمة واختر «إعدادات حقل القيمة» وبدّل إلى «العدد»",
+   "بدّل إلى «المتوسط» وقارن ترتيب المدن",
+   "جرّب «إظهار القيم كنسبة من الإجمالي العام»"
+  ],
+  "id": "excel-8",
+  "limits": "المتوسط يخفي التفاوت؛ مدينة متوسطها 40 قد تكون طلباتها كلها حول 40 أو نصفها 10 ونصفها 70. انظر إلى العدد والمجموع معه.",
+  "mins": 7,
+  "quiz": {
+   "answer": 0,
+   "options": [
+    "طلبات كثيرة صغيرة القيمة تجمع مبلغًا كبيرًا",
+    "خطأ في الجدول حتمًا",
+    "المجموع والمتوسط لا يجتمعان",
+    "بياناتها مفقودة"
+   ],
+   "q": "مدينة مجموعها الأعلى لكن متوسط طلبها الأدنى. ما التفسير المحتمل؟",
+   "why": "الحجم والمتوسط قصتان مختلفتان؛ كثرة الطلبات الصغيرة ترفع المجموع وتخفض المتوسط."
+  },
+  "task": {
+   "answer": 0,
+   "feedback": "سؤال عن قيمة الطلب الواحد في المتوسط، فالتجميع هو المتوسط لا المجموع.",
+   "kind": "choice",
+   "model": "المتوسط.",
+   "options": [
+    "المتوسط",
+    "المجموع",
+    "العدد"
+   ],
+   "prompt": "مدير يسأل: «أي مدينة طلباتها أكبر قيمة في المتوسط؟» أي تجميع يجيب؟"
+  },
+  "title": "تجميع القيم: مجموع وعدد ومتوسط",
+  "unit": "الجداول المحورية",
+  "visual": {
+   "caption": "البيانات نفسها بثلاثة تجميعات: مجموع وعدد ومتوسط لكل مدينة.",
+   "fieldList": [
+    "المدينة",
+    "المنتج",
+    "الشهر",
+    "المبلغ"
+   ],
+   "fields": [
+    {
+     "area": "الصفوف Rows",
+     "name": "المدينة"
+    },
+    {
+     "area": "القيم Values",
+     "name": "المبلغ × 3 تجميعات"
+    },
+    {
+     "area": "الأعمدة Columns",
+     "name": "—"
+    },
+    {
+     "area": "الفلتر Filters",
+     "name": "—"
+    }
+   ],
+   "head": [
+    "المدينة",
+    "المجموع (ر.س)",
+    "عدد الطلبات",
+    "المتوسط (ر.س)"
+   ],
+   "resultTitle": "ثلاثة أسئلة عن المدن نفسها",
+   "rows": [
+    [
+     "مكة",
+     235,
+     5,
+     47
+    ],
+    [
+     "جدة",
+     169,
+     4,
+     42
+    ],
+    [
+     "الرياض",
+     143,
+     3,
+     48
+    ],
+    [
+     "الإجمالي العام",
+     547,
+     12,
+     46
+    ]
+   ],
+   "type": "pivot",
+   "verdict": "مكة الأولى بالمجموع والعدد، لكن الرياض أعلى متوسطًا للطلب الواحد. اقرأ التجميعات الثلاثة قبل أن تحكم على أداء مدينة."
+  },
+  "why": "رقم بلا معرفة نوع تجميعه رقم مضلل؛ مجموع وعدد ومتوسط لبيانات واحدة قد يقودون إلى قرارات مختلفة تمامًا."
+ },
+ {
+  "concept": [
+   "الجدول المحوري أرقام مرتبة، وPivotChart رسمها الحي: حدّد الجدول المحوري واختر «إدراج ← PivotChart» فيرسم Excel أعمدة لمجموع كل مدينة. الميزة الكبرى أن الرسم مرتبط بالملخص: بدّل الصفوف من المدينة إلى المنتج فيتغير الرسم وحده، وفلتر شهرًا فينعكس على الأعمدة فورًا. جدول ورسم يتحركان معًا كأداة استكشاف واحدة.",
+   "اختر نوع الرسم حسب سؤالك كما تعلمت: أعمدة لمقارنة المدن، وخط لاتجاه الأشهر. وتجنّب الرسم الدائري حين تتقارب الحصص، فالعين تقارن أطوال الأعمدة بدقة أكبر من زوايا القطع. وسمِّ الرسم بعنوان يقول النتيجة لا يصف المحاور فقط."
+  ],
+  "en": {
+   "concept": [
+    "A PivotChart is the pivot table drawn live: Insert → PivotChart and Excel bars each city's total. The chart is linked to the summary: swap rows from city to product and the chart reshapes itself; filter a month and bars respond instantly.",
+    "Choose chart type by question: bars to compare cities, line for monthly trend. Avoid pie when shares are close; eyes compare bar lengths more accurately than slice angles."
+   ],
+   "goal": "Turn your pivot summary into a chart that updates as fields change",
+   "how": [
+    "Build a pivot: city rows, amount values",
+    "Insert → PivotChart, column type",
+    "Swap rows to product and watch it update",
+    "Title it with the finding, not just axes"
+   ],
+   "limits": "Do not chart everything; twenty crowded bars are unreadable. Filter or group small categories.",
+   "quizOptions": [
+    "Pie with close angles",
+    "Timeline",
+    "Sorted bars; length compares more accurately than angle",
+    "None"
+   ],
+   "quizQ": "Three city shares are very close and you must show the largest. Most accurate chart?",
+   "quizWhy": "Position and length are judged more accurately than angle and area.",
+   "task": "You swapped pivot rows from city to month. What happens to the linked chart?",
+   "visualCaption": "PivotChart of sales by city from the earlier pivot.",
+   "why": "The summary answers precisely, the chart quickly; together you see leadership at a glance then verify the number."
+  },
+  "enTitle": "PivotChart: charting the pivot table",
+  "goal": "أن تحوّل ملخصك المحوري إلى رسم يتحدث معه كلما غيّرت الحقول",
+  "how": [
+   "ابنِ جدولًا محوريًا: المدينة صفوفًا والمبلغ قيمًا",
+   "اختر «إدراج ← PivotChart» ونوع الأعمدة",
+   "بدّل حقل الصفوف إلى المنتج وراقب الرسم يتحدث",
+   "اكتب عنوانًا يقول النتيجة: «مكة تتصدر المبيعات»"
+  ],
+  "id": "excel-9",
+  "limits": "لا ترسم كل ما في الملخص؛ رسم بعشرين عمودًا مزدحم لا يُقرأ. فلتر أو اجمع الفئات الصغيرة في «أخرى».",
+  "mins": 7,
+  "quiz": {
+   "answer": 2,
+   "options": [
+    "دائري بزوايا متقاربة",
+    "خط زمني",
+    "أعمدة مرتبة؛ طول العمود يُقارن بدقة أكبر من الزاوية",
+    "لا رسم يناسب"
+   ],
+   "q": "حصص ثلاث مدن متقاربة جدًا وتريد إظهار أيها أكبر. أي رسم أدق؟",
+   "why": "العين تقارن الموضع والطول بدقة أكبر من الزاوية والمساحة."
+  },
+  "task": {
+   "answer": 1,
+   "feedback": "PivotChart مرتبط بالملخص؛ كل تغيير في الحقول ينعكس على الرسم فورًا.",
+   "kind": "choice",
+   "model": "يتحدث وحده حسب الحقول الجديدة.",
+   "options": [
+    "يختفي نهائيًا",
+    "يتحدث وحده ليعرض مجموع كل شهر",
+    "يبقى كما هو ويجب إعادة رسمه يدويًا"
+   ],
+   "prompt": "بدّلت صفوف الجدول المحوري من المدينة إلى الشهر. ماذا يحدث للرسم المرتبط؟"
+  },
+  "title": "رسم بياني من الجدول المحوري PivotChart",
+  "unit": "الجداول المحورية",
+  "visual": {
+   "caption": "PivotChart لمجموع المبيعات حسب المدينة، من الجدول المحوري في الدرس السابق.",
+   "chartTitle": "مكة تتصدر المبيعات",
+   "highlight": 0,
+   "kind": "bar",
+   "labels": [
+    "مكة",
+    "جدة",
+    "الرياض"
+   ],
+   "type": "chart",
+   "values": [
+    235,
+    169,
+    143
+   ],
+   "verdict": "الأعمدة مرتبة تنازليًا والصدارة واضحة قبل قراءة أي رقم. بدّل الحقل في الجدول المحوري وسيعيد الرسم تشكيل نفسه."
+  },
+  "why": "الملخص الرقمي يجيب بدقة، والرسم يجيب بسرعة؛ اجتماعهما يجعلك ترى الصدارة والفروق في نظرة ثم تتحقق من الرقم."
+ },
+ {
+  "concept": [
+   "رسمان يغطيان أكثر أسئلة العمل. الأعمدة للمقارنة بين فئات لا ترتيب زمني بينها: مبيعات المدن أو المنتجات، وكل عمود قيمة فئة. والخط للاتجاه عبر الزمن: مبيعات الأشهر متصلة بنقاط، فترى الصعود والهبوط والانعطاف. القاعدة السريعة: إن كان المحور الأفقي زمنًا فخط، وإن كان فئات فأعمدة.",
+   "البناء في Excel: حدّد الجدول أو الملخص، ثم «إدراج ← مخطط عمودي أو خطي». ثم حسّن: عنوان يقول النتيجة، وتسميات قيم على الأعمدة، وحذف خطوط شبكة لا حاجة لها، ومحور يبدأ من الصفر في الأعمدة حتى لا تتضخم الفروق بصريًا."
+  ],
+  "en": {
+   "concept": [
+    "Two charts cover most work questions. Columns compare unordered categories: sales by city or product. Lines show trend over time: monthly sales connected so rises and turns are visible. Quick rule: time axis means line, categories mean columns.",
+    "In Excel select the data, Insert → Column or Line chart. Then refine: a finding title, value labels, remove needless gridlines, and start column axes at zero."
+   ],
+   "goal": "Choose between column and line by question and build it from your table",
+   "how": [
+    "Ask: is my axis time or categories?",
+    "Select data and Insert the chart type",
+    "Sort columns descending for comparisons",
+    "Add finding title and value labels, remove clutter"
+   ],
+   "limits": "Never connect unordered categories with a line; it promises continuity that is not there.",
+   "quizOptions": [
+    "Old habit",
+    "Smaller chart",
+    "No reason",
+    "Bar length represents value; truncating exaggerates differences"
+   ],
+   "quizQ": "Why do column axes start at zero?",
+   "quizWhy": "When length encodes value, a cut axis lies to the eye.",
+   "task": "You want sales of four products in one month. Which chart?",
+   "visualCaption": "Same data, two questions: city comparison in bars, monthly trend in a line.",
+   "why": "The wrong chart misleads: a line across cities implies a sequence that does not exist."
+  },
+  "enTitle": "Bars and lines in Excel: comparison and trend",
+  "goal": "أن تختار بين عمودي وخطي بحسب السؤال، وتبنيه من جدولك مباشرة",
+  "how": [
+   "اسأل: محورّي زمن أم فئات؟",
+   "حدّد البيانات واختر «إدراج» ثم نوع المخطط",
+   "رتّب الأعمدة تنازليًا في رسوم المقارنة",
+   "أضف عنوان نتيجة وتسميات قيم، واحذف الزوائد"
+  ],
+  "id": "excel-10",
+  "limits": "لا تصل بخط بين فئات غير مرتبة كالمدن؛ الخط يعد القارئ باستمرارية وتسلسل غير موجودين.",
+  "mins": 7,
+  "quiz": {
+   "answer": 3,
+   "options": [
+    "عادة قديمة",
+    "ليصغر الرسم",
+    "لا سبب",
+    "لأن طول العمود يمثل القيمة؛ البدء من غير الصفر يضخّم الفروق بصريًا"
+   ],
+   "q": "لماذا يبدأ محور الأعمدة من الصفر؟",
+   "why": "حين يمثل الطول القيمة، قطع المحور يكذب بالعين."
+  },
+  "task": {
+   "answer": 2,
+   "feedback": "المنتجات فئات بلا تسلسل زمني؛ الأعمدة المرتبة هي أداة المقارنة.",
+   "kind": "choice",
+   "model": "أعمدة مرتبة تنازليًا.",
+   "options": [
+    "خط يصل المنتجات ببعضها",
+    "مدرج تكراري",
+    "أعمدة لكل منتج مرتبة تنازليًا"
+   ],
+   "prompt": "تريد عرض مبيعات أربعة منتجات في شهر واحد. أي رسم؟"
+  },
+  "title": "أعمدة وخطوط في Excel: مقارنة واتجاه",
+  "unit": "الرسوم",
+  "visual": {
+   "a": {
+    "chartTitle": "المبيعات حسب المدينة",
+    "kind": "bar",
+    "label": "مقارنة: أعمدة",
+    "labels": [
+     "مكة",
+     "جدة",
+     "الرياض"
+    ],
+    "values": [
+     235,
+     169,
+     143
+    ]
+   },
+   "b": {
+    "chartTitle": "المبيعات حسب الشهر",
+    "kind": "line",
+    "label": "اتجاه: خط",
+    "labels": [
+     "يناير",
+     "فبراير",
+     "مارس"
+    ],
+    "values": [
+     175,
+     181,
+     191
+    ]
+   },
+   "caption": "البيانات نفسها بسؤالين: مقارنة مدن بالأعمدة، واتجاه أشهر بالخط.",
+   "type": "compare",
+   "verdict": "الأعمدة تقارن فئات منفصلة، والخط يروي تغيرًا عبر الزمن. السؤال يختار الرسم، لا ذوق الراسم."
+  },
+  "why": "اختيار الرسم الخاطئ يضلل: خط يصل بين مدن يوحي بتسلسل لا وجود له، وأعمدة لاتجاه سنة تخفي شكل الصعود."
+ },
+ {
+  "concept": [
+   "المقسّم Slicer أزرار فلتر مرئية تطفو فوق الورقة: زر لكل شهر أو مدينة، ينقر القارئ «مارس» فيتفلتر الجدول المحوري ورسمه معًا فورًا، ويرى الزر المختار مظللًا فيعرف حالته. هو الفلتر نفسه الذي تعلمته، لكن بواجهة صديقة لمن سيقرأ تقريرك ولا يعرف Excel.",
+   "تضيفه من «إدراج ← مقسّم» وأنت محدد الجدول المحوري، وتختار الحقل. ويمكن ربط مقسّم واحد بعدة جداول محورية ورسوم فتتحرك كلها معًا، وهذه بذرة لوحة المعلومات التفاعلية التي ستبنيها في Power BI بصورة أقوى. جرّب الفكرة في المختبر أسفل الدرس."
+  ],
+  "en": {
+   "concept": [
+    "A slicer is visible filter buttons floating over the sheet: one per month or city. Click March and the pivot and its chart filter together, with the chosen button highlighted. It is the same filter you learned, with a reader-friendly face.",
+    "Insert → Slicer while the pivot is selected, choose the field. One slicer can drive several pivots and charts together: the seed of the interactive dashboard you will build stronger in Power BI."
+   ],
+   "goal": "Add slicers to your pivot and chart so readers filter with one click",
+   "how": [
+    "Select the pivot, Insert → Slicer",
+    "Choose the month field",
+    "Click a month and watch table and chart filter",
+    "Connect the slicer to a second chart"
+   ],
+   "limits": "Too many slicers confuse; two or three key fields are enough.",
+   "quizOptions": [
+    "It deletes data",
+    "No difference",
+    "Filters are always faster",
+    "Visible reader-friendly buttons driving several tables and charts"
+   ],
+   "quizQ": "How does a slicer differ from in-table filter arrows?",
+   "quizWhy": "Slicers are an exploration interface for readers.",
+   "task": "In the lab choose March. What is March's total and leading city?",
+   "visualCaption": "Slicer lab: pick a month and table and city chart filter together.",
+   "why": "A static report answers one question; slicers let readers explore their own month, city, and product."
+  },
+  "enTitle": "Slicers: interactive filter buttons",
+  "goal": "أن تضيف مقسمات إلى جدولك المحوري ورسمه، فيفلتر القارئ بنفسه بنقرة",
+  "how": [
+   "حدّد الجدول المحوري ثم «إدراج ← مقسّم»",
+   "اختر حقل الشهر فتظهر أزرار الأشهر",
+   "انقر شهرًا وراقب الجدول والرسم يتفلتران معًا",
+   "اربط المقسّم برسم ثانٍ من «اتصالات التقرير»"
+  ],
+  "id": "excel-11",
+  "limits": "كثرة المقسمات تربك؛ مقسّمان أو ثلاثة للحقول الأهم تكفي، والباقي فلاتر عادية داخل الجدول.",
+  "mins": 7,
+  "quiz": {
+   "answer": 3,
+   "options": [
+    "المقسّم يحذف البيانات",
+    "لا فرق إطلاقًا",
+    "الفلتر أسرع دائمًا",
+    "المقسّم أزرار مرئية صديقة للقارئ تربط عدة جداول ورسوم معًا"
+   ],
+   "q": "ما فرق المقسّم عن فلتر الأسهم داخل الجدول؟",
+   "why": "المقسّم واجهة استكشاف للقارئ، لا أداة تحرير للمحلل فقط."
+  },
+  "task": {
+   "answer": 1,
+   "feedback": "مارس: 42+65+52+32 = 191، وأعلى مدينة فيه الرياض بطلب الحلى 65 ريالًا.",
+   "kind": "choice",
+   "model": "191 ريالًا، والرياض في الصدارة.",
+   "options": [
+    "181 ريالًا وتصدرته جدة",
+    "191 ريالًا وتصدرته الرياض بـ65",
+    "175 ريالًا وتصدرته مكة"
+   ],
+   "prompt": "في المختبر اختر «مارس». ما مجموع مبيعات مارس وأي مدينة تصدرته؟"
+  },
+  "title": "المقسمات Slicers: فلتر تفاعلي بالأزرار",
+  "unit": "الرسوم",
+  "visual": {
+   "caption": "مختبر مقسّم: اختر شهرًا فيتفلتر الجدول ورسم المدن معًا كما في Excel.",
+   "kind": "slicerTable",
+   "type": "lab",
+   "verdict": "نقرة واحدة غيّرت الجدول والرسم والمجموع معًا، والزر المظلل يخبرك بحالتك. هذا قلب التفاعلية في التقارير."
+  },
+  "why": "التقرير الثابت يجيب عن سؤال واحد؛ المقسمات تجعل القارئ يستكشف بنفسه: شهره ومدينته ومنتجه، دون أن يعبث ببياناتك."
+ },
+ {
+  "concept": [
+   "الآن تجمع ما تعلمته: ورقة «لوحة» فيها عنوان واضح، ومقسم شهر، وثلاثة مؤشرات كبيرة (المبيعات، عدد الطلبات، المتوسط) من صيغ أو جدول محوري، ورسم أعمدة للمدن وخط للأشهر. كلها مرتبطة بالبيانات نفسها، فتتحدث معًا حين تضيف طلبات جديدة أو تغيّر المقسّم. هذه لوحة معلومات مصغرة، وهي مخرج مسار Excel كله.",
+   "وحدود Excel تظهر حين تكبر البيانات أو تتعدد مصادرها أو يحتاج فريق كامل إلى التقرير نفسه محدّثًا كل صباح. عندها تحتاج أداة تتصل بالمصادر وتنظّف وتنمذج وتنشر تلقائيًا؛ وهذا بالضبط ما صُنع Power BI لأجله، وهو مسارك التالي."
+  ],
+  "en": {
+   "concept": [
+    "Now combine everything: a dashboard sheet with a clear title, a month slicer, three big KPIs, a city bar chart and a month line chart, all linked to the same data and updating together. This mini dashboard is the exit of the Excel track.",
+    "Excel's limits appear when data grows, sources multiply, or a whole team needs the same report refreshed every morning. Then you need a tool that connects, cleans, models, and publishes automatically: exactly what Power BI was built for."
+   ],
+   "goal": "Combine KPIs, two charts, and a slicer on one sheet, and know when to move beyond Excel",
+   "how": [
+    "Create a sheet named Dashboard",
+    "Place three KPIs as large formatted cells from formulas",
+    "Paste city and month charts linked to the pivot",
+    "Add a month slicer and test everything moves together"
+   ],
+   "limits": "An Excel dashboard depends on someone opening and refreshing the file; automatic publishing is not its game.",
+   "quizOptions": [
+    "KPIs and charts linked to one data source with slicers updating them together",
+    "Font size",
+    "Many colors",
+    "Having a title"
+   ],
+   "quizQ": "What makes the sheet a dashboard rather than adjacent charts?",
+   "quizWhy": "A dashboard is a linked system answering one question.",
+   "task": "Your café grew to 200k rows from three branches and the manager wants the report refreshed every morning without opening a file. Correct step?",
+   "visualCaption": "A mini Excel dashboard: month slicer, KPIs, two linked charts.",
+   "why": "An Excel dashboard serves a small operation; knowing its limit stops you fighting the tool as work grows."
+  },
+  "enTitle": "A small Excel dashboard and Excel's limits",
+  "goal": "أن تجمع مؤشرات ورسمين ومقسمًا في ورقة واحدة، وتعرف متى تتجاوز Excel إلى Power BI",
+  "how": [
+   "أنشئ ورقة جديدة وسمّها «اللوحة»",
+   "ضع مؤشراتك الثلاثة بخلايا كبيرة منسقة من صيغك",
+   "الصق رسمي المدن والأشهر المرتبطين بالجدول المحوري",
+   "أضف مقسّم شهر واختبر أن كل شيء يتحرك معًا"
+  ],
+  "id": "excel-12",
+  "limits": "لوحة Excel تعتمد على ملف يفتحه شخص ويحدّثه يدويًا؛ النشر التلقائي والمشاركة الآمنة والبيانات الضخمة ليست ملعبه.",
+  "mins": 8,
+  "quiz": {
+   "answer": 0,
+   "options": [
+    "مؤشرات ورسوم مرتبطة ببيانات واحدة ومقسمات تحدّثها معًا لإجابة سؤال واحد",
+    "حجم الخط",
+    "كثرة الألوان",
+    "وجود عنوان"
+   ],
+   "q": "ما الذي يجعل ورقة اللوحة لوحة معلومات لا مجرد رسوم متجاورة؟",
+   "why": "اللوحة منظومة مرتبطة تجيب عن سؤال، لا معرض رسوم منفصلة."
+  },
+  "task": {
+   "answer": 0,
+   "feedback": "حجم ومصادر متعددة ونشر تلقائي: هذه حدود Excel وبداية ملعب Power BI.",
+   "kind": "choice",
+   "model": "الانتقال إلى Power BI.",
+   "options": [
+    "الانتقال إلى Power BI: اتصال بالمصادر وتحديث ونشر تلقائي",
+    "حذف البيانات القديمة كل شهر",
+    "نسخ اللوحة في ملفات أكثر"
+   ],
+   "prompt": "كبر مقهاك وصارت الطلبات 200 ألف صف من ثلاثة فروع، ويريد المدير التقرير محدّثًا كل صباح دون فتح ملف. ما الخطوة الصحيحة؟"
+  },
+  "title": "لوحة صغيرة في Excel وحدود Excel",
+  "unit": "الرسوم",
+  "visual": {
+   "caption": "لوحة Excel مصغرة: مقسم شهر ومؤشرات ورسمان مرتبطان بالبيانات نفسها.",
+   "chart1": {
+    "kind": "line",
+    "labels": [
+     "يناير",
+     "فبراير",
+     "مارس"
+    ],
+    "values": [
+     175,
+     181,
+     191
+    ]
+   },
+   "chart1Title": "المبيعات حسب الشهر",
+   "chart2": {
+    "kind": "bar",
+    "labels": [
+     "مكة",
+     "جدة",
+     "الرياض"
+    ],
+    "values": [
+     235,
+     169,
+     143
+    ]
+   },
+   "chart2Title": "المبيعات حسب المدينة",
+   "dashSub": "يناير – مارس · 12 طلبًا",
+   "dashTitle": "لوحة مبيعات المقهى — Excel",
+   "kpis": [
+    [
+     "المبيعات",
+     "547 ر.س",
+     "+9٪ عن يناير"
+    ],
+    [
+     "عدد الطلبات",
+     "12",
+     ""
+    ],
+    [
+     "متوسط الطلب",
+     "46 ر.س",
+     ""
+    ]
+   ],
+   "slicers": [
+    "كل الأشهر",
+    "يناير",
+    "فبراير",
+    "مارس"
+   ],
+   "type": "dashboard",
+   "verdict": "سؤال اللوحة يجيب عنه في نظرة: كم بعنا؟ وأين؟ وكيف يتغير؟ مقسّم واحد يعيد تشكيل الإجابة كلها."
+  },
+  "why": "لوحة Excel تكفي عملًا صغيرًا وبيانات متوسطة، ومعرفة حدّها تمنعك من محاربة الأداة حين يكبر العمل."
+ }
+]

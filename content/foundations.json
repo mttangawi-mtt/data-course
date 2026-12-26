@@ -1,0 +1,959 @@
+[
+ {
+  "concept": [
+   "البيانات هي حقائق مسجّلة عن شيء ما: رقم أو نص أو تاريخ أو موقع، حُفظت لكي نرجع إليها ونحلّلها. حين يطلب عميل قهوة بـ45 ريالًا في مكة يوم الثلاثاء، فكل جزء من هذه الجملة قيمة مسجّلة: المدينة «مكة»، والمنتج «قهوة»، والمبلغ 45، واليوم الثلاثاء. ومجموع هذه القيم في سطر واحد هو «سجل» واحد يصف طلبًا واحدًا.",
+   "البيانات وحدها لا تقول شيئًا بعد؛ فهي مواد خام. تتحول إلى معلومة حين نرتّبها ونجمعها ونسألها سؤالًا: كم بلغت مبيعات مكة هذا الشهر؟ وأي منتج يبيع أكثر؟ كل ما ستتعلمه في هذا الموقع هو رحلة هذه القيم من سطر خام إلى إجابة واضحة تُرى بالعين."
+  ],
+  "en": {
+   "concept": [
+    "Data is recorded facts about something: a number, text, date, or location saved so we can return to it and analyze it. When a customer orders coffee for 45 riyals in Makkah on Tuesday, each part is a recorded value, and the whole row is one record describing one order.",
+    "Alone, data says little; it is raw material. It becomes information when we organize and aggregate it to answer a question: how much did Makkah sell this month? This whole site is the journey of such values from a raw row to a clear visual answer."
+   ],
+   "goal": "Define data with an everyday example and tell a value from a record",
+   "how": [
+    "In the table, each row is one order record",
+    "Each column is one fixed attribute: city, product, amount",
+    "Pick any value and ask what it tells you and when it was recorded",
+    "One value is a small fact; thousands together are a full story"
+   ],
+   "limits": "Data is not only numbers. Text, dates, locations, and images are data too, each with suitable displays.",
+   "quizOptions": [
+    "When small values are deleted",
+    "Their large count alone",
+    "When organized and aggregated to answer a question",
+    "When printed on paper"
+   ],
+   "quizQ": "A café recorded 3,000 orders in a month. What makes them useful?",
+   "quizWhy": "Data is raw material; its value is the question it answers after organizing.",
+   "task": "Open a delivery app and look at your last order. Which description fits best?",
+   "visualCaption": "Four café order records: each row an order, each column an attribute.",
+   "why": "Every app you use runs on data: your orders, location, and ratings. Understanding data means understanding how decisions get made."
+  },
+  "enTitle": "What is data?",
+  "goal": "أن تعرّف البيانات بمثال من يومك، وتفرّق بين القيمة والسجل",
+  "how": [
+   "انظر إلى الجدول في المثال: كل صف سجل طلب واحد",
+   "لاحظ أن كل عمود يصف صفة واحدة ثابتة: مدينة، منتج، مبلغ",
+   "اختر أي قيمة واسأل: عن ماذا تخبرني؟ ومتى سُجّلت؟",
+   "تذكّر: قيمة واحدة خبر صغير، وآلاف القيم معًا قصة كاملة"
+  ],
+  "id": "data-1",
+  "limits": "خطأ شائع: الظن أن البيانات أرقام فقط. النص والتاريخ والموقع والصورة بيانات أيضًا، ولكل نوع طريقة عرض تناسبه كما سترى لاحقًا.",
+  "mins": 6,
+  "quiz": {
+   "answer": 2,
+   "options": [
+    "حين تُحذف القيم الصغيرة منها",
+    "عددها الكبير وحده يكفي",
+    "حين تُرتّب وتُجمّع للإجابة عن سؤال مثل: أي مدينة تبيع أكثر؟",
+    "حين تُطبع كلها على ورق"
+   ],
+   "q": "مقهى سجّل 3,000 طلب خلال شهر. ما الذي يجعل هذه السجلات مفيدة لصاحبه؟",
+   "why": "البيانات مواد خام؛ قيمتها في السؤال الذي تجيب عنه بعد ترتيبها وتجميعها."
+  },
+  "task": {
+   "answer": 1,
+   "feedback": "آخر طلب سجل واحد فيه قيم مسجّلة. المعلومة تظهر حين تجمع طلبات كثيرة وتسأل: كم أنفقت هذا الشهر؟",
+   "kind": "choice",
+   "model": "بيانات: قيم مسجّلة عن طلب واحد.",
+   "options": [
+    "مجرد صورة لا علاقة لها بالبيانات",
+    "بيانات: قيم مسجّلة عن طلب واحد (المطعم، الأصناف، المبلغ، الوقت)",
+    "معلومة نهائية لا تحتاج إلى أي تحليل"
+   ],
+   "prompt": "افتح تطبيق طلبات تستخدمه، وانظر إلى آخر طلب لك. أي وصف أدق لما تراه؟"
+  },
+  "title": "ما البيانات؟",
+  "unit": "الأساس",
+  "visual": {
+   "caption": "أربعة سجلات طلبات من مقهى: كل صف طلب، وكل عمود صفة.",
+   "head": [
+    "المدينة",
+    "المنتج",
+    "الشهر",
+    "المبلغ (ر.س)"
+   ],
+   "rows": [
+    [
+     "مكة",
+     "قهوة",
+     "يناير",
+     45
+    ],
+    [
+     "جدة",
+     "حلى",
+     "فبراير",
+     55
+    ],
+    [
+     "الرياض",
+     "شاي",
+     "يناير",
+     30
+    ],
+    [
+     "مكة",
+     "قهوة",
+     "مارس",
+     52
+    ]
+   ],
+   "type": "table",
+   "verdict": "اقرأ الصف الأول كجملة: «في مكة، في يناير، بيعَت قهوة بـ45 ريالًا». هكذا تُبنى كل قاعدة بيانات: جمل صغيرة مرتبة في صفوف وأعمدة."
+  },
+  "why": "كل تطبيق تستخدمه يعمل بالبيانات: طلباتك، وموقعك، وتقييماتك. من يفهم ما البيانات يفهم كيف تتخذ الشركات والجامعات قراراتها، ولا يخدعه رقم معروض بلا سياق."
+ },
+ {
+  "concept": [
+   "تأتي البيانات من أفعال تُسجَّل. بعضها تسجّله أنت قصدًا: إجابتك في استبيان، أو درجة طالب يدخلها المعلم، أو صنف يضيفه أمين المخزن. وبعضها يُسجَّل تلقائيًا دون أن تنتبه: كل نقرة في تطبيق، وكل عملية دفع بالبطاقة، وكل إشارة موقع من هاتفك، وكل مرور لسيارة أمام حساس على الطريق.",
+   "لذلك تختلف البيانات في حجمها ودقتها. بيانات الاستبيان قليلة لكنها تجيب عن سؤال محدد، وبيانات التطبيق ضخمة ومتدفقة كل ثانية لكنها تحتاج إلى تنظيف وترتيب قبل أن تنفع. ومعرفة المصدر نصف فهم البيانات: من سجّلها؟ ومتى؟ وبأي طريقة؟"
+  ],
+  "en": {
+   "concept": [
+    "Data comes from recorded actions. Some you record deliberately: a survey answer, a grade a teacher enters. Some is recorded automatically: every tap in an app, every card payment, every location signal from your phone.",
+    "Sources differ in size and accuracy. Survey data is small but answers a specific question; app data is huge and streaming but needs cleaning. Knowing the source is half of understanding data."
+   ],
+   "goal": "Name data sources around you and tell manual from automatic recording",
+   "how": [
+    "List three data sources in your day: payment, location, taps",
+    "Ask who recorded each, deliberately or automatically",
+    "Notice the volume: few records or thousands per hour",
+    "Before analyzing, write the source and time period in one line"
+   ],
+   "limits": "Automatic data is not always accurate: phone locations jump and taps can be accidental.",
+   "quizOptions": [
+    "Results were published quickly",
+    "No problem",
+    "The source does not represent all students",
+    "The survey was short"
+   ],
+   "quizQ": "A university surveyed satisfaction only inside the library, then generalized to all students. What is the problem?",
+   "quizWhy": "Sampling bias: the sample does not represent the population.",
+   "task": "Open Google Maps and look at traffic on a road you know. Where does the traffic information come from?",
+   "visualCaption": "Four different sources, all ending in a table you can analyze.",
+   "why": "Knowing the source tells you how far to trust it: a library-only survey does not represent all students."
+  },
+  "enTitle": "Where does data come from?",
+  "goal": "أن تسمّي مصادر البيانات حولك، وتفرّق بين ما تسجّله بنفسك وما يُسجَّل تلقائيًا",
+  "how": [
+   "عدّد ثلاثة مصادر بيانات في يومك: دفع، موقع، نقرات",
+   "اسأل عن كل مصدر: من سجّله؟ وهل كان قصدًا أم تلقائيًا؟",
+   "لاحظ حجم البيانات: سجلات قليلة أم آلاف كل ساعة؟",
+   "قبل أي تحليل، اكتب المصدر والفترة الزمنية في سطر واحد"
+  ],
+  "id": "data-2",
+  "limits": "البيانات التلقائية ليست دقيقة دائمًا: موقع الهاتف قد يقفز، ونقرة قد تكون بالخطأ. الحجم الكبير لا يعني صحة أكبر.",
+  "mins": 6,
+  "quiz": {
+   "answer": 2,
+   "options": [
+    "النتيجة نُشرت بسرعة",
+    "لا مشكلة، فالبيانات بيانات",
+    "المصدر لا يمثّل كل الطلاب؛ من لا يزور المكتبة غائب عن البيانات",
+    "الاستبيان كان قصيرًا"
+   ],
+   "q": "جامعة وزّعت استبيان رضا داخل المكتبة فقط، ثم عمّمت النتيجة على كل الطلاب. ما المشكلة؟",
+   "why": "هذا تحيّز في المصدر: العينة لا تمثّل المجتمع، فلا يصح التعميم."
+  },
+  "task": {
+   "answer": 2,
+   "feedback": "الازدحام يُحسب من سرعات هواتف كثيرة على الطريق لحظة بلحظة؛ بيانات تلقائية ضخمة تُختصر في لون واحد على الخريطة.",
+   "kind": "choice",
+   "model": "من إشارات موقع وسرعة هواتف كثيرة على الطريق.",
+   "options": [
+    "تخمين من التطبيق بلا بيانات",
+    "موظف يراقب كل طريق بنفسه",
+    "إشارات موقع وسرعة من هواتف كثيرة تسير على الطريق نفسه"
+   ],
+   "prompt": "افتح خرائط Google وانظر إلى ازدحام طريق تعرفه. من أين جاءت معلومة الازدحام؟"
+  },
+  "title": "من أين تأتي البيانات؟",
+  "unit": "الأساس",
+  "visual": {
+   "caption": "أربعة مصادر مختلفة، وكلها تنتهي إلى جدول يمكن تحليله.",
+   "steps": [
+    {
+     "d": "إجابات يدخلها الناس قصدًا",
+     "t": "استبيان"
+    },
+    {
+     "d": "كل عملية شراء تُسجَّل فورًا",
+     "t": "نقطة بيع"
+    },
+    {
+     "d": "نقرات ومشاهدات ووقت بقاء",
+     "t": "تطبيق جوال"
+    },
+    {
+     "d": "حركة وازدحام وحرارة",
+     "t": "حساسات وموقع"
+    }
+   ],
+   "type": "flow",
+   "verdict": "المصدر يحدد شكل البيانات وحجمها وحدودها. اسأل دائمًا: من أين جاءت هذه الأرقام؟ قبل أن تسأل: ماذا تعني؟"
+  },
+  "why": "حين تعرف المصدر تعرف حدود الثقة: استبيان وزّع في المكتبة فقط لا يمثّل كل الطلاب، وبيانات مبيعات شهر واحد لا تصف السنة كلها."
+ },
+ {
+  "concept": [
+   "حين تفتح خرائط Google فأنت لا تنظر إلى صورة، بل إلى بيانات مرسومة. الدبوس الأحمر سجل مكان له إحداثيات واسم وفئة، والنجوم متوسط تقييمات آلاف المستخدمين، و«على بعد 850 مترًا» مسافة محسوبة من موقعك، و«12 دقيقة بالسيارة» تقدير مبني على سرعات السيارات على الطريق الآن. حتى لون الطريق بيانات: الأخضر انسياب، والأحمر ازدحام.",
+   "هذا هو تصوير البيانات في أنجح صوره: جدول ضخم لا تستطيع قراءته، تحوّل إلى خريطة تقرؤها في ثوانٍ وتقرر بناء عليها: أذهب الآن أم أنتظر؟ أي مقهى أختار؟ لاحظ أن الخريطة لا تعرض كل البيانات، بل تختار ما يخدم قرارك وتخفي الباقي حتى تطلبه بالنقر."
+  ],
+  "en": {
+   "concept": [
+    "Google Maps is not a picture; it is drawn data. The pin is a place record with coordinates, the stars average thousands of ratings, the distance is computed from your location, the travel time is estimated from current road speeds, and road color encodes traffic.",
+    "This is data visualization at its best: a huge table you could never read becomes a map you read in seconds and decide from. The map shows only what serves your decision and hides the rest until you tap."
+   ],
+   "goal": "See the map as data visualization and name the data behind each element",
+   "how": [
+    "Find the pins and traffic colors",
+    "Tap a place and read its card: rating, distance, arrival time, hours",
+    "For each element ask what data sits behind it",
+    "Notice what the map hides: not every restaurant at once"
+   ],
+   "limits": "The map shows what the company chooses, and ranking may reflect ads. Visualization is always a selection.",
+   "quizOptions": [
+    "Its data is incomplete",
+    "Showing everything overwhelms the eye; good visualization selects what serves the decision",
+    "The screen is small",
+    "Places change every minute"
+   ],
+   "quizQ": "Why doesn't the map show all places and data at once?",
+   "quizWhy": "Reducing visual load is a core principle: show what serves the question, details on demand.",
+   "task": "In the map above, what data is the red road color built on?",
+   "visualCaption": "A drawn map in the style of Google Maps. A diagram, not a screenshot.",
+   "why": "The map proves good visualization is not decoration; it compresses thousands of records into one decision-ready image."
+  },
+  "enTitle": "Google Maps: data displayed before your eyes",
+  "goal": "أن ترى الخريطة بوصفها تصويرًا للبيانات، وتسمّي البيانات المخفية خلف كل عنصر فيها",
+  "how": [
+   "افتح الخريطة وحدّد: أين الدبابيس؟ وأين ألوان الازدحام؟",
+   "انقر مكانًا واقرأ بطاقته: تقييم، مسافة، وقت وصول، ساعات عمل",
+   "اسأل عن كل عنصر: ما البيانات خلفه؟ ومن سجّلها؟",
+   "لاحظ ما أخفته الخريطة: لا ترى كل مطعم في المدينة دفعة واحدة"
+  ],
+  "id": "data-3",
+  "limits": "الخريطة تعرض ما اختارته الشركة أن تعرضه، وترتيب النتائج قد يتأثر بالإعلانات. التصوير دائمًا اختيار، وليس الحقيقة كاملة.",
+  "mins": 7,
+  "quiz": {
+   "answer": 1,
+   "options": [
+    "لأن بياناتها ناقصة",
+    "لأن عرض الكل يربك العين؛ التصوير الجيد يختار ما يخدم القرار ويخفي الباقي حتى يُطلب",
+    "لأن الشاشة صغيرة فقط",
+    "لأن الأماكن تتغير كل دقيقة"
+   ],
+   "q": "لماذا لا تعرض الخريطة كل الأماكن والبيانات دفعة واحدة؟",
+   "why": "تقليل الحمل على العين مبدأ أساسي: اعرض ما يخدم السؤال، واجعل التفاصيل عند الطلب."
+  },
+  "task": {
+   "answer": 2,
+   "feedback": "اللون اختصار لبيانات سرعة متدفقة؛ قيمة رقمية كاملة تحوّلت إلى لون تقرؤه دون تفكير.",
+   "kind": "choice",
+   "model": "سرعات السيارات والهواتف على الطريق لحظة بلحظة.",
+   "options": [
+    "عدد المطاعم القريبة من الطريق",
+    "لون اختاره مصمم الخريطة للزينة",
+    "سرعات هواتف وسيارات كثيرة على هذا الجزء من الطريق الآن"
+   ],
+   "prompt": "في الخريطة أعلاه، ما البيانات التي بُني عليها لون الطريق الأحمر؟"
+  },
+  "title": "خرائط Google: بيانات تُعرَض أمامك",
+  "unit": "الأساس",
+  "visual": {
+   "caption": "خريطة مرسومة على هيئة خرائط Google: بحث وفئات ودبابيس وازدحام وبطاقة مكان. مخطط توضيحي لا لقطة شاشة.",
+   "type": "map",
+   "verdict": "كل عنصر هنا بيانات: الدبوس موقع، والنجوم متوسط تقييمات، ولون الطريق سرعة السيارات الآن، والبطاقة ملخص سجل كامل. قرارك يُبنى على تصوير، لا على جدول."
+  },
+  "why": "الخريطة تثبت أن التصوير الجيد ليس زخرفة؛ إنه اختصار آلاف السجلات في صورة واحدة تجيب عن سؤالك قبل أن تطرحه."
+ },
+ {
+  "concept": [
+   "الجدول هو الشكل الأساسي الذي تعيش فيه البيانات. كل صف فيه سجل واحد كامل: طلب واحد أو طالب واحد أو يوم واحد. وكل عمود صفة واحدة تتكرر في كل الصفوف: المدينة، أو المنتج، أو المبلغ. وتقاطع الصف والعمود «خلية» تحمل قيمة واحدة فقط. عنوان العمود في الصف الأول يسمّي الصفة، وبدونه تصبح الأرقام بلا معنى.",
+   "حين يلتزم الجدول بهذا الشكل يصبح جاهزًا لكل أداة: Excel يفلتره ويلخّصه، وPower BI يرسمه. وأكثر مشاكل البيانات تبدأ حين يختل الشكل: قيمتان في خلية واحدة، أو عناوين مدمجة، أو صفوف فارغة في المنتصف."
+  ],
+  "en": {
+   "concept": [
+    "The table is where data lives. Each row is one complete record: one order, one student, one day. Each column is one attribute repeated across rows, and their intersection, a cell, holds exactly one value. The header row names each attribute; without it numbers lose meaning.",
+    "When a table keeps this shape, every tool can work with it: Excel filters and summarizes it, Power BI charts it. Most data problems start when the shape breaks: two values in one cell, merged headers, blank rows."
+   ],
+   "goal": "Read any table confidently: a row per record, a column per attribute, a cell per value",
+   "how": [
+    "Read column headers before any number",
+    "Read one row as a full sentence about one record",
+    "Pick a cell and ask its attribute and record",
+    "Check each cell holds one value only"
+   ],
+   "limits": "A table without headers or units is incomplete however correct its numbers are.",
+   "quizOptions": [
+    "The table is long",
+    "The font is small",
+    "No problem",
+    "The cell holds two values, so tools cannot filter or aggregate it correctly"
+   ],
+   "quizQ": "A sales table has a cell containing “Makkah / Jeddah” together. What is the problem?",
+   "quizWhy": "One value per cell, or filtering and aggregation break.",
+   "task": "In the table above, the highlighted cell is 45. Which sentence is correct?",
+   "visualCaption": "An orders table in Excel: headers first, each row an order, the highlighted cell one value.",
+   "why": "Understanding table shape lets you read any data you receive without fear of its size."
+  },
+  "enTitle": "Row, column, cell: the shape of a table",
+  "goal": "أن تقرأ أي جدول بثقة: صف لسجل، وعمود لصفة، وخلية لقيمة واحدة",
+  "how": [
+   "اقرأ عناوين الأعمدة أولًا قبل أي رقم",
+   "اقرأ صفًا واحدًا كجملة كاملة عن سجل واحد",
+   "حدّد خلية واسأل: ما صفتها؟ ولأي سجل تنتمي؟",
+   "تأكد أن كل خلية تحمل قيمة واحدة فقط"
+  ],
+  "id": "data-4",
+  "limits": "جدول بلا عناوين أعمدة أو بوحدات غير مذكورة (ريال أم دولار؟) جدول ناقص مهما كانت أرقامه صحيحة.",
+  "mins": 6,
+  "quiz": {
+   "answer": 3,
+   "options": [
+    "الجدول طويل",
+    "الخط صغير",
+    "لا مشكلة",
+    "الخلية تحمل قيمتين، فلن تستطيع الأدوات فلترتها أو تجميعها بصورة صحيحة"
+   ],
+   "q": "وصلك جدول مبيعات فيه خلية مكتوب فيها «مكة / جدة» معًا. ما المشكلة؟",
+   "why": "قاعدة الجدول السليم: قيمة واحدة في كل خلية، وإلا اختل الفلتر والتجميع."
+  },
+  "task": {
+   "answer": 0,
+   "feedback": "معنى الخلية من تقاطع صفها وعمودها: صف الطلب الأول وعمود المبلغ.",
+   "kind": "choice",
+   "model": "مبلغ طلب القهوة في مكة في يناير 45 ريالًا.",
+   "options": [
+    "مبلغ طلب القهوة في مكة في يناير هو 45 ريالًا",
+    "مجموع مبيعات المقهى كلها 45 ريالًا",
+    "عدد طلبات مكة 45 طلبًا"
+   ],
+   "prompt": "في الجدول أعلاه، الخلية المظللة 45. ما الجملة الصحيحة عنها؟"
+  },
+  "title": "الصف والعمود والخلية: شكل الجدول",
+  "unit": "الأساس",
+  "visual": {
+   "caption": "جدول طلبات داخل ورقة Excel: عناوين في الصف الأول، وكل صف طلب، والخلية المظللة قيمة واحدة.",
+   "cellRef": "D2",
+   "formula": "45",
+   "head": [
+    "المدينة",
+    "المنتج",
+    "الشهر",
+    "المبلغ (ر.س)"
+   ],
+   "highlight": [
+    [
+     0,
+     3
+    ]
+   ],
+   "rows": [
+    [
+     "مكة",
+     "قهوة",
+     "يناير",
+     45
+    ],
+    [
+     "جدة",
+     "حلى",
+     "فبراير",
+     55
+    ],
+    [
+     "الرياض",
+     "شاي",
+     "يناير",
+     30
+    ],
+    [
+     "مكة",
+     "قهوة",
+     "مارس",
+     52
+    ]
+   ],
+   "type": "sheet",
+   "verdict": "الخلية D2 قيمتها 45، ومعناها يأتي من عمودها «المبلغ» وصفها «طلب مكة في يناير». القيمة وحدها صامتة، وموضعها في الجدول هو ما ينطقها."
+  },
+  "why": "من يفهم شكل الجدول يستطيع قراءة أي بيانات تصله: كشف درجات، أو مبيعات، أو نتائج استبيان، دون خوف من حجمها."
+ },
+ {
+  "concept": [
+   "ليست كل القيم سواء. البيانات الرقمية تقيس مقدارًا: المبلغ 45، والعمر 20، والحرارة 38؛ يجوز جمعها وحساب متوسطها. والبيانات الفئوية تسمّي مجموعة: المدينة «مكة»، والمنتج «قهوة»، والتقدير «جيد»؛ يجوز عدّها ومقارنة تكرارها، ولا معنى لمتوسطها. والتاريخ نوع خاص: يرتّب الأحداث على خط زمني، والفرق بين تاريخين مدة.",
+   "التصنيف يقرر كل ما بعده: أي حساب يجوز، وأي رسم يناسب. متوسط «المدينة» عبث، ومجموع «أرقام الجوال» عبث رغم أنها أرقام في الشكل؛ فهي معرّفات لا مقادير. اسأل دائمًا: هل هذه القيمة مقدار يُقاس، أم اسم مجموعة، أم لحظة زمنية؟"
+  ],
+  "en": {
+   "concept": [
+    "Numeric data measures an amount: amount 45, age 20; it can be summed and averaged. Categorical data names a group: city, product, grade; it can be counted, never averaged. Dates order events on a timeline.",
+    "Classification decides everything after it: which calculations are valid and which chart fits. Averaging city is nonsense, and so is summing phone numbers; they are identifiers, not amounts."
+   ],
+   "goal": "Classify any column as numeric, categorical, or date, and know what math each allows",
+   "how": [
+    "Ask of each column: amount, group, or date?",
+    "Numeric: sum, average, highest, lowest",
+    "Categorical: counts, shares, most frequent",
+    "Date: order and change over time"
+   ],
+   "limits": "Some categories are ordered, like grades; order matters in display, but they are still categories.",
+   "quizOptions": [
+    "Count orders per city and compare",
+    "Highest city numerically",
+    "Average city",
+    "Sum of cities"
+   ],
+   "quizQ": "Which operation makes sense on a “city” column?",
+   "quizWhy": "Categories are counted and compared by frequency.",
+   "task": "A “mobile number” column in a customers table. What is its correct type?",
+   "visualCaption": "Order-table columns classified, with the math each allows.",
+   "why": "Most beginner errors are computing what should not be computed: averaging categories or line-charting unordered cities."
+  },
+  "enTitle": "Data types: numeric, categorical, date",
+  "goal": "أن تصنّف أي عمود إلى رقمي أو فئوي أو تاريخ، وتعرف ما يجوز حسابه على كل نوع",
+  "how": [
+   "انظر إلى العمود واسأل: مقدار أم مجموعة أم تاريخ؟",
+   "للرقمي: فكّر في المجموع والمتوسط والأعلى والأدنى",
+   "للفئوي: فكّر في العدّ والنسبة والأكثر تكرارًا",
+   "للتاريخ: فكّر في الترتيب والتغير عبر الزمن"
+  ],
+  "id": "data-5",
+  "limits": "بعض الفئات مرتبة بطبيعتها مثل التقدير (ممتاز، جيد، مقبول)؛ ترتيبها مهم في العرض، لكنها تبقى فئات لا أرقامًا تُجمع.",
+  "mins": 7,
+  "quiz": {
+   "answer": 0,
+   "options": [
+    "عدّ الطلبات في كل مدينة ومقارنتها",
+    "أعلى مدينة رقميًا",
+    "متوسط المدن",
+    "مجموع المدن"
+   ],
+   "q": "أي عملية ذات معنى على عمود «المدينة»؟",
+   "why": "الفئات تُعدّ وتُقارن تكراراتها؛ لا متوسط ولا مجموع لأسماء المجموعات."
+  },
+  "task": {
+   "answer": 1,
+   "feedback": "الشكل الرقمي لا يعني مقدارًا. رقم الجوال اسم مكتوب بأرقام، وحساب متوسطه بلا معنى.",
+   "kind": "choice",
+   "model": "معرّف فئوي لا يُجمع ولا يُحسب متوسطه.",
+   "options": [
+    "تاريخ",
+    "فئوي/معرّف: يسمّي عميلًا ولا يقيس مقدارًا، فلا يُجمع ولا يُتوسّط",
+    "رقمي، فيجوز حساب متوسط أرقام الجوال"
+   ],
+   "prompt": "عمود «رقم الجوال» في جدول عملاء. ما تصنيفه الصحيح؟"
+  },
+  "title": "أنواع البيانات: رقمية وفئوية وتاريخ",
+  "unit": "الأساس",
+  "visual": {
+   "caption": "أعمدة جدول الطلبات مصنّفة، وما يجوز حسابه على كل عمود.",
+   "head": [
+    "العمود",
+    "نوعه",
+    "مثال",
+    "ما يجوز حسابه"
+   ],
+   "rows": [
+    [
+     "المدينة",
+     "فئوي",
+     "مكة",
+     "عدّ الطلبات لكل مدينة"
+    ],
+    [
+     "المنتج",
+     "فئوي",
+     "قهوة",
+     "الأكثر مبيعًا"
+    ],
+    [
+     "الشهر",
+     "تاريخ",
+     "يناير",
+     "التغير عبر الزمن"
+    ],
+    [
+     "المبلغ",
+     "رقمي",
+     "45 ر.س",
+     "المجموع والمتوسط"
+    ]
+   ],
+   "type": "table",
+   "verdict": "نوع العمود يفتح بابًا ويغلق آخر: المبلغ يُجمع، والمدينة تُعدّ، والشهر يُرتّب. ابدأ بالتصنيف قبل أي حساب أو رسم."
+  },
+  "why": "أكثر أخطاء المبتدئين ليست في الحساب بل في حساب ما لا يجوز: متوسط فئات، أو رسم خطي لمدن لا ترتيب بينها."
+ },
+ {
+  "concept": [
+   "المتغير هو الصفة التي تسجّلها وتتغير من سجل لآخر: درجة الطالب، أو مبلغ الطلب، أو المدينة. والملاحظة قيمة واحدة مسجّلة لهذا المتغير: درجة طالب بعينه 87، أو مبلغ طلب بعينه 45. والتكرار عدد مرات ظهور قيمة أو فئة: ظهرت «قهوة» في 5 طلبات من 12، وظهرت الدرجة 87 عند ثلاثة طلاب.",
+   "بهذه الكلمات الثلاث تصف أي جدول: متغيراته أعمدته، وملاحظاته خلاياه، وتكراراته أول ملخص تنظر إليه. وحين تسأل «كيف تتوزع الدرجات؟» فأنت تسأل عن تكرار كل مدى من القيم، وهو سؤال سترسمه لاحقًا بمدرج تكراري."
+  ],
+  "en": {
+   "concept": [
+    "A variable is an attribute you record that changes across records: exam score, order amount, city. An observation is one recorded value of it. Frequency is how many times a value or category appears.",
+    "With these words you can describe any table: variables are its columns, observations its cells, frequencies its first summary. Asking how scores are distributed is asking about frequencies across ranges."
+   ],
+   "goal": "Use three words that unlock any analysis: variable, observation, frequency",
+   "how": [
+    "Name the order table variables",
+    "Pick one observation with its variable and value",
+    "Count each product's frequency in 12 orders",
+    "Turn frequency into a share: 5 of 12 is about 42%"
+   ],
+   "limits": "Raw frequency misleads when group sizes differ; compare shares then.",
+   "quizOptions": [
+    "Study hours and score",
+    "None",
+    "The count 30",
+    "The students"
+   ],
+   "quizQ": "You recorded study hours and scores for 30 students. What are the variables?",
+   "quizWhy": "A variable is a recorded attribute that varies across records.",
+   "task": "In the frequency chart above, what share of the 12 orders is coffee?",
+   "visualCaption": "Product frequencies in 12 orders.",
+   "why": "These are the vocabulary of the data visualization course itself."
+  },
+  "enTitle": "Variable, observation, frequency",
+  "goal": "أن تستخدم ثلاث كلمات تفتح لك أي تحليل: متغير، وملاحظة، وتكرار",
+  "how": [
+   "سمِّ متغيرات جدول الطلبات: مدينة، منتج، شهر، مبلغ",
+   "اختر ملاحظة واحدة وقل قيمتها ومتغيرها",
+   "عدّ تكرار كل منتج في الطلبات الاثني عشر",
+   "حوّل التكرار إلى نسبة: 5 من 12 تعني نحو 42٪"
+  ],
+  "id": "data-6",
+  "limits": "التكرار وحده لا يكفي للمقارنة بين مجموعات مختلفة الحجم؛ قارن بالنسب حين تختلف الأحجام.",
+  "mins": 6,
+  "quiz": {
+   "answer": 0,
+   "options": [
+    "ساعات المذاكرة والدرجة: صفتان تتغيران من طالب لآخر",
+    "لا متغيرات",
+    "عدد الطلاب 30",
+    "الطلاب أنفسهم"
+   ],
+   "q": "سجّلت ساعات مذاكرة 30 طالبًا ودرجاتهم. ما المتغيرات هنا؟",
+   "why": "المتغير صفة مسجّلة تتغير قيمتها بين السجلات؛ هنا صفتان لكل طالب."
+  },
+  "task": {
+   "answer": 1,
+   "feedback": "التكرار 6 من أصل 12 يساوي النصف. النسبة تجعل التكرار قابلًا للمقارنة.",
+   "kind": "choice",
+   "model": "50٪.",
+   "options": [
+    "6٪",
+    "50٪ لأنها 6 من 12",
+    "25٪"
+   ],
+   "prompt": "في رسم التكرار أعلاه، ما نسبة طلبات القهوة من مجموع 12 طلبًا؟"
+  },
+  "title": "المتغير والملاحظة والتكرار",
+  "unit": "الأساس",
+  "visual": {
+   "caption": "تكرار المنتجات في 12 طلبًا: كل عمود عدد مرات ظهور منتج.",
+   "chartTitle": "عدد الطلبات حسب المنتج",
+   "highlight": 0,
+   "kind": "bar",
+   "labels": [
+    "قهوة",
+    "حلى",
+    "شاي"
+   ],
+   "type": "chart",
+   "values": [
+    6,
+    3,
+    3
+   ],
+   "verdict": "القهوة تظهر في نصف الطلبات. هذا ملخص بالتكرار: لم نغيّر البيانات، بل عددنا ظهور كل فئة فرأينا النمط."
+  },
+  "why": "هذه مفردات مقرر تصوير البيانات نفسه؛ بها تقرأ أي وصف لبيانات وتفهم ماذا سيُرسَم ولماذا."
+ },
+ {
+  "concept": [
+   "البيانات الواقعية ناقصة دائمًا تقريبًا. قيمة مفقودة: مبلغ فارغ لأن الموظف نسي إدخاله. سجل مكرر: الطلب نفسه أُدخل مرتين فيتضخم المجموع. وقيمة خاطئة: مدينة مكتوبة «مكه» مرة و«مكة» مرة فتُحسب مدينتين، أو مبلغ 450 بدل 45 بخطأ صفر زائد. كل مشكلة من هذه تنتقل بصمت إلى الرسم النهائي إن لم تُصلح.",
+   "لذلك يبدأ العمل الحقيقي بالتنظيف لا بالرسم: تبحث عن الفراغات والتكرار واختلاف الكتابة والقيم المستحيلة، وتقرر لكل واحدة: تُصحَّح من المصدر، أو تُحذف، أو تُترك مع التنبيه. رسم جميل لبيانات فاسدة أخطر من جدول صادق، لأنه يقنع بثقة وهو مخطئ."
+  ],
+  "en": {
+   "concept": [
+    "Real data is almost always imperfect: a missing amount, a duplicated order inflating totals, a city spelled two ways counted as two cities, or 450 typed instead of 45. Each problem silently flows into the final chart if unfixed.",
+    "Real work starts with cleaning, not charting: find blanks, duplicates, spelling variants, and impossible values, then fix, drop, or flag each. A beautiful chart of corrupt data is more dangerous than an honest table."
+   ],
+   "goal": "Spot three problems that ruin any analysis before you calculate",
+   "how": [
+    "Count blank cells per column",
+    "Look for fully identical rows",
+    "Unify category spelling",
+    "Check outliers ten times the usual"
+   ],
+   "limits": "Do not delete an odd value just for being odd; verify at the source and document deletions.",
+   "quizOptions": [
+    "Verify at the source: typo or a real group order",
+    "Chart it as-is",
+    "Divide by ten",
+    "Delete it now"
+   ],
+   "quizQ": "One coffee order shows 4,500 riyals while others are around 45. First correct step?",
+   "quizWhy": "Outliers are verified before deletion or acceptance.",
+   "task": "In the table above, if you sum amounts as-is, what error is certain?",
+   "visualCaption": "An orders table with three problems: missing amount, duplicate, two spellings.",
+   "why": "A decision built on duplicated totals or a split city is wrong however convincing the chart looks."
+  },
+  "enTitle": "Data quality: missing, duplicate, wrong",
+  "goal": "أن تكتشف ثلاث مشاكل تفسد أي تحليل قبل أن تبدأ الحساب",
+  "how": [
+   "ابحث عن الخلايا الفارغة في كل عمود وعدّها",
+   "ابحث عن صفوف متطابقة تمامًا فقد تكون تكرارًا",
+   "وحّد كتابة الفئات: «مكة» لا «مكه» و«مكة المكرمة»",
+   "افحص القيم الشاذة: مبلغ أكبر بعشرة أضعاف من المعتاد"
+  ],
+  "id": "data-7",
+  "limits": "لا تحذف قيمة شاذة لمجرد غرابتها؛ قد تكون حقيقية ومهمة. تحقق من المصدر أولًا، ووثّق ما حذفته ولماذا.",
+  "mins": 7,
+  "quiz": {
+   "answer": 0,
+   "options": [
+    "تحقق من المصدر: قد يكون خطأ إدخال أو طلبًا جماعيًا حقيقيًا",
+    "ارسمه كما هو دون انتباه",
+    "قسّمه على عشرة",
+    "احذفه فورًا"
+   ],
+   "q": "ظهر مبلغ 4,500 ريال لطلب قهوة واحد وبقية الطلبات حول 45. أول خطوة صحيحة؟",
+   "why": "القيمة الشاذة تُفحص من مصدرها قبل حذفها أو قبولها."
+  },
+  "task": {
+   "answer": 1,
+   "feedback": "التكرار يضخّم والمفقود ينقّص؛ المجموع قبل التنظيف رقم لا يُوثق به.",
+   "kind": "choice",
+   "model": "التكرار محسوب مرتين والمفقود غير محسوب.",
+   "options": [
+    "لا خطأ",
+    "طلب الرياض حُسب مرتين لأنه مكرر، والمبلغ المفقود غائب عن المجموع",
+    "المجموع أكبر من اللازم بسبب القهوة"
+   ],
+   "prompt": "في الجدول أعلاه، لو جمعت المبالغ كما هي، ما الخطأ المؤكد في المجموع؟"
+  },
+  "title": "جودة البيانات: مفقود ومكرر وخاطئ",
+  "unit": "الأساس",
+  "visual": {
+   "caption": "جدول طلبات فيه ثلاث مشاكل: مبلغ مفقود، وطلب مكرر، ومدينة بكتابتين.",
+   "head": [
+    "المدينة",
+    "المنتج",
+    "الشهر",
+    "المبلغ (ر.س)"
+   ],
+   "rows": [
+    [
+     "مكة",
+     "قهوة",
+     "يناير",
+     45
+    ],
+    [
+     "مكه",
+     "حلى",
+     "يناير",
+     60
+    ],
+    [
+     "جدة",
+     "قهوة",
+     "فبراير",
+     "—"
+    ],
+    [
+     "الرياض",
+     "شاي",
+     "فبراير",
+     30
+    ],
+    [
+     "الرياض",
+     "شاي",
+     "فبراير",
+     30
+    ]
+   ],
+   "type": "table",
+   "verdict": "قبل أي مجموع: وحّد «مكه» مع «مكة»، واحذف التكرار، واسأل عن المبلغ المفقود. ثلاث دقائق تنظيف تحمي كل ما بعدها."
+  },
+  "why": "قرار مبني على مجموع مضخّم بالتكرار أو مدينة مقسومة على كتابتين قرار خاطئ، مهما بدا الرسم مقنعًا."
+ },
+ {
+  "concept": [
+   "رحلة البيانات خمس محطات: تُجمَع، ثم تُنظَّف، ثم تُحلَّل وتُلخَّص، ثم تُعرَض بصريًا، ثم يُتخذ قرار. الحاسوب يتفوق في المحطات الأولى: يعالج ملايين السجلات ويفلتر ويحسب في لحظة. والإنسان يتفوق في الأخيرة: يفهم السياق، ويشك في النتيجة الغريبة، ويقرر ما يستحق الفعل. بقاء الإنسان داخل هذه الحلقة، لا متفرجًا في نهايتها، هو ما يجعل التصوير أداة تفكير لا آلة إجابات.",
+   "حين يعرض التطبيق «ازدحام شديد» فالحاسوب حسب السرعات، لكن قرارك أنت: تخرج الآن أم تنتظر؟ وحين تقول لوحة المبيعات «جدة تراجعت» فالحاسوب لخّص، لكن تفسير التراجع وعلاجُه حكم بشري يحتاج معرفة بالسوق والموسم."
+  ],
+  "en": {
+   "concept": [
+    "Data travels five stations: collected, cleaned, analyzed, visualized, then a decision. Computers excel early: millions of records filtered and computed instantly. Humans excel at the end: context, skepticism, and deciding what deserves action. Keeping the human in the loop makes visualization a thinking tool, not an answer machine.",
+    "When the app says heavy traffic, the computer computed speeds, but leaving now or waiting is your call. When a dashboard says Jeddah dropped, explaining and fixing it needs human knowledge of market and season."
+   ],
+   "goal": "Map the journey from collection to decision and locate human judgment in it",
+   "how": [
+    "Name the five stations for an example you know",
+    "Mark what the computer does: collect, compute, filter, display",
+    "Mark what the human does: question, interpret, doubt, decide",
+    "At each result ask whether it makes sense in reality"
+   ],
+   "limits": "Full automation without human review is risky when data is incomplete or conditions change.",
+   "quizOptions": [
+    "Doubt strange results",
+    "Process millions of records fast",
+    "Make the final decision",
+    "Understand market context"
+   ],
+   "quizQ": "What does the computer do better than the human in this journey?",
+   "quizWhy": "Computers for scale and speed, humans for meaning and judgment.",
+   "task": "A sales dashboard shows Jeddah down 30% in a week. Which action keeps the human in the loop?",
+   "visualCaption": "The data journey from collection to decision.",
+   "why": "Whoever thinks the tool decides surrenders judgment to a possibly incomplete number."
+  },
+  "enTitle": "From data to decision: human in the loop",
+  "goal": "أن ترسم رحلة البيانات من الجمع إلى القرار، وتحدد موضع حكم الإنسان فيها",
+  "how": [
+   "سمِّ المحطات الخمس لأي مثال تعرفه",
+   "حدّد ما يفعله الحاسوب: جمع وحساب وفلترة وعرض",
+   "حدّد ما يفعله الإنسان: سؤال وتفسير وشك وقرار",
+   "عند كل نتيجة اسأل: هل يعقل هذا في الواقع؟"
+  ],
+  "id": "data-8",
+  "limits": "الأتمتة الكاملة بلا مراجعة بشرية خطرة حين تكون البيانات ناقصة أو الظروف متغيرة؛ السرعة لا تعوّض الحكم.",
+  "mins": 6,
+  "quiz": {
+   "answer": 1,
+   "options": [
+    "الشك في النتائج الغريبة",
+    "معالجة ملايين السجلات والفلترة والحساب بسرعة",
+    "اتخاذ القرار النهائي",
+    "فهم سياق السوق"
+   ],
+   "q": "ما الذي يجيده الحاسوب في رحلة البيانات أكثر من الإنسان؟",
+   "why": "الحاسوب للحجم والسرعة، والإنسان للمعنى والحكم."
+  },
+  "task": {
+   "answer": 1,
+   "feedback": "الرقم بداية سؤال لا نهايته؛ السياق والتحقق حكم بشري لا تقوم به الأداة.",
+   "kind": "choice",
+   "model": "التحقق من السياق والبيانات قبل أي قرار.",
+   "options": [
+    "تجاهل اللوحة نهائيًا",
+    "التحقق: هل نقصت البيانات؟ هل كان هناك إغلاق مؤقت أو موسم؟ ثم القرار",
+    "إغلاق فرع جدة فورًا لأن الرقم قال ذلك"
+   ],
+   "prompt": "لوحة مبيعات أظهرت تراجع جدة 30٪ في أسبوع. ما التصرف الذي يبقي الإنسان في الحلقة؟"
+  },
+  "title": "من البيانات إلى قرار: الإنسان في الحلقة",
+  "unit": "الأساس",
+  "visual": {
+   "caption": "رحلة البيانات من الجمع إلى القرار، وموضع الإنسان فيها.",
+   "steps": [
+    {
+     "d": "تسجيل من مصادر مختلفة",
+     "t": "جمع"
+    },
+    {
+     "d": "مفقود ومكرر وخاطئ",
+     "t": "تنظيف"
+    },
+    {
+     "d": "تجميع ومقارنة وتلخيص",
+     "t": "تحليل"
+    },
+    {
+     "d": "رسم أو خريطة أو لوحة",
+     "t": "عرض بصري"
+    },
+    {
+     "d": "حكم الإنسان وفعله",
+     "t": "قرار"
+    }
+   ],
+   "type": "flow",
+   "verdict": "الحاسوب يختصر الطريق إلى النتيجة، والإنسان يقرر ماذا تعني وماذا يفعل بها. أخرج الإنسان من الحلقة تخسر المعنى."
+  },
+  "why": "من يظن أن الأداة تقرر عنه يسلّم حكمه لرقم قد يكون ناقصًا أو مضللًا؛ ومن يعرف موضعه في الحلقة يستخدم الأداة ويبقى صاحب القرار."
+ },
+ {
+  "concept": [
+   "الجدول دقيق لكنه بطيء على العين: لتعرف اتجاه المبيعات عبر ستة أشهر تقرأ ستة أرقام وتقارنها في ذهنك واحدًا واحدًا. الرسم ينقل هذا العمل إلى العين: الخط الصاعد يُرى دفعة واحدة، والهبوط المفاجئ يقفز أمامك، والقيمة الشاذة تبرز بلا بحث. لهذا يقال إن التصوير تفكير بالعين بدل الحساب الذهني المتسلسل.",
+   "لكن الرسم لا يلغي الجدول؛ فحين تحتاج القيمة الدقيقة لشهر بعينه ترجع إلى الرقم. القاعدة العملية: الرسم للنمط والاتجاه والمقارنة، والجدول للقيمة الدقيقة والمراجعة. وأفضل العروض تجمعهما: رسم يكشف، وجدول أو تسميات تؤكد."
+  ],
+  "en": {
+   "concept": [
+    "Tables are precise but slow: to see a six-month trend you read six numbers and compare mentally one by one. A chart moves that work to the eye: the rising line is seen at once, the sudden dip jumps out. Visualization is thinking with the eye instead of serial mental arithmetic.",
+    "Charts do not replace tables; exact values still come from numbers. The practical rule: charts for pattern and comparison, tables for exact values and audit. The best displays combine both."
+   ],
+   "goal": "See how a table hides a pattern a chart reveals in a second",
+   "how": [
+    "Try describing the trend from numbers alone",
+    "Look at the line and describe it in one sentence",
+    "Find the month that broke the pattern",
+    "Ask which question the chart answers and which needs the table"
+   ],
+   "limits": "Charts summarize and hide detail; do not rely on them alone when the exact value is the decision.",
+   "quizOptions": [
+    "Very large data",
+    "Always",
+    "Seeing the general trend",
+    "Needing one exact value for audit"
+   ],
+   "quizQ": "When is a table better than a chart?",
+   "quizWhy": "Charts for pattern, tables for exact values.",
+   "task": "From the chart above, which description of the sales trend is most accurate?",
+   "visualCaption": "Six months of sales: the pattern is seen before it is computed.",
+   "why": "One average can hide very different stories; only the chart shows the difference."
+  },
+  "enTitle": "Why isn't the table enough?",
+  "goal": "أن ترى بنفسك كيف يخفي الجدول نمطًا يكشفه الرسم في ثانية",
+  "how": [
+   "اقرأ أرقام الأشهر الستة في الرسم وحاول وصف الاتجاه من الأرقام وحدها",
+   "انظر إلى الخط وصف الاتجاه في جملة واحدة",
+   "حدّد الشهر الشاذ الذي كسر النمط",
+   "اسأل: أي سؤال يجيب عنه الرسم؟ وأي سؤال يحتاج الجدول؟"
+  ],
+  "id": "data-9",
+  "limits": "الرسم يلخّص فيخفي تفاصيل؛ لا تعتمد عليه وحده حين تكون القيمة الدقيقة هي القرار، كالمبالغ المالية الرسمية.",
+  "mins": 6,
+  "quiz": {
+   "answer": 3,
+   "options": [
+    "حين البيانات كثيرة جدًا",
+    "دائمًا",
+    "حين تريد رؤية الاتجاه العام",
+    "حين تحتاج قيمة دقيقة بعينها للمراجعة أو الاعتماد الرسمي"
+   ],
+   "q": "متى يكون الجدول أفضل من الرسم؟",
+   "why": "الرسم للنمط، والجدول للقيمة الدقيقة."
+  },
+  "task": {
+   "answer": 0,
+   "feedback": "الاتجاه العام صاعد والقمم والقيعان الصغيرة ظاهرة؛ وصف لا تمنحه قراءة الأرقام منفردة بهذه السرعة.",
+   "kind": "choice",
+   "model": "تصعد عمومًا مع تراجعين بسيطين.",
+   "options": [
+    "تصعد عمومًا من 18 إلى نحو 30 مع تراجعين بسيطين في مارس ويونيو",
+    "تهبط باستمرار",
+    "ثابتة تمامًا طوال الأشهر"
+   ],
+   "prompt": "من الرسم أعلاه، أي وصف أدق لاتجاه المبيعات؟"
+  },
+  "title": "لماذا لا يكفي الجدول؟",
+  "unit": "الأساس",
+  "visual": {
+   "caption": "مبيعات ستة أشهر (بآلاف الريالات): النمط يُرى قبل أن يُحسب.",
+   "chartTitle": "المبيعات الشهرية",
+   "kind": "line",
+   "labels": [
+    "يناير",
+    "فبراير",
+    "مارس",
+    "أبريل",
+    "مايو",
+    "يونيو"
+   ],
+   "type": "chart",
+   "values": [
+    18,
+    22,
+    20,
+    27,
+    31,
+    29
+   ],
+   "verdict": "من الأرقام وحدها تحتاج جهدًا لتقول «تصعد مع هبوطين صغيرين». الخط قالها في نظرة. هذا عمل التصوير: نقل المقارنة من الذهن إلى العين."
+  },
+  "why": "متوسط واحد قد يخفي قصصًا مختلفة تمامًا؛ مجموعتان لهما المتوسط نفسه قد تكون إحداهما مستقرة والأخرى متقلبة بعنف، ولا يظهر الفرق إلا بالرسم."
+ },
+ {
+  "concept": [
+   "قبل اختيار الرسم اسأل ثلاثة أسئلة. ماذا عندي؟ نوع البيانات وحجمها: فئات أم أرقام أم تواريخ، وكم سجلًا. ولماذا أعرض؟ المهمة المطلوبة: مقارنة بين مدن، أم اتجاه عبر الزمن، أم توزيع درجات، أم علاقة بين متغيرين. وكيف أعرض؟ نوع الرسم الذي يخدم المهمة: أعمدة للمقارنة، وخط للزمن، ومدرج للتوزيع. ترتيب الأسئلة مهم: من يبدأ بـ«كيف» يختار رسمًا جميلًا قد لا يجيب عن شيء.",
+   "مثال: عندك طلبات بمدينة ومنتج ومبلغ وشهر (ماذا)، وتريد معرفة أي مدينة تبيع أكثر (لماذا: مقارنة)، فالجواب أعمدة مرتبة من الأعلى (كيف). لو تغيرت المهمة إلى «كيف تغيرت المبيعات عبر الأشهر؟» لتغير الرسم إلى خط، والبيانات نفسها لم تتغير."
+  ],
+  "en": {
+   "concept": [
+    "Before choosing a chart ask three questions. What do I have? Data types and size. Why am I showing it? The task: comparison, trend, distribution, or relationship. How do I show it? The chart type serving the task. Order matters: starting with how picks a pretty chart that may answer nothing.",
+    "With orders by city, product, amount, and month, asking which city sells most is comparison, so sorted bars. Asking how sales changed over months makes it a line, with the same data."
+   ],
+   "goal": "Plan any visualization with three questions before opening a tool",
+   "how": [
+    "Write what: column types and record count",
+    "Write why in one sentence: comparison, trend, distribution, relationship",
+    "Choose how last: the chart serving the task",
+    "Check the chart answers the why at a glance"
+   ],
+   "limits": "One task may need several charts; spread them on a dashboard instead of crowding one chart.",
+   "quizOptions": [
+    "He should start with colors",
+    "Pie charts are always banned",
+    "He started with how before what and why",
+    "Nothing"
+   ],
+   "quizQ": "A colleague picked a pie chart because he likes it, then looked for data. What is wrong?",
+   "quizWhy": "Question and task first; chart type follows.",
+   "task": "You have 200 students' scores and want to know where they cluster: around 70 or 90? Task and chart?",
+   "visualCaption": "The planning frame: what, why, how.",
+   "why": "Most failed charts are not ugly; they answer a question nobody asked."
+  },
+  "enTitle": "Before charting: What? Why? How?",
+  "goal": "أن تخطط أي تصوير بثلاثة أسئلة قبل فتح أي أداة",
+  "how": [
+   "اكتب «ماذا»: أنواع أعمدتك وعدد سجلاتك",
+   "اكتب «لماذا» في جملة: مقارنة؟ اتجاه؟ توزيع؟ علاقة؟",
+   "اختر «كيف» آخرًا: الرسم الذي يخدم المهمة",
+   "تحقق: هل يجيب الرسم عن جملة «لماذا» في نظرة؟"
+  ],
+  "id": "data-10",
+  "limits": "قد تحتاج مهمة واحدة أكثر من رسم؛ لا تحشر كل الأسئلة في رسم واحد مزدحم، بل وزّعها على لوحة كما سترى في نهاية المسار.",
+  "mins": 7,
+  "quiz": {
+   "answer": 2,
+   "options": [
+    "كان يجب أن يبدأ بالألوان",
+    "الرسم الدائري ممنوع دائمًا",
+    "بدأ بـ«كيف» قبل «ماذا» و«لماذا»؛ الرسم يُختار آخرًا لخدمة المهمة",
+    "لا خطأ"
+   ],
+   "q": "بدأ زميلك باختيار رسم دائري لأنه يعجبه، ثم بحث له عن بيانات. ما الخطأ في الترتيب؟",
+   "why": "السؤال والمهمة أولًا، ونوع الرسم نتيجة لهما."
+  },
+  "task": {
+   "answer": 0,
+   "feedback": "سؤال «أين تتجمع القيم» مهمة توزيع، وأداتها المدرج التكراري الذي ستتعلمه في مسار التصوير.",
+   "kind": "choice",
+   "model": "توزيع بمدرج تكراري.",
+   "options": [
+    "توزيع، فمدرج تكراري لمديات الدرجات",
+    "مقارنة، فأعمدة لكل طالب",
+    "اتجاه، فخط زمني"
+   ],
+   "prompt": "عندك درجات 200 طالب وتريد أن تعرف أين تتجمع الدرجات: حول 70 أم 90؟ ما المهمة ونوع الرسم؟"
+  },
+  "title": "قبل الرسم: ماذا؟ لماذا؟ كيف؟",
+  "unit": "الأساس",
+  "visual": {
+   "caption": "إطار التخطيط قبل أي رسم: ماذا عندي، ولماذا أعرض، وكيف أعرض.",
+   "steps": [
+    {
+     "d": "أنواع البيانات وحجمها",
+     "t": "ماذا؟ What"
+    },
+    {
+     "d": "المهمة: مقارنة، اتجاه، توزيع، علاقة",
+     "t": "لماذا؟ Why"
+    },
+    {
+     "d": "نوع الرسم المناسب للمهمة",
+     "t": "كيف؟ How"
+    }
+   ],
+   "type": "flow",
+   "verdict": "البيانات نفسها ترسم أعمدة لسؤال المقارنة وخطًا لسؤال الاتجاه. السؤال يسبق الرسم دائمًا."
+  },
+  "why": "أكثر الرسوم فشلًا ليست قبيحة بل تجيب عن سؤال لم يُطرح. الأسئلة الثلاثة تحميك من رسم بلا وظيفة."
+ }
+]
