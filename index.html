@@ -1,50 +1,33 @@
 <!doctype html>
-<!--
-  البيانات — index.html
-  ملاحظات للبشر والذكاء الاصطناعي:
-  - هيكل الصفحة فقط؛ الشكل في style.css والمحتوى والمنطق في script.js.
-  - لا تضف محتوى دروس هنا؛ الدروس بيانات داخل script.js.
-  - عربية RTL افتراضيًا وتتحول إنجليزية LTR من الواجهة.
--->
-<html lang="ar" dir="rtl">
-  <head>
-    <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, viewport-fit=cover"
-    />
-    <meta name="color-scheme" content="light dark" />
-    <link rel="icon" href="data:," />
-    <title>
-      البيانات — مسار المبتدئ في تصوير البيانات: الفكرة، SQL، إكسل، Power BI،
-      الداشبورد
-    </title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
-    <!-- الشكل كاملًا في style.css -->
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <div id="shell">
-      <aside id="sidebar"></aside>
-      <div id="main">
-        <div id="topbar">
-          <button class="iconbtn" id="menuBtn" aria-label="القائمة">☰</button>
-          <div id="searchbox">
-            <input id="searchInput" type="search" autocomplete="off" />
-          </div>
-          <button class="iconbtn" id="langBtn">EN</button>
-          <button class="iconbtn" id="themeBtn" aria-label="المظهر">◐</button>
-        </div>
-        <main id="app"></main>
-      </div>
-    </div>
-    <div class="toast" id="toast"></div>
-    <!-- المنطق والمحتوى كاملًا في script.js -->
-    <script src="script.js" defer></script>
-  </body>
+<!-- تصوير البيانات v3 — منصة تعليمية عربية أصلية: ما البيانات؟ ثم Excel ثم
+     Power BI من الصفر ثم تصوير البيانات ولوحة المعلومات.
+     المحتوى في script.js (DATA، يُدمج من content/*.json وقت البناء).
+     لتعديل درس ابحث عن id الدرس. لا تغيّر مفاتيح localStorage. -->
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تصوير البيانات — من البيانات الخام إلى لوحة المعلومات</title>
+<meta name="description" content="منصة عربية لتعلم تصوير البيانات من الصفر: ما البيانات ومن أين تأتي، ثم Excel والجداول المحورية، ثم Power BI، ثم اختيار الرسوم وبناء لوحة معلومات.">
+<script>try{var p=JSON.parse(localStorage.getItem("data-viz-course-prefs"));if(p){var h=document.documentElement;if(p.lang==="en"){h.lang="en";h.dir="ltr"}if(p.theme)h.dataset.theme=p.theme}}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="brand" id="brandBtn" type="button"><span class="brandMark" aria-hidden="true">▦</span><span id="brandName">تصوير البيانات</span></button>
+  <div class="topActions">
+    <button id="sideBtn" type="button" class="ghostBtn" aria-expanded="false" aria-controls="sidebar">☰ الدروس</button>
+    <input id="search" type="search" autocomplete="off">
+    <button id="langBtn" type="button" class="ghostBtn">EN</button>
+    <button id="themeBtn" type="button" class="ghostBtn" aria-label="theme">◐</button>
+  </div>
+</header>
+<div class="layout sideClosed" id="layout">
+  <aside class="sidebar" id="sidebar" hidden aria-label="courses"></aside>
+  <main class="main" id="main" tabindex="-1"></main>
+</div>
+<script src="script.js"></script>
+</body>
 </html>
