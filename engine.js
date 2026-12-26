@@ -461,14 +461,14 @@ function openLesson(id,keepScroll){
    </div>
    ${stageHTML}
    <div class="stageNav">
-     ${stage>0?`<button class="ghostBtn" id="stagePrevBtn">${ar?"›":"‹"} ${t().stagePrev}</button>`:"<span></span>"}
+     ${stage>0?`<button class="ghostBtn" id="stagePrevBtn">${ar?"→":"←"} ${t().stagePrev}</button>`:"<span></span>"}
      ${stage<STAGE_COUNT-1
-       ?`<button class="primaryBtn" id="stageNextBtn">${t().stageNext} ${ar?"‹":"›"}</button>`
-       :`<button class="primaryBtn" id="doneBtn">${state.done[l.id]?t().done:t().markDone}</button>`}
+       ?`<button class="primaryBtn" id="stageNextBtn">${t().stageNext} ${ar?"←":"→"}</button>`
+       :`<button class="primaryBtn" id="doneBtn">${state.done[l.id]?t().done:t().markDone} ${ar?"←":"→"}</button>`}
    </div>
    <div class="lessonNav">
-     ${prev?`<button class="ghostBtn" id="prevBtn">‹ ${t().prev}</button>`:"<span></span>"}
-     ${next?`<button class="ghostBtn" id="nextBtn">${t().next} ›</button>`:"<span></span>"}
+     ${prev?`<button class="ghostBtn" id="prevBtn">${ar?"→":"←"} ${t().prev}</button>`:"<span></span>"}
+     ${next?`<button class="ghostBtn" id="nextBtn">${t().next} ${ar?"←":"→"}</button>`:"<span></span>"}
    </div>`;
   document.querySelectorAll("[data-stage]").forEach(b=>b.onclick=()=>{
     stageState.index=+b.dataset.stage;openLesson(id);});
